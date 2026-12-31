@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """CABLE predicts the fMRI signals of a person from the EEG, with weights learned from other people.
 
 One file, numpy and scipy only.

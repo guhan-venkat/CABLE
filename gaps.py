@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Missing fMRI volumes of a finished scan, estimated from the EEG, the heartbeats and the volumes that were measured.
 
     import cable, gaps

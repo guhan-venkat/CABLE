@@ -12,7 +12,7 @@ Specified in papers and written here: SIREN (`study/fair/nets.py`) and the wavel
 
 The programs that train or apply [NeuroBOLT](https://github.com/soupeeli/NeuroBOLT) and [UnEBOLT](https://github.com/neurdylab/UnEBOLT) load the authors' own code from a clone that you make. Both are under GPL-3.0. SPaRCNet is loaded from a clone of [BIOT](https://github.com/ycq091044/BIOT) (MIT).
 
-`experiments/bridge004/Schaefer2018_100Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv` is a table of the atlas of Schaefer et al. (2018), taken from the repository of the [Computational Brain Imaging Group](https://github.com/ThomasYeoLab/CBIG).
+`experiments/bridge004/Schaefer2018_100Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv` is a table of the atlas of Schaefer et al. (2018), taken from the repository of the [Computational Brain Imaging Group](https://github.com/ThomasYeoLab/CBIG) (MIT license).
 
 ## MIT License (LaBraM, BOLDFlow)
 

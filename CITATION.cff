@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Until the paper on this version is published, please cite the preprint of the first version."
 title: "CABLE: predicting fMRI from EEG and heart rate in new people"
 type: software
+license: GPL-3.0-only
 authors:
   - {family-names: Venkat, given-names: Guhan, affiliation: Presonance}
   - {family-names: Bharadwaj, given-names: Tejas, affiliation: Presonance}

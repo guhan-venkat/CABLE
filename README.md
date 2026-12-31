@@ -98,9 +98,11 @@ The tests run the model on made-up EEG and recompute every comparison between mo
 
 `experiments/` and `protocols/` hold the first version of CABLE, a ridge regression with one set of weights and without heart rate. It is described in a [preprint](https://doi.org/10.64898/2026.12.21.775936). Its scores on the Penn State and oddball data were computed before we found errors in our preprocessing of these two data sets, and the results above replace them. Some programs in `study/` still use parts of this code. [`experiments/README.md`](experiments/README.md) explains how to run it. The files of the preprint itself, with its figures and follow-up analyses, are at https://github.com/UnnatPar/CABLE.
 
-## Code and data of others
+## License
 
-No recording and no repository of others is copied here. [`THIRD_PARTY.md`](THIRD_PARTY.md) lists the published code that some programs follow or load.
+Copyright (C) 2026 the authors of CABLE. The code, the trained weights and the results in this repository are free to use, change and share under the GNU General Public License, version 3 ([`LICENSE`](LICENSE)). They come without any warranty. If you distribute them, or something built on them, it has to stay under the same license, with its source.
+
+No recording and no repository of others is copied here. [`THIRD_PARTY.md`](THIRD_PARTY.md) lists the published code that some programs follow or load; these parts, and the table of atlas regions in `experiments/bridge004/`, keep the MIT license of their authors.
 
 ## Authors and citation
 
