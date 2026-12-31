@@ -21,7 +21,7 @@ ROWS = [
   ("Another run of the participant added, first version of the rule (" + holm("P3") + ")", "25", "an earlier version", ex("0.05", "0.02", "0.09"), f("own fMRI: one other resting run, first version")),
   ("Missing volumes: EEG added to fMRI, first version of the rule (" + holm("P4") + ")", "32", "an earlier version", ex("0.18", "0.10", "0.26"), gap)]),
  ("Accuracy (section~\\ref{sec:lead})", [
-  ("CABLE minus MEL network: NATVIEW", "22", "earlier versions on signals of the cortex in the film runs; the single linear model on all runs", ex("0.05", "0.01", "0.08"), f("cable-mel/natview")),                                                                                       # part M, M0
+  ("CABLE minus MEL network: NATVIEW", "22", "earlier versions on signals of the cortex in the film runs; a simpler linear model on runs of every kind; the single linear model on all runs", ex("0.05", "0.01", "0.08"), f("cable-mel/natview")),                                                                                       # part M, M0
   ("\\quad oddball data", "17", "an earlier version", ex("0.03", "0", "0.07"), f("cable-mel/ds000116")),                                                       # part K, P0
   ("\\quad UCL, new site", "16", "CABLE's own accuracy", ex("0.05", "0", "0.10"), f("cable-mel/h1")),                                                                                                                       # part H, H1
   ("\\quad oddball data, new site", "17", "scores within the set; 0.18 for an earlier version trained on the development data", ex("0.04", "0", "0.08"), f("cable-mel/k2a")),                                                                                       # part K, K2a
