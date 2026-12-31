@@ -100,7 +100,7 @@ The tests run the model on made-up EEG and recompute every comparison between mo
 
 ## License
 
-Copyright (C) 2026 the authors of CABLE. The code, the trained weights and the results in this repository are free to use, change and share under the GNU General Public License, version 3 ([`LICENSE`](LICENSE)). They come without any warranty. If you distribute them, or something built on them, it has to stay under the same license, with its source.
+The code, the trained weights and the results in this repository are free to use, change and share under the GNU General Public License, version 3 ([`LICENSE`](LICENSE)). They come without any warranty. If you distribute them, or something built on them, it has to stay under the same license, with its source.
 
 No recording and no repository of others is copied here. [`THIRD_PARTY.md`](THIRD_PARTY.md) lists the published code that some programs follow or load; these parts, and the table of atlas regions in `experiments/bridge004/`, keep the MIT license of their authors.
 
