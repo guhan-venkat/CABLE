@@ -80,3 +80,11 @@ def test_gaps(eeg):
     known = np.r_[0:60, 80:VOLUMES]
     assert np.array_equal(filled[known], fmri[known]) and (sd[known] == 0).all()
     assert np.isfinite(filled[60:80]).all() and (sd[60:80] > 0).all()
+
+
+def test_warnings(eeg):
+    """weights with heartbeats used without any, and missing volumes at another repetition time"""
+    with pytest.warns(UserWarning, match="heartbeats"):
+        cable.predict(cable.load(ROOT / "weights" / "cable_eeg_heart.npz"), eeg, FS, TR, 14)
+    with pytest.warns(UserWarning, match="repetition time"):
+        gaps.fill(cable.load(ROOT / "weights" / "cable_gaps.npz"), eeg, FS, 0.8, np.zeros((40, 7)), ())

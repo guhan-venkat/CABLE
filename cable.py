@@ -26,6 +26,8 @@ What happens to the EEG, once every 0.8 s (a row):
 Twelve such models with different features are averaged. No step uses EEG recorded after the row, with one exception: the
 first 8 s are read at once, to set the first scale of the alignment.
 """
+import warnings
+
 import numpy as np
 from scipy.signal import butter, sosfilt
 
@@ -347,8 +349,11 @@ class Live:
 
 def predict(model, eeg, fs, tr, n_volumes, beats=()):
     """A finished recording, passed to Live volume by volume: a volume is predicted before anything after its trigger is
-    passed on. Volumes in the first 8 s are NaN."""
+    passed on. Volumes in the first 8 s are NaN. beats: times of the R peaks in seconds after the first sample, for the
+    weights with heartbeats."""
     live, beats, sent, out = Live(model, fs), sorted(beats), 0, []
+    if live.with_heart and not beats:
+        warnings.warn("these weights expect heartbeats and none were given, so the heart adds nothing to the prediction")
     for k in range(n_volumes):
         while beats and beats[0] <= k * tr:
             live.beat(beats.pop(0))

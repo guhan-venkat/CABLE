@@ -13,12 +13,17 @@ filled volume, zero elsewhere. Filled volumes are estimates. Mark them as such, 
 a later statistical test. A temporal filter comes after the filling, never before: a filter spreads a missing volume into
 its neighbours. Volumes 0 to 11 are not used and not filled, because the model needs 24 s of EEG.
 
+The released weights are for a repetition time near 2.1 s, that of the scans they were fitted on: the noise is described
+volume by volume, so at another repetition time the estimates and their errors are wrong.
+
 The model: a signal is X (w + d) + e. X holds what EEG and heart say (delays from 12 s after to 24 s before the volume),
 w the weights of the population, d how this person's weights differ, e a slow noise with a known autocovariance. Known and
 missing volumes are then jointly Gaussian, and the estimate is the conditional mean. How large d may be is learned from
 the scan itself: for eight sizes, every stretch of 20 known volumes is predicted from the others, and the sizes are
 averaged with weights that fall with the error.
 """
+import warnings
+
 import numpy as np
 from scipy.linalg import cho_factor, cho_solve, toeplitz
 
@@ -103,6 +108,8 @@ def fill_member(X, model, m, y, known, missing):
 
 
 def fill(model, eeg, fs, tr, fmri, beats):
+    if abs(tr - 2.1) > 0.11:
+        warnings.warn(f"the released weights are for a repetition time near 2.1 s, not {tr} s: estimates and errors will be wrong")
     fmri = np.array(fmri, float)
     lost = np.isnan(fmri[FIRST:]).any(1)
     known, missing = np.where(~lost)[0], np.where(lost)[0]

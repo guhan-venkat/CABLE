@@ -23,11 +23,13 @@ Pearson's r between predicted and measured fMRI in people that no model had seen
 - On the five published folds of BOLDFlow, a network with 96 million weights, CABLE reaches 0.45 over 64 regions. The published value is 0.33. (17 of these 22 people were used to design CABLE.)
 - Two preprints report higher values than ours: NVCode 0.51 in the NeuroBOLT data and 0.46 in the Penn State data, without naming the test people, and the first version of MEL 0.49 in the NeuroBOLT data. The MEL network reached 0.39 when we trained it.
 - The features matter more than the type of model. Networks that receive CABLE's features gain 0.028 on average, and the average of three such networks comes within 0.008 of CABLE (54 people). On these features the size of a network changes almost nothing. SIREN, which starts from the voltage, gains from more weights but stays behind CABLE at every width that we tried.
-- Regressing out heart rate and the other recorded body signals lowers the correlation by a third to four fifths, depending on the data set and the measure. CABLE stays ahead of the networks when these signals are regressed out and when the models are trained without them, and it adds to a model of all of them.
+- Regressing out heart rate and the other recorded body signals lowers the correlation by a third to four fifths, depending on the data set and the measure. CABLE stays ahead of the networks when these signals are regressed out, and it adds to a model of all of them. When the models are trained on fMRI without these signals, the linear models stay ahead too (three data sets; NATVIEW was not part of this test).
 - Heart rate alone, passed through a published response curve, does not differ significantly from the mean accuracy of the networks in two data sets, is behind it in one and ahead of it in one. At the two new sites it is more accurate than every EEG model trained on one data set. We recommend it as a baseline for every model of this kind, on fMRI that has been cleaned in the same way: stricter cleaning lowers it from 0.31 to 0.15 in the Penn State data, and CABLE from 0.40 to 0.25.
 - EEG and heart rate together reach 0.29 to 0.49. Gaps of 42 s in a scan are estimated at r = 0.42 to 0.63, against 0.26 to 0.34 from the surrounding fMRI alone. If the EEG is unusable at the same moments, only heart rate helps.
 
 The results for every person are in [`study/results/`](study/results/). [`study/PROTOCOL.md`](study/PROTOCOL.md) is the log of the tests, and [`study/results/expectations.tsv`](study/results/expectations.tsv) lists what we expected before each score and what was found. In the released log, file paths and notes on how the work was organized are reworded; dates, expectations and results are as written.
+
+What this copy can and cannot show: the commits that the log names belong to our working repository, which is not public, so the order of locks and scores cannot be checked here. The checksums in `study/outside/` and `study/twoday/` can (`tests/test_locks.py`). The reviews, rebuilds and critical readings named in the log and the reports were done within the project, not by outside reviewers. The working notes they point to (`REVIEW.md`, `REFUTE.md`, `CHECK.md`, `BEFORE.txt`, `notes/`, `audit/`) are not part of this copy; the log and the reports summarize what they found. `jne/` in the log and in some programs is the folder `study/`.
 
 ## Use
 
@@ -39,6 +41,7 @@ model = cable.load("weights/cable_eeg.npz")                  # or cable_eeg_hear
 
 # a finished recording: 26 channels x samples in microvolts, first sample = trigger of the first volume
 y = cable.predict(model, eeg, fs, tr, n_volumes)             # volumes x signals; names in model["signals"]
+y = cable.predict(model, eeg, fs, tr, n_volumes, beats)      # with cable_eeg_heart.npz; beats: R peaks in seconds after the first sample
 
 # while a recording is running
 live = cable.Live(model, fs)
@@ -46,7 +49,8 @@ live.push(new_samples)                                       # 26 x any number o
 live.beat(t)                                                 # an R peak at time t in seconds, only for the weights with heartbeats
 y = live.volume(t)                                           # the volume whose trigger comes at time t
 
-# volumes that are missing from a finished scan (NaN in fmri)
+# volumes that are missing from a finished scan, repetition time near 2.1 s
+# fmri: volumes x 7 signals in the order of model["signals"], before any temporal filter, NaN where a volume is missing
 import gaps
 filled, sd = gaps.fill(cable.load("weights/cable_gaps.npz"), eeg, fs, tr, fmri, beats)
 ```
@@ -62,6 +66,8 @@ filled, sd = gaps.fill(cable.load("weights/cable_gaps.npz"), eeg, fs, tr, fmri, 
 | `cable_eeg_heart.npz` | 109 people, five data sets | EEG and heartbeats |
 | `cable_gaps.npz` | 54 people, NeuroBOLT and Penn State data | EEG, heartbeats and the measured volumes of the scan |
 
+These weights were fitted on all the people listed and have no alertness term. The first two files average twelve linear models, `cable_gaps.npz` holds one. The results above come from other fits, which left the test people out: a score of these weights on one of their own data sets is not a test.
+
 ## The study
 
 | Folder in [`study/`](study/) | Content |
@@ -75,6 +81,8 @@ filled, sd = gaps.fill(cable.load("weights/cable_gaps.npz"), eeg, fs, tr, fmri, 
 | `chains/` | the command lines of all runs |
 | `results/`, `paper/` | results for every person; programs of the tables and figures |
 
+The programs are a record of what was run. Most of them expect the folders of our machines (`/data`, `/sleep`) and need changes to run elsewhere. The environments are in `study/ucl/setup.sh`, `study/fair/gpu/setup.sh` and `study/chains/fmri_machine/envs.sh`.
+
 All recordings are public: NeuroBOLT data (Hugging Face `NeurdyLab/NeuroBOLT`), ds003768, ds000116 and ds006040 (OpenNeuro), UCL (osf.io/94c5t) and NATVIEW (fcon_1000.projects.nitrc.org). No recording is copied here.
 
 ## Check
@@ -84,7 +92,7 @@ pip install numpy scipy pytest
 pytest tests
 ```
 
-The tests run the model on made-up EEG and recompute every comparison between models in the paper from the files in `study/results/`. They check that a prediction does not change when later EEG changes, and that a running recording gives the same values as a finished one.
+The tests run the model on made-up EEG and recompute every comparison between models in the paper from the files in `study/results/`. They check that a prediction does not change when later EEG changes, that a running recording gives the same values as a finished one, and that the checksums written down before two of the tests still fit the files.
 
 ## Earlier version
 

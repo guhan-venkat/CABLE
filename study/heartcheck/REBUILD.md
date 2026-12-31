@@ -5,7 +5,7 @@ The text leaves out details that a rebuild needs. One sentence of the version of
 
 ## Order of work (29 December, UTC)
 14:57 unclear points and expectations written (`BEFORE.txt`). 15:02 model code finished (`hc_core.py`, not changed since). 15:13 to 15:24 predictions for the five and for UCL saved with checksums. 15:25 project code for the heart opened.
-Limits: I knew the claimed numbers from the task. The EEG part rests on the saved features, the project's specification and, for the file layout, a `cablea.py` from before the heart was added. NATVIEW ran after I had read the code, with the same `hc_core.py`, g = 0 and the project's folds.
+Limits: the claimed numbers were known before the rebuild. The EEG part rests on the saved features, the project's specification and, for the file layout, a `cablea.py` from before the heart was added. NATVIEW ran after I had read the code, with the same `hc_core.py`, g = 0 and the project's folds.
 
 ## Numbers (r, mean over people)
 | Test | EEG, both | with heart: mine | theirs | my gain [95%] | up | agreement of predictions, mean (lowest scan) | expected |
@@ -38,7 +38,7 @@ Three definitions, switched one at a time. The weight of the starting spread (75
 10. Targets and regressors are centred within the scan. g and lambda are one pair for everything.
 
 ## The five NeuroBOLT people were not new to the heart
-The text of 15:08 said that the heart had never been compared with their fMRI. The project's control of 14 December (`experiments/bridge009/results/rev2`, section D) scored an ECG-only model (rate, variability, R-wave size) in all 22 NeuroBOLT people. I scored its saved predictions again: .188 in the 22, **.332 in the five, all above zero**. With eye and muscle channels it had raised CABLE in 5 of 5 (+.010, from their file). The text of 15:59 and log 43 now say so. `REFUTE.md` found the same independently.
+The text of 15:08 said that the heart had never been compared with their fMRI. The project's control of 14 December (`experiments/bridge009/results/rev2`, section D) scored an ECG-only model (rate, variability, R-wave size) in all 22 NeuroBOLT people. I scored its saved predictions again: .188 in the 22, **.332 in the five, all above zero**. With eye and muscle channels it had raised CABLE in 5 of 5 (+.010, from their file). The text of 15:59 and log 43 now say so. A second check found the same.
 For UCL I found no earlier comparison. UCL alone is enough to carry the claim.
 Why did the ECG add so little then? I expected the way of joining to be the reason. That was wrong: in my estimator (first member) the old numbers give +.013, the new two +.036. The difference lies in the beats and in how the numbers are formed. I did not separate these.
 
