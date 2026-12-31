@@ -1,0 +1,44 @@
+{
+ "dataset": {
+  "title": "EEG, fMRI and NODDI dataset",
+  "where": "https://osf.io/94c5t",
+  "contributors": ["Jon Clayden", "Fani Deligianni", "Cyril Pernet"],
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "licence_text": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "read_from_the_source": "title, licence, file sizes and checksums read from the OSF API on 2026-12-29 (UTC); files downloaded the same day",
+  "people": 16,
+  "ids": ["32", "35", "36", "37", "38", "39", "40", "42", "43", "44", "45", "46", "47", "48", "49", "50"],
+  "left_out_by_the_authors": "41, a duplicate, removed in version 2 of the data (README)",
+  "recording": "eyes open, fixation cross, asked to stay awake; Siemens Avanto 1.5 T, 12-channel coil; EPI TR 2.16 s, TE 30 ms, 300 volumes, 30 slices of 3 mm with a 1 mm gap, 3.3 x 3.3 x 4 mm voxels, flip angle 75 degrees; 64-channel BrainCap MR at 5 kHz, reference FCz, ECG",
+  "cite": [
+   "Deligianni F, Centeno M, Carmichael DW, Clayden JD (2014). Relating resting-state fMRI and EEG whole-brain connectomes across frequency bands. Frontiers in Neuroscience 8:258. https://doi.org/10.3389/fnins.2014.00258",
+   "Deligianni F, Carmichael DW, Zhang GH, Clark CA, Clayden JD (2016). NODDI and tensor-based microstructural indices as predictors of functional connectivity. PLoS ONE 11(4):e0153404. https://doi.org/10.1371/journal.pone.0153404"
+  ],
+  "credit_line": "EEG-fMRI data: Clayden, Deligianni and Pernet, https://osf.io/94c5t, CC BY 4.0; changed by us as listed in jne/ucl/provenance.json."
+ },
+ "files": [
+  {"name": "README.md", "osf": "rmuje", "version": 3, "bytes": 6191, "sha256": "5d3efcc1a848c23904a7fc5e792b481bf482521b959301d02821d9966e5ad8c7", "used": true},
+  {"name": "fMRI.zip", "osf": "vd5yz", "version": 2, "bytes": 889628310, "sha256": "6bfee8ebe337889284b350b60c018700cfe791707eeffdda4fbc9285e899da85", "used": true},
+  {"name": "EEG1.zip", "osf": "mx8ze", "version": 2, "bytes": 3362378707, "sha256": "7bacbd85487f93c3563caf0f7c23b5b9087119e5501ef62ab89b53ccbcaaa0bf", "used": true},
+  {"name": "EEG2.zip", "osf": "2zmup", "version": 1, "bytes": 3090768262, "sha256": "d7ccdbabeb465b377e2188ab2e5128de3c6078f4103fdd452523eb41ddc91afa", "used": true},
+  {"name": "NODDI.zip", "osf": "hr3a9", "version": 2, "bytes": 898911600, "sha256": "592a18a126292db2acee473b0b99c79e61651a1f503d01c9988756804802ea47", "used": false}
+ ],
+ "changes_made_to_the_data": [
+  "EEG: the authors' own corrected 250 Hz export (Brain Vision Analyzer 2) is used, cut to the 300 volumes. Left out: channels that do not record EEG of their own place (r below .5 with what the other channels predict there: 35 TP9, PO9; 36 Fpz; 38 TP9; 42 P8, TP9, CP1, F6; 46 P8, PO9, F6; 47 Fp2, TP9, AF3, FC1; 50 F7, AF3), and channels more than five times as large as the median channel (36 F8, AF8, FT10). Forward-only 0.1 Hz high-pass and 50 Hz notch (mains). 26-channel layout by spherical splines.",
+  "fMRI: first five volumes left out of every fit and filled with volume 5; AFNI 3dvolreg; rigid match to the T1, ANTs SyN to MNI152NLin2009cAsym; DiFuMo 64 region series after 3 mm smoothing with 6 motion parameters, their differences and polynomials 0 to 4 removed in one regression. No slice timing correction, because the slice order is not given.",
+  "Features, targets and network files use volumes 0 to 298 for everybody, because person 32's EEG ends 52 ms before the end of volume 299. The files in eeg and fmri keep all 300.",
+  "Features and targets: the registered functions with TR 2.16 s. Network files: 26 channels plus six channels of zeros, 250 Hz, one R149 mark per volume; region table with 66 columns."
+ ],
+ "slice_step_and_tr": "The NIfTI headers give 3 mm and 0.072 s. The README and the scanner noise in the EEG give 4 mm and 2.16 s, which are used.",
+ "programs": {"python": "3.12.16", "numpy": "2.2.6", "scipy": "1.15.3", "mne": "1.13.2", "nibabel": "5.3.2", "nilearn": "0.12.1", "antspyx": "0.6.1", "pandas": "2.3.3", "eeglabio": "0.0.3", "AFNI": "26.3.18 (3dvolreg, 3dTshift)", "network files": "NeuroBOLT b51b966 with numpy 1.24.3, pandas 2.0.3, mne 1.4.2; UnEBOLT 09a3828 with numpy 1.23.5, pandas 1.5.3, mne 1.3.1"},
+ "shared_code_sha256": {
+  "jne/fmri/fmri2.py": "e08b6305ea6e82ce9aa0d18a07eca03a22de811674a2d63666247facca91a53e",
+  "jne/fmri/retarget.py": "fc6b5bcfe1ed3de6e4bce1ea0ed34951299f5c2aff9675fb426d0b52ace822ea",
+  "jne/fair/stub/modal.py": "a559fbc875d215a23aa7b850f1834f4cea65976dd5ba91ee7a1d00cc38eee898",
+  "experiments/bridge009/b9feat2.py": "f524307c985fb4e1eb86e96343a94bedfb38218d202ae56c9055c54ebbc0f193",
+  "experiments/bridge009/b9ext.py": "200f180f70c6109a189b537dddf6e642586fe4941dbfe3c153b9239a85590377",
+  "experiments/bridge009/b9lib.py": "31ae24a7e14381703d7489a248710ba25a528da76d8999e4353b04c4b67b012b"
+ },
+ "outputs": {"where": "hub:/data/evidence/ucl", "checksums": "sums.txt (sha256 of every file)", "folders": {"eeg": "cleaned EEG", "fmri": "region series, motion", "qc": "mean image, mask, six maps", "cache3": "features and targets", "eeg26": "26-channel EEG", "nbfmt": "network files", "arr": "network arrays", "heartbeat": "results of the heartbeat test; newstep.txt compares the authors' step with the draft of jne/eeg/clean768.py kept beside it as clean768_draft.py", "pictures": "alignment pictures of the final and the first fMRI version (first_), and eeg_check.png, which shows the EEG before the last channel rules", "variants": "other fMRI runs, for comparison only: repeat (all 16 again with the code in this folder), fresh (37, 44, 48 with the T1-to-template step computed anew), again (a second full run on the same day), ants (own ANTs realignment instead of 3dvolreg), hold0 (no volumes held out), first (first version, with the old errors)", "logs": "logs of all runs", "code": "the scripts as run"}},
+ "status": "final test set. Up to 2026-12-29 no relation between EEG and fMRI and no model score has been computed on it."
+}

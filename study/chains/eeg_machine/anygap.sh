@@ -1,0 +1,7 @@
+#!/bin/bash
+# every network on gaps, the same recipe (model/anymodel_fill.py); EEG before the volume alone, training people alone
+cd /data/code/model29; export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1; P="/data/env/bin/python -u"; O=/data/out/anygap; mkdir -p $O
+EVIDENCE=/data/evidence $P anymodel_fill.py C1a $O/neurobolt.json 8 cable=cable:/data/out/c/C1a_to siren=net:/data/out/nets_pull/nets_test/siren sparcnet=net:/data/out/nets_pull/nets_test/sparcnet mel2=fair:/data/out/c/C1a_mel2:mel2_mlp mel2ridge=fair:/data/out/c/C1a_mel2:mel2_ridge unebolt=une:/data/out/une_c1a neurobolt=nbjson:/data/evidence/bridge009/nb_confirm; echo C1A $?
+EVIDENCE=/sleep/evidence4 FOLDS=/data/folds2 EEG2=/sleep/eeg2b $P anymodel_fill.py C3 $O/ds003768.json 8 cable=cable:/sleep/out/c/C3_to siren=net:/sleep/out/nets_pull/nets_c3/siren sparcnet=net:/sleep/out/nets_pull/nets_c3/sparcnet mel2=fair:/sleep/out/c/C3_mel2_train:mel2_mlp mel2ridge=fair:/sleep/out/c/C3_mel2_train:mel2_ridge unebolt=une:/sleep/out/une_c3; echo C3 $?
+EVIDENCE=/data/ev116 FOLDS=/data/folds2 EEG2=/data/eeg116/final FMRI2=/data/fmri2 $P anymodel_fill.py C4 $O/ds000116.json 8 cable=cable:/data/out/c4/to siren=net:/data/out/nets_pull/nets_c4/siren sparcnet=net:/data/out/nets_pull/nets_c4/sparcnet mel2=fair:/data/out/c4/mel2:mel2_mlp mel2ridge=fair:/data/out/c4/mel2:mel2_ridge unebolt=une:/data/out/une_c4; echo C4 $?
+echo ANYGAP_DONE

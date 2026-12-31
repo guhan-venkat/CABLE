@@ -1,0 +1,16 @@
+{"input": "m01", "sizes": "cable", "lr": 0.0003, "wd": 0.5, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.001, "wd": 0.5, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.003, "wd": 0.5, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.01, "wd": 0.5, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.0003, "wd": 2.0, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.001, "wd": 2.0, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.003, "wd": 2.0, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.01, "wd": 2.0, "drop": 0.0, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.0003, "wd": 0.5, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.001, "wd": 0.5, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.003, "wd": 0.5, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.01, "wd": 0.5, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.0003, "wd": 2.0, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.001, "wd": 2.0, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.003, "wd": 2.0, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}
+{"input": "m01", "sizes": "cable", "lr": 0.01, "wd": 2.0, "drop": 0.3, "folds": [0, 1, 2, 3, 4, 5], "seeds": [42]}

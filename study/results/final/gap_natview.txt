@@ -1,0 +1,90 @@
+== CV8:nat all gap 2, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.7666 (nan) | with, population weights 0.7638 (nan) | with, first version 0.7031 (nan) | with, EEG of another scan 0.6867 (nan) | without 0.7478 (nan) | without, population weights 0.7463 (nan) | without, first version 0.7462 (nan) | without, EEG of another scan 0.7055 (nan) | fMRI alone 0.7432 (nan) | fMRI alone, plain 0.7302 (nan) | fMRI alone, line 0.6864 (nan) | fMRI alone, cubic 0.7046 (nan) | fMRI alone, lomb 0.6735 (nan)
+   with minus fMRI alone: +0.0234 [+0.0142, +0.0326] 20/22 p 0.00002
+   without minus fMRI alone: +0.0046 [+0.0006, +0.0087] 16/22 p 0.02640
+   with minus with, population weights: +0.0027 [+0.0012, +0.0043] 17/22 p 0.00014
+   without minus without, population weights: +0.0015 [+0.0006, +0.0024] 17/22 p 0.00038
+   with minus without: +0.0188 [+0.0104, +0.0272] 20/22 p 0.00005
+   with minus with, first version: +0.0635 [+0.0551, +0.0719] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.0565 [-0.0614, -0.0516] 0/22 p 0.00001
+   inside the stated 95% range: 0.9494783878326416 | without the heart: 0.9476050734519958
+== CV8:nat all gap 5, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.6078 (0.648) | with, population weights 0.6029 (0.641) | with, first version 0.4941 (0.553) | with, EEG of another scan 0.3886 (0.439) | without 0.5649 (0.595) | without, population weights 0.5606 (0.591) | without, first version 0.5611 (0.601) | without, EEG of another scan 0.4119 (0.474) | fMRI alone 0.5135 (0.542) | fMRI alone, plain 0.4930 (0.530) | fMRI alone, line 0.3611 (0.454) | fMRI alone, cubic 0.3271 (0.325) | fMRI alone, lomb 0.3331 (0.411)
+   with minus fMRI alone: +0.0943 [+0.0779, +0.1107] 22/22 p 0.00001
+   without minus fMRI alone: +0.0514 [+0.0363, +0.0664] 22/22 p 0.00001
+   with minus with, population weights: +0.0049 [-0.0006, +0.0103] 14/22 p 0.07377
+   without minus without, population weights: +0.0042 [+0.0007, +0.0077] 16/22 p 0.00279
+   with minus without: +0.0429 [+0.0281, +0.0577] 21/22 p 0.00002
+   with minus with, first version: +0.1137 [+0.0986, +0.1288] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1249 [-0.1363, -0.1135] 0/22 p 0.00001
+   inside the stated 95% range: 0.9489123821258545 | without the heart: 0.9470275640487671
+== CV8:nat all gap 10, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5333 (0.559) | with, population weights 0.5288 (0.548) | with, first version 0.4009 (0.452) | with, EEG of another scan 0.2523 (0.262) | without 0.4828 (0.493) | without, population weights 0.4779 (0.487) | without, first version 0.4756 (0.504) | without, EEG of another scan 0.2790 (0.283) | fMRI alone 0.3916 (0.384) | fMRI alone, plain 0.3784 (0.372) | fMRI alone, line 0.1702 (0.264) | fMRI alone, cubic 0.1429 (0.124) | fMRI alone, lomb 0.1648 (0.269)
+   with minus fMRI alone: +0.1416 [+0.1230, +0.1603] 22/22 p 0.00001
+   without minus fMRI alone: +0.0912 [+0.0699, +0.1125] 22/22 p 0.00001
+   with minus with, population weights: +0.0045 [+0.0003, +0.0086] 15/22 p 0.02985
+   without minus without, population weights: +0.0049 [+0.0011, +0.0088] 18/22 p 0.00103
+   with minus without: +0.0504 [+0.0289, +0.0719] 19/22 p 0.00010
+   with minus with, first version: +0.1323 [+0.1174, +0.1473] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1393 [-0.1545, -0.1241] 0/22 p 0.00001
+   inside the stated 95% range: 0.945462167263031 | without the heart: 0.9418001174926758
+== CV8:nat all gap 20, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.4834 (0.491) | with, population weights 0.4772 (0.479) | with, first version 0.3376 (0.362) | with, EEG of another scan 0.1465 (0.137) | without 0.4137 (0.412) | without, population weights 0.4076 (0.403) | without, first version 0.4162 (0.427) | without, EEG of another scan 0.1635 (0.147) | fMRI alone 0.2773 (0.252) | fMRI alone, plain 0.2669 (0.241) | fMRI alone, line 0.0479 (0.100) | fMRI alone, cubic 0.0353 (0.005) | fMRI alone, lomb 0.0735 (0.159)
+   with minus fMRI alone: +0.2060 [+0.1800, +0.2321] 22/22 p 0.00001
+   without minus fMRI alone: +0.1364 [+0.1073, +0.1655] 22/22 p 0.00001
+   with minus with, population weights: +0.0061 [+0.0002, +0.0121] 15/22 p 0.03827
+   without minus without, population weights: +0.0061 [+0.0014, +0.0108] 18/22 p 0.00455
+   with minus without: +0.0696 [+0.0460, +0.0933] 21/22 p 0.00002
+   with minus with, first version: +0.1458 [+0.1262, +0.1653] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1308 [-0.1468, -0.1148] 0/22 p 0.00001
+   inside the stated 95% range: 0.9469478726387024 | without the heart: 0.9428573250770569
+== CV8:nat all gap 40, 21 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.4741 (0.478) | with, population weights 0.4613 (0.460) | with, first version 0.3641 (0.378) | with, EEG of another scan 0.0954 (0.084) | without 0.3948 (0.394) | without, population weights 0.3845 (0.380) | without, first version 0.4063 (0.414) | without, EEG of another scan 0.1048 (0.091) | fMRI alone 0.1955 (0.173) | fMRI alone, plain 0.1889 (0.166) | fMRI alone, line 0.0181 (0.044) | fMRI alone, cubic -0.0003 (-0.015) | fMRI alone, lomb 0.0292 (0.094)
+   with minus fMRI alone: +0.2786 [+0.2422, +0.3149] 21/21 p 0.00001
+   without minus fMRI alone: +0.1993 [+0.1583, +0.2403] 21/21 p 0.00001
+   with minus with, population weights: +0.0128 [+0.0014, +0.0241] 14/21 p 0.02774
+   without minus without, population weights: +0.0103 [+0.0029, +0.0178] 17/21 p 0.00263
+   with minus without: +0.0793 [+0.0543, +0.1043] 20/21 p 0.00001
+   with minus with, first version: +0.1100 [+0.0925, +0.1275] 21/21 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1002 [-0.1175, -0.0828] 0/21 p 0.00001
+   inside the stated 95% range: 0.9517121315002441 | without the heart: 0.9469219446182251
+== CV8:nat all gap 80, 21 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.4740 (0.476) | with, population weights 0.4544 (0.454) | with, first version 0.4037 (0.409) | with, EEG of another scan 0.0591 (0.055) | without 0.3938 (0.393) | without, population weights 0.3770 (0.375) | without, first version 0.4115 (0.413) | without, EEG of another scan 0.0576 (0.052) | fMRI alone 0.1431 (0.134) | fMRI alone, plain 0.1367 (0.127) | fMRI alone, line 0.0083 (0.018) | fMRI alone, cubic -0.0057 (-0.012) | fMRI alone, lomb 0.0286 (0.068)
+   with minus fMRI alone: +0.3309 [+0.2933, +0.3684] 21/21 p 0.00001
+   without minus fMRI alone: +0.2507 [+0.1979, +0.3034] 21/21 p 0.00001
+   with minus with, population weights: +0.0196 [+0.0077, +0.0315] 19/21 p 0.00003
+   without minus without, population weights: +0.0168 [+0.0072, +0.0265] 20/21 p 0.00002
+   with minus without: +0.0802 [+0.0519, +0.1085] 19/21 p 0.00007
+   with minus with, first version: +0.0703 [+0.0515, +0.0892] 20/21 p 0.00002
+   with, EEG of another scan minus fMRI alone: -0.0841 [-0.1067, -0.0614] 1/21 p 0.00003
+   inside the stated 95% range: 0.9555675983428955 | without the heart: 0.9522041082382202
+== CV8:nat all motion 1, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5889 (nan) | with, population weights 0.5831 (nan) | with, first version 0.4924 (nan) | with, EEG of another scan 0.3480 (nan) | without 0.5329 (nan) | without, population weights 0.5283 (nan) | without, first version 0.5303 (nan) | without, EEG of another scan 0.3690 (nan) | fMRI alone 0.4618 (nan) | fMRI alone, plain 0.4463 (nan) | fMRI alone, line 0.3010 (nan) | fMRI alone, cubic 0.2301 (nan) | fMRI alone, lomb 0.2790 (nan)
+   with minus fMRI alone: +0.1271 [+0.1023, +0.1519] 22/22 p 0.00001
+   without minus fMRI alone: +0.0710 [+0.0523, +0.0897] 21/22 p 0.00001
+   with minus with, population weights: +0.0058 [-0.0003, +0.0118] 14/22 p 0.05170
+   without minus without, population weights: +0.0045 [+0.0003, +0.0088] 16/22 p 0.00581
+   with minus without: +0.0561 [+0.0356, +0.0765] 20/22 p 0.00002
+   with minus with, first version: +0.0965 [+0.0765, +0.1165] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1138 [-0.1362, -0.0915] 1/22 p 0.00001
+   inside the stated 95% range: 0.9526005387306213 | without the heart: 0.9502866268157959
+== CV8:nat all motion 2, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5951 (nan) | with, population weights 0.5874 (nan) | with, first version 0.4867 (nan) | with, EEG of another scan 0.3717 (nan) | without 0.5527 (nan) | without, population weights 0.5471 (nan) | without, first version 0.5493 (nan) | without, EEG of another scan 0.3880 (nan) | fMRI alone 0.4807 (nan) | fMRI alone, plain 0.4678 (nan) | fMRI alone, line 0.3247 (nan) | fMRI alone, cubic 0.2611 (nan) | fMRI alone, lomb 0.2976 (nan)
+   with minus fMRI alone: +0.1145 [+0.0890, +0.1400] 22/22 p 0.00001
+   without minus fMRI alone: +0.0720 [+0.0444, +0.0996] 20/22 p 0.00002
+   with minus with, population weights: +0.0077 [+0.0007, +0.0147] 16/22 p 0.02411
+   without minus without, population weights: +0.0056 [+0.0015, +0.0096] 17/22 p 0.00265
+   with minus without: +0.0425 [+0.0262, +0.0587] 19/22 p 0.00009
+   with minus with, first version: +0.1084 [+0.0858, +0.1310] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1089 [-0.1416, -0.0762] 1/22 p 0.00003
+   inside the stated 95% range: 0.9541540145874023 | without the heart: 0.9514133334159851
+== CV8:nat all motion 3, 22 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.6010 (nan) | with, population weights 0.5929 (nan) | with, first version 0.5167 (nan) | with, EEG of another scan 0.3670 (nan) | without 0.5545 (nan) | without, population weights 0.5492 (nan) | without, first version 0.5521 (nan) | without, EEG of another scan 0.3961 (nan) | fMRI alone 0.4850 (nan) | fMRI alone, plain 0.4701 (nan) | fMRI alone, line 0.3065 (nan) | fMRI alone, cubic 0.2390 (nan) | fMRI alone, lomb 0.2910 (nan)
+   with minus fMRI alone: +0.1160 [+0.0904, +0.1416] 21/22 p 0.00001
+   without minus fMRI alone: +0.0695 [+0.0494, +0.0896] 21/22 p 0.00001
+   with minus with, population weights: +0.0081 [+0.0021, +0.0141] 17/22 p 0.00680
+   without minus without, population weights: +0.0053 [+0.0001, +0.0105] 13/22 p 0.03159
+   with minus without: +0.0465 [+0.0322, +0.0607] 22/22 p 0.00001
+   with minus with, first version: +0.0842 [+0.0629, +0.1056] 22/22 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1180 [-0.1412, -0.0948] 0/22 p 0.00001
+   inside the stated 95% range: 0.9497373700141907 | without the heart: 0.9483871459960938

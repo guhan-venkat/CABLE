@@ -1,0 +1,37 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{Fully connected networks of different size. $r$ in the 54 held-out participants of the development and Penn State data and in the 136 participants of six data sets, each of which was left out of the training in turn. Difference: network minus linear model on the same features, with its 95\% interval. The network without a hidden layer is a linear model trained like the others. Weights: for the aligned features (800 inputs); with Morlet energies (1{,}040 inputs) there are more.}
+\label{tab:sizes}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lrclclc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Aligned features} & Morlet energies \\
+\cmidrule(lr){3-6}\cmidrule(l){7-7}
+Network & Weights & \multicolumn{2}{c}{54 participants, difference} & \multicolumn{2}{c}{data sets left out, difference} & 54 participants \\
+\midrule
+Linear model & -- & 0.401 & & 0.286 & & 0.352 \\
+no hidden layer & 5{,}607 & 0.399 & $-$0.002 ($-$0.005 to 0.002) & 0.284 & $-$0.002 ($-$0.003 to $-$0.0005) & 0.352 \\
+\addlinespace
+1 layer of 64 & 51{,}719 & 0.398 & $-$0.003 ($-$0.008 to 0.001) & 0.288 & 0.003 (0.0005 to 0.005) & 0.362 \\
+1 layer of 256 & 206{,}855 & 0.398 & $-$0.003 ($-$0.006 to 0.001) & 0.289 & 0.004 (0.002 to 0.006) & 0.366 \\
+1 layer of 1{,}024 & 827{,}399 & 0.399 & $-$0.002 ($-$0.006 to 0.001) & 0.290 & 0.004 (0.002 to 0.006) & 0.361 \\
+1 layer of 2{,}048 & 1{,}654{,}791 & 0.397 & $-$0.004 ($-$0.007 to $-$0.001) & 0.288 & 0.002 (0.0002 to 0.004) & 0.358 \\
+\addlinespace
+2 layers of 64 & 55{,}879 & 0.397 & $-$0.004 ($-$0.008 to 0.0001) & 0.288 & 0.003 (0.0005 to 0.005) & 0.361 \\
+2 layers of 256 & 272{,}647 & 0.398 & $-$0.003 ($-$0.007 to 0.001) & 0.289 & 0.004 (0.001 to 0.006) & 0.368 \\
+2 layers of 1{,}024 & 1{,}876{,}999 & 0.395 & $-$0.006 ($-$0.010 to $-$0.002) & 0.288 & 0.003 (0.0003 to 0.005) & 0.364 \\
+2 layers of 2{,}048 & 5{,}851{,}143 & 0.394 & $-$0.007 ($-$0.011 to $-$0.003) & 0.290 & 0.005 (0.002 to 0.007) & 0.359 \\
+\addlinespace
+4 layers of 64 & 64{,}199 & 0.396 & $-$0.004 ($-$0.009 to $-$0.0003) & 0.288 & 0.002 (0.0003 to 0.004) & 0.362 \\
+4 layers of 256 & 404{,}231 & 0.399 & $-$0.002 ($-$0.006 to 0.002) & 0.290 & 0.005 (0.002 to 0.007) & 0.362 \\
+4 layers of 1{,}024 & 3{,}976{,}199 & 0.398 & $-$0.003 ($-$0.006 to 0.001) & 0.291 & 0.005 (0.003 to 0.008) & 0.364 \\
+4 layers of 2{,}048 & 14{,}243{,}847 & 0.397 & $-$0.003 ($-$0.007 to 0.0004) & 0.291 & 0.005 (0.003 to 0.008) & 0.359 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{SIREN on the EEG itself, 49 participants of the Penn State and oddball data, one training; difference from the published width}} \\
+a quarter of the width & 32{,}231 & 0.256 & $-$0.023 ($-$0.034 to $-$0.013) & & & \\
+published width & 439{,}175 & 0.279 &  & & & \\
+four times the width & 6{,}721{,}031 & 0.291 & 0.011 (0.003 to 0.020) & & & \\
+\bottomrule
+\end{tabular}
+\end{table}

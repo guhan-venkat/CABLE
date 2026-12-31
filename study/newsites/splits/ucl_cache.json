@@ -1,0 +1,26 @@
+{
+ "ucl|all": {
+  "train": [
+   "sub32-scan01",
+   "sub35-scan01",
+   "sub36-scan01",
+   "sub37-scan01",
+   "sub38-scan01",
+   "sub39-scan01",
+   "sub40-scan01",
+   "sub42-scan01"
+  ],
+  "val": [
+   "sub43-scan01",
+   "sub44-scan01",
+   "sub45-scan01",
+   "sub46-scan01"
+  ],
+  "test": [
+   "sub47-scan01",
+   "sub48-scan01",
+   "sub49-scan01",
+   "sub50-scan01"
+  ]
+ }
+}

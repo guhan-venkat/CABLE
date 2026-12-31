@@ -1,0 +1,12 @@
+{
+ "rest": {
+  "recordings": 79,
+  "smallest_r": 1.0,
+  "largest_difference_in_SD": 1.7756263881452128e-06
+ },
+ "chk": {
+  "recordings": 79,
+  "smallest_r": 1.0,
+  "largest_difference_in_SD": 2.730396487522768e-06
+ }
+}

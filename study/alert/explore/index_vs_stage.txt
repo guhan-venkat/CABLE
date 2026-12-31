@@ -1,0 +1,17 @@
+1247 epochs of 30 s with a certain stage, 33 people, 65 scans; W N1 N2 N3 [708, 339, 200, 0]
+0. same index as coupling.py: r over people 0.99997; their version against share asleep rho -0.43
+1. share of time asleep: mean 0.44, sd 0.33, from 0.00 to 1.00; never asleep 5, always asleep 2
+2. people, mean index against share asleep: rho -0.43 [-0.72, -0.07]
+3. telling sleep from wake with the index: AUC 0.76 over all epochs, 0.78 inside a person (22 people with both)
+4. scored wake only: the index differs between people by sd 0.44 (29 people); inside a person it falls from wake to sleep by 0.42 on average (in 20 of 22)
+5. place on the index, 1 = most alert of 33, with share asleep. Asleep 5% or less: [(1, 0.0), (2, 0.0), (3, 0.0), (4, 0.0), (13, 0.03), (29, 0.0), (33, 0.05)] | asleep 80% or more: [(17, 0.88), (23, 0.97), (25, 1.0), (26, 1.0), (27, 0.93), (30, 0.85)]
+6. first scan against second (31 people): index r 0.58, share asleep r 0.24; change in index against change in share asleep r -0.55
+7. known answers: an index made from the stages plus noise rho -0.89; people shuffled rho -0.02
+8. rough sums: noise in one person's coupling 0.108; expected rho between people -0.34 with a perfect measure (chance of p < .05 59%), -0.15 with this index (19%)
+9. other simple EEG measures, same people: rho with share asleep over people | spread of awake people / fall from wake to sleep inside a person | AUC inside a person
+   the index                                          rho -0.43 [-0.72, -0.07] | 0.44 / 0.42 | 0.78
+   alpha above its neighbours (no theta below 5 Hz)   rho -0.30 [-0.66, 0.11] | 0.31 / 0.25 | 0.73
+   alpha alone                                        rho -0.19 [-0.53, 0.19] | 0.66 / 0.31 | 0.74
+   minus theta, all channels (no alpha)               rho 0.02 [-0.33, 0.34] | 0.61 / 0.03 | 0.57
+   minus delta, all channels                          rho -0.05 [-0.45, 0.32] | 0.52 / 0.16 | 0.63
+   beta minus theta, all channels (no alpha)          rho -0.26 [-0.58, 0.09] | 0.55 / 0.13 | 0.64

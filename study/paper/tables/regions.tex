@@ -1,0 +1,26 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{Regional signals. Every model listed was trained and scored on the six regional signals after the global signal had been regressed out of them; UnEBOLT and NeuroBOLT, never the best network of a set, were not trained again. $r$ is the mean over regions and participants. ``CABLE minus model'': mean difference over the 93 participants with half the width of its 95\% interval; ``above'': number of participants in whom CABLE was more accurate. The comparison of CABLE with the best network of each set on its own input was prespecified (table~\ref{tab:tests}), the other differences were not.}
+\label{tab:regions}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+ & & Penn & NAT- & Odd- & Develop- & All & \multicolumn{2}{c}{CABLE minus model} \\
+\cmidrule(l){8-9}
+Model & Input & State & VIEW & ball & ment & & mean & above \\
+\emph{Participants} & & 32 & 22 & 17 & 22 & 93 & 93 & of 93 \\
+\midrule
+\textbf{CABLE} & aligned features & \textbf{0.21} & \textbf{0.19} & \textbf{0.13} & \textbf{0.26} & \textbf{0.20} &  &  \\
+Linear model & aligned features & 0.20 & 0.19 & 0.13 & 0.25 & 0.20 & 0.008 $\pm$ 0.003 & 65 \\
+ & Morlet energies & 0.16 & 0.14 & 0.09 & 0.18 & 0.15 & 0.057 $\pm$ 0.008 & 91 \\
+\addlinespace
+MEL network & aligned features & 0.20 & 0.18 & 0.13 & 0.25 & 0.19 & 0.011 $\pm$ 0.004 & 69 \\
+ & Morlet energies & 0.17 & 0.14 & 0.09 & 0.19 & 0.15 & 0.052 $\pm$ 0.008 & 86 \\
+SIREN & aligned features & 0.22 & 0.18 & 0.13 & 0.27 & 0.21 & $-$0.002 $\pm$ 0.006 & 51 \\
+ & EEG & 0.17 & 0.15 & 0.08 & 0.22 & 0.16 & 0.043 $\pm$ 0.008 & 82 \\
+SPaRCNet & aligned features & 0.19 & 0.14 & 0.08 & 0.24 & 0.17 & 0.036 $\pm$ 0.008 & 79 \\
+ & EEG & 0.12 & 0.11 & 0.06 & 0.19 & 0.12 & 0.083 $\pm$ 0.010 & 91 \\
+\bottomrule
+\end{tabular}
+\end{table}

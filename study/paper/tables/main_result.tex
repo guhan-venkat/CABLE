@@ -1,0 +1,35 @@
+% made by make_tables.py from the result files
+\begin{table}[tb]
+\caption{Accuracy in held-out participants. Left: models trained on other participants of the same data set. Right: models trained on the development data alone and tested at two further sites. $r$ is the mean over seven signals and over participants. ``CABLE minus model'' gives the mean difference in $r$ with half the width of its 95\% interval; ``above'' is the number of participants in whom CABLE was more accurate. NeuroBOLT is compared on the development data only (section~\ref{sec:networks}); CABLE's difference from it there was 0.117 $\pm$ 0.020 (22 of 22). $^\dagger$Not prespecified (the comparison with the MEL ridge was prespecified for the Penn State and development data). The averages over data sets summarize comparisons that were prespecified for each set, those with SIREN, SPaRCNet and UnEBOLT in the Penn State and development data for an earlier version of CABLE, which was ahead by 0.026 (0.013 to 0.039), 0.055 and 0.065 in the Penn State data. In the development data the body signals include muscle and eye channels, which carry some EEG. $^\ddagger$The single linear model.}
+\label{tab:main}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2.1pt}
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Held-out participants, $r$} & \multicolumn{2}{c}{CABLE minus model} & \multicolumn{2}{c}{New site, $r$} & \multicolumn{2}{c}{CABLE minus model} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+ & Penn & NAT- & Odd- & Develop- & mean & above & UCL & Odd- & mean & above \\
+Model & State & VIEW & ball & ment & & & & ball & & \\
+\emph{Participants} & 32 & 22 & 17 & 22 & 93 & of 93 & 16 & 17 & 33 & of 33 \\
+\midrule
+\textbf{CABLE} & \textbf{0.40} & \textbf{0.34} & \textbf{0.21} & \textbf{0.44} &  &  & \textbf{0.21} & \textbf{0.19} &  &  \\
+Single linear model$^\dagger$ & 0.38 & 0.33 & 0.21 & 0.42 & 0.012 $\pm$ 0.004 & 79 & 0.21 & 0.18 & 0.004 $\pm$ 0.007 & 21 \\
+Linear model without alignment$^\dagger$ & 0.36 & 0.31 & 0.19 & 0.40 & 0.033 $\pm$ 0.007 & 80 & 0.18 & 0.17 & 0.024 $\pm$ 0.011 & 28 \\
+\addlinespace
+SIREN & 0.36 & 0.31 & 0.16 & 0.39 & 0.041 $\pm$ 0.010 & 75 & 0.17 & 0.15 & 0.037 $\pm$ 0.018 & 27 \\
+MEL network & 0.34 & 0.30 & 0.17 & 0.39 & 0.049 $\pm$ 0.009 & 85 & 0.16 & 0.15 & 0.045 $\pm$ 0.018 & 27 \\
+SPaRCNet & 0.33 & 0.29 & 0.16 & 0.38 & 0.058 $\pm$ 0.009 & 84 & 0.14 & 0.15 & 0.052 $\pm$ 0.024 & 29 \\
+UnEBOLT & 0.32 & 0.28 & 0.16 & 0.33 & 0.075 $\pm$ 0.010 & 87 & 0.15 & 0.15 & 0.045 $\pm$ 0.018 & 28 \\
+NeuroBOLT & -- & -- & -- & 0.33 & -- &  & -- & -- & -- &  \\
+Network ensemble$^\dagger$ & 0.38 & 0.34 & 0.19 & 0.42 & 0.018 $\pm$ 0.007 & 67 & 0.18 & 0.17 & 0.020 $\pm$ 0.017 & 21 \\
+\addlinespace
+MEL ridge (linear)$^\dagger$ & 0.33 & 0.29 & 0.17 & 0.37 & 0.059 $\pm$ 0.008 & 89 & 0.16 & 0.16 & 0.035 $\pm$ 0.017 & 25 \\
+Mean EEG power & 0.27 & 0.27 & 0.15 & 0.32 & 0.099 $\pm$ 0.013 & 89 & 0.10 & 0.15 & 0.067 $\pm$ 0.024 & 27 \\
+Heart-rate baseline$^\dagger$ & 0.31 & 0.31 & 0.24 & 0.31 & 0.063 $\pm$ 0.028 & 60 & 0.26 & 0.24 & $-$0.055 $\pm$ 0.036 & 10 \\
+Trained heart-rate model$^\dagger$ & 0.32 & 0.33 & 0.23 & 0.32 & 0.057 $\pm$ 0.024 & 58 & 0.25 & 0.22 & $-$0.040 $\pm$ 0.034 & 11 \\
+\addlinespace
+Body signals alone$^\dagger$ & 0.36 & 0.42 & 0.26 & 0.42 & -- &  & -- & -- & -- &  \\
+\quad with CABLE added$^\dagger$ & 0.45 & 0.44$^\ddagger$ & 0.30 & 0.48 & -- &  & -- & -- & -- &  \\
+\bottomrule
+\end{tabular}
+\end{table}

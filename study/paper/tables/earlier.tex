@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\caption{Scores of earlier versions of CABLE from October 2026. Upper block: the data sets of the main comparison, as reported in our preprint \citep{venkat2026cable}, the Penn State and oddball data before we found the errors in our preprocessing. Lower block: nine data sets that take no part in the main comparison. The versions, the preprocessing and the scoring differ from those of this paper, so the values cannot be compared with table~\ref{tab:main}. In the lower block the models had been trained on the development data unless stated.}
+\label{tab:earlier}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.8cm}>{\raggedright\arraybackslash}p{3.9cm}r>{\raggedright\arraybackslash}p{5.0cm}@{}}
+\toprule
+Data set & State & Participants & Mean $r$ \\
+\midrule
+Development & rest, eyes closed & 22 & 0.44 (MEL network 0.37, MEL ridge 0.36, NeuroBOLT 0.33), each participant left out in turn; 0.41 (0.35, 0.33, 0.30) on 20 new splits \\
+Penn State & rest & 33 & 0.38 (MEL network 0.33, MEL ridge 0.31, NeuroBOLT 0.28), trained within the set; 0.31 (NeuroBOLT 0.25) after training on the development data \\
+NATVIEW & films & 21 & 0.15 over cortical signals (body signals alone 0.30), trained within the set \\
+Oddball & oddball task & 17 & 0.20 (MEL network 0.18, MEL ridge 0.19, NeuroBOLT 0.15), trained within the set; 0.18 (NeuroBOLT 0.16) after training on the development data \\
+\addlinespace
+NIH multi-echo set (figshare 28225415) \citep{bolt2025dataset} & rest, breathing task, button presses & 17 & 0.39; 0.41 after training on 66 participants \\
+MULTI-CLARID (ds005795) \citep{stadler2025clarid} & rest, eyes closed & 32 & 0.33; 0.37 after training on 66 participants \\
+Sungkyunkwan (ds006040) \citep{cha2026sustained} & rest, eyes closed & 25 & 0.20 with a reconstruction of CABLE; 0.34 when trained on five other sets (24 participants) \\
+ds007216 \citep{kucyi2026multisession} & rest, with questions about thoughts & 10 & 0.23 after training on 99 participants of six sets \\
+7~T set (Zenodo 15781280) \citep{sainzmartinez2025optimized} & rest, eyes open & 8 & 0.18 \\
+ds002739 \citep{gherman2018human} & visual decisions & 20 & 0.15 when trained on five other sets \\
+CineBrain \citep{gao2025cinebrain} & television episodes & 6 & 0.10 when trained on five other sets \\
+Neurofeedback set (ds002336) \citep{lioi2020simultaneous} & motor imagery with feedback & 10 & 0.01; 0.02 after training on 66 participants \\
+ds006033 \citep{simistiraliwicki2025simultaneous} & inner speech & 2 & $-$0.03 after training on 99 participants of six sets \\
+\bottomrule
+\end{tabular}
+\end{table}

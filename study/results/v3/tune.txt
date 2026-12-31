@@ -1,0 +1,40 @@
+sparcnet, patience 6. reference: lr0.01_wd2_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+    r   test people  runs epoch  difference from the reference (SE over people)
+0.3280  0.3117     6   3.2   +0.0190 (0.0050)  ema  lr0.01_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3276  0.3139     6   3.5   +0.0191 (0.0060)  ema  lr0.003_wd2_drop0.3_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3188  0.3021     6   0.8   +0.0112 (0.0075)  ema  lr0.001_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3187  0.3035     6   2.3   +0.0101 (0.0059)  ema  lr0.01_wd0.5_drop0.3_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3183  0.3039     6   1.1   +0.0106 (0.0076)  ema  lr0.01_wd0.1_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3182  0.3016     6   1.3   +0.0090 (0.0063)  ema  lr0.003_wd0.1_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3160  0.3001     6   1.6   +0.0071 (0.0059)  ema  lr0.003_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3134  0.2936     6   2.1   +0.0259 (0.0086)  now  lr0.003_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3092  0.2956     6   3.5   +0.0000 (0.0000)  ema  lr0.01_wd2_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3053  0.2896     6   3.9   -0.0029 (0.0026)  ema  lr0.03_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3050  0.2941     6   3.0   +0.0176 (0.0095)  now  lr0.01_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.3010  0.2926     6   4.5   +0.0138 (0.0091)  now  lr0.003_wd2_drop0.3_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.2969  0.2901     6   1.6   +0.0116 (0.0091)  now  lr0.001_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.2956  0.2865     6   2.3   +0.0094 (0.0090)  now  lr0.003_wd0.1_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.2932  0.2805     6   5.7   +0.0057 (0.0068)  now  lr0.01_wd0.5_drop0.3_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.2920  0.2802     6   2.0   +0.0048 (0.0066)  now  lr0.01_wd0.1_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.2879  0.2782     6   4.6   +0.0000 (0.0000)  now  lr0.01_wd2_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+0.2864  0.2860     6   3.3   +0.0014 (0.0120)  now  lr0.03_wd0.5_drop0_batch64_run_const_rate100_rw0_lev_epochs100_win4800
+siren, patience 6. reference: lr0.0001_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+    r   test people  runs epoch  difference from the reference (SE over people)
+0.3589  0.3462     6  12.0   +0.0137 (0.0062)  ema  lr0.001_wd0.5_drop0.5_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3579  0.3353     6  10.6   +0.0121 (0.0058)  ema  lr0.0003_wd2_drop0.5_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3576  0.3410     6   9.1   +0.0131 (0.0042)  ema  lr0.0003_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3542  0.3362     6   8.5   +0.0000 (0.0000)  now  lr0.0001_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3499  0.3454     6   6.5   -0.0054 (0.0044)  now  lr0.0003_wd2_drop0.5_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3458  0.3364     6   6.3   -0.0099 (0.0075)  now  lr0.0003_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3454  0.3293     6   6.3   +0.0003 (0.0033)  ema  lr0.0003_wd0.5_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3453  0.3326     6   2.4   +0.0007 (0.0037)  ema  lr0.0003_wd2_drop0_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3448  0.3289     6   3.9   +0.0009 (0.0069)  ema  lr0.001_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3447  0.3254     6   7.7   -0.0114 (0.0070)  now  lr0.001_wd0.5_drop0.5_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3436  0.3304     6   8.9   +0.0000 (0.0000)  ema  lr0.0001_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3419  0.3226     6   3.0   -0.0121 (0.0064)  now  lr0.001_wd2_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3405  0.3363     6   2.3   -0.0136 (0.0074)  now  lr0.0003_wd2_drop0_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3396  0.3240     6   5.3   -0.0155 (0.0074)  now  lr0.0003_wd5_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3388  0.3307     6   5.0   -0.0174 (0.0076)  now  lr0.0003_wd0.5_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3385  0.3290     6   3.8   -0.0046 (0.0063)  ema  lr0.0003_wd5_drop0.3_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3349  0.3172     6   1.8   -0.0097 (0.0063)  ema  lr0.0001_wd0.5_drop0_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800
+0.3183  0.3091     6   2.3   -0.0365 (0.0069)  now  lr0.0001_wd0.5_drop0_batch64_run_const_rate100_rw0.1_lev_epochs100_win4800

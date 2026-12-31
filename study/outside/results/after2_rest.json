@@ -1,0 +1,798 @@
+{
+ "alpha rule, out": {
+  "Occipital pole": {
+   "mean": 0.1,
+   "lo": -0.0075,
+   "hi": 0.2074,
+   "p": 0.06681,
+   "n": 21,
+   "above": 14
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.098,
+   "lo": 0.0018,
+   "hi": 0.1941,
+   "p": 0.04386,
+   "n": 21,
+   "above": 14
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0915,
+   "lo": -0.0049,
+   "hi": 0.188,
+   "p": 0.0599,
+   "n": 21,
+   "above": 13
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0602,
+   "lo": -0.0326,
+   "hi": 0.1531,
+   "p": 0.19021,
+   "n": 21,
+   "above": 12
+  },
+  "mean of four": {
+   "mean": 0.0874,
+   "lo": -0.0066,
+   "hi": 0.1814,
+   "p": 0.06604,
+   "n": 21,
+   "above": 13
+  }
+ },
+ "alpha rule, off": {
+  "Occipital pole": {
+   "mean": 0.0916,
+   "lo": -0.0105,
+   "hi": 0.1937,
+   "p": 0.07369,
+   "n": 21,
+   "above": 12
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0804,
+   "lo": -0.0227,
+   "hi": 0.1835,
+   "p": 0.11765,
+   "n": 21,
+   "above": 12
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0771,
+   "lo": -0.0313,
+   "hi": 0.1854,
+   "p": 0.15367,
+   "n": 21,
+   "above": 11
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0662,
+   "lo": -0.0219,
+   "hi": 0.1543,
+   "p": 0.13204,
+   "n": 21,
+   "above": 10
+  },
+  "mean of four": {
+   "mean": 0.0788,
+   "lo": -0.0179,
+   "hi": 0.1755,
+   "p": 0.10268,
+   "n": 21,
+   "above": 12
+  }
+ },
+ "alpha rule, on": {
+  "Occipital pole": {
+   "mean": 0.1357,
+   "lo": 0.011,
+   "hi": 0.2605,
+   "p": 0.03271,
+   "n": 15,
+   "above": 12
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.1293,
+   "lo": -0.0031,
+   "hi": 0.2617,
+   "p": 0.05212,
+   "n": 15,
+   "above": 11
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.1239,
+   "lo": 0.0072,
+   "hi": 0.2406,
+   "p": 0.03485,
+   "n": 15,
+   "above": 10
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.088,
+   "lo": -0.0104,
+   "hi": 0.1864,
+   "p": 0.07764,
+   "n": 15,
+   "above": 10
+  },
+  "mean of four": {
+   "mean": 0.1192,
+   "lo": 0.0033,
+   "hi": 0.2352,
+   "p": 0.04126,
+   "n": 15,
+   "above": 10
+  }
+ },
+ "plain model minus alpha rule, out, mean of four": {
+  "mean": -0.0717,
+  "lo": -0.1577,
+  "hi": 0.0142,
+  "p": 0.09772,
+  "n": 21,
+  "above": 9
+ },
+ "plain model minus alpha rule, off, mean of four": {
+  "mean": -0.0709,
+  "lo": -0.1919,
+  "hi": 0.0501,
+  "p": 0.23514,
+  "n": 21,
+  "above": 8
+ },
+ "plain model minus alpha rule, on, mean of four": {
+  "mean": -0.0872,
+  "lo": -0.202,
+  "hi": 0.0275,
+  "p": 0.12555,
+  "n": 15,
+  "above": 3
+ },
+ "notch model minus alpha rule, out, mean of four": {
+  "mean": 0.0242,
+  "lo": -0.0485,
+  "hi": 0.0969,
+  "p": 0.49124,
+  "n": 21,
+  "above": 12
+ },
+ "notch model minus alpha rule, off, mean of four": {
+  "mean": 0.0011,
+  "lo": -0.1181,
+  "hi": 0.1203,
+  "p": 0.98513,
+  "n": 21,
+  "above": 12
+ },
+ "notch model minus alpha rule, on, mean of four": {
+  "mean": -0.0183,
+  "lo": -0.1297,
+  "hi": 0.0931,
+  "p": 0.71918,
+  "n": 15,
+  "above": 4
+ },
+ "plain predicted map, out against on": {
+  "group": 0.973,
+  "own": {
+   "mean": 0.5557,
+   "lo": 0.35,
+   "hi": 0.7615,
+   "p": 9e-05,
+   "n": 22,
+   "above": 18
+  },
+  "other_person": {
+   "mean": 0.4152,
+   "lo": 0.3783,
+   "hi": 0.4522,
+   "p": 0.0,
+   "n": 22,
+   "above": 22
+  }
+ },
+ "plain predicted map, out against off": {
+  "group": 0.984,
+  "own": {
+   "mean": 0.6605,
+   "lo": 0.527,
+   "hi": 0.7941,
+   "p": 0.0,
+   "n": 22,
+   "above": 21
+  },
+  "other_person": {
+   "mean": 0.4695,
+   "lo": 0.4314,
+   "hi": 0.5076,
+   "p": 0.0,
+   "n": 22,
+   "above": 22
+  }
+ },
+ "plain predicted map, off against on": {
+  "group": 0.98,
+  "own": {
+   "mean": 0.7224,
+   "lo": 0.582,
+   "hi": 0.8627,
+   "p": 0.0,
+   "n": 22,
+   "above": 21
+  },
+  "other_person": {
+   "mean": 0.3066,
+   "lo": 0.2198,
+   "hi": 0.3933,
+   "p": 0.0,
+   "n": 22,
+   "above": 21
+  }
+ },
+ "plain predicted course, out against on, same person and day": {
+  "cuneus": {
+   "own": {
+    "mean": 0.1625,
+    "lo": 0.0662,
+    "hi": 0.2588,
+    "p": 0.00232,
+    "n": 22,
+    "above": 18
+   },
+   "another_person": {
+    "mean": 0.1265,
+    "lo": 0.0994,
+    "hi": 0.1535,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0361,
+    "lo": -0.0496,
+    "hi": 0.1217,
+    "p": 0.39784,
+    "n": 22,
+    "above": 13
+   }
+  },
+  "Occipital pole": {
+   "own": {
+    "mean": 0.1254,
+    "lo": 0.0599,
+    "hi": 0.1908,
+    "p": 0.00096,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.0365,
+    "lo": 0.0231,
+    "hi": 0.0499,
+    "p": 1e-05,
+    "n": 22,
+    "above": 20
+   },
+   "difference": {
+    "mean": 0.0889,
+    "lo": 0.023,
+    "hi": 0.1548,
+    "p": 0.01159,
+    "n": 22,
+    "above": 16
+   }
+  },
+  "Lateral occipital cortex": {
+   "own": {
+    "mean": 0.1756,
+    "lo": 0.0874,
+    "hi": 0.2639,
+    "p": 0.00054,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.1087,
+    "lo": 0.0853,
+    "hi": 0.1322,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0669,
+    "lo": -0.0098,
+    "hi": 0.1436,
+    "p": 0.08408,
+    "n": 22,
+    "above": 14
+   }
+  }
+ },
+ "plain predicted course, out against off, same person and day": {
+  "cuneus": {
+   "own": {
+    "mean": 0.1784,
+    "lo": 0.0872,
+    "hi": 0.2696,
+    "p": 0.00031,
+    "n": 22,
+    "above": 19
+   },
+   "another_person": {
+    "mean": 0.1267,
+    "lo": 0.0995,
+    "hi": 0.154,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0517,
+    "lo": -0.0337,
+    "hi": 0.1371,
+    "p": 0.22303,
+    "n": 22,
+    "above": 13
+   }
+  },
+  "Occipital pole": {
+   "own": {
+    "mean": 0.1347,
+    "lo": 0.0681,
+    "hi": 0.2013,
+    "p": 0.00041,
+    "n": 22,
+    "above": 16
+   },
+   "another_person": {
+    "mean": 0.0652,
+    "lo": 0.0444,
+    "hi": 0.086,
+    "p": 0.0,
+    "n": 22,
+    "above": 19
+   },
+   "difference": {
+    "mean": 0.0696,
+    "lo": 0.0041,
+    "hi": 0.135,
+    "p": 0.03789,
+    "n": 22,
+    "above": 15
+   }
+  },
+  "Lateral occipital cortex": {
+   "own": {
+    "mean": 0.1854,
+    "lo": 0.0789,
+    "hi": 0.2919,
+    "p": 0.00174,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.1475,
+    "lo": 0.116,
+    "hi": 0.179,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0379,
+    "lo": -0.0634,
+    "hi": 0.1392,
+    "p": 0.44457,
+    "n": 22,
+    "above": 16
+   }
+  }
+ },
+ "plain predicted course, off against on, same person and day": {
+  "cuneus": {
+   "own": {
+    "mean": 0.1886,
+    "lo": 0.0952,
+    "hi": 0.282,
+    "p": 0.00019,
+    "n": 22,
+    "above": 16
+   },
+   "another_person": {
+    "mean": 0.0837,
+    "lo": 0.0517,
+    "hi": 0.1157,
+    "p": 1e-05,
+    "n": 22,
+    "above": 19
+   },
+   "difference": {
+    "mean": 0.1049,
+    "lo": 0.0323,
+    "hi": 0.1775,
+    "p": 0.00584,
+    "n": 22,
+    "above": 17
+   }
+  },
+  "Occipital pole": {
+   "own": {
+    "mean": 0.1454,
+    "lo": 0.0489,
+    "hi": 0.2419,
+    "p": 0.00436,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.0574,
+    "lo": 0.041,
+    "hi": 0.0737,
+    "p": 0.0,
+    "n": 22,
+    "above": 21
+   },
+   "difference": {
+    "mean": 0.0881,
+    "lo": 0.0005,
+    "hi": 0.1756,
+    "p": 0.04764,
+    "n": 22,
+    "above": 14
+   }
+  },
+  "Lateral occipital cortex": {
+   "own": {
+    "mean": 0.132,
+    "lo": 0.0161,
+    "hi": 0.2478,
+    "p": 0.02713,
+    "n": 22,
+    "above": 15
+   },
+   "another_person": {
+    "mean": 0.0977,
+    "lo": 0.0705,
+    "hi": 0.1249,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0343,
+    "lo": -0.069,
+    "hi": 0.1375,
+    "p": 0.49879,
+    "n": 22,
+    "above": 13
+   }
+  }
+ },
+ "notch predicted map, out against on": {
+  "group": 0.976,
+  "own": {
+   "mean": 0.544,
+   "lo": 0.3471,
+   "hi": 0.741,
+   "p": 6e-05,
+   "n": 22,
+   "above": 19
+  },
+  "other_person": {
+   "mean": 0.4237,
+   "lo": 0.3888,
+   "hi": 0.4586,
+   "p": 0.0,
+   "n": 22,
+   "above": 22
+  }
+ },
+ "notch predicted map, out against off": {
+  "group": 0.984,
+  "own": {
+   "mean": 0.6384,
+   "lo": 0.4943,
+   "hi": 0.7826,
+   "p": 0.0,
+   "n": 22,
+   "above": 20
+  },
+  "other_person": {
+   "mean": 0.5034,
+   "lo": 0.4586,
+   "hi": 0.5482,
+   "p": 0.0,
+   "n": 22,
+   "above": 22
+  }
+ },
+ "notch predicted map, off against on": {
+  "group": 0.99,
+  "own": {
+   "mean": 0.654,
+   "lo": 0.4875,
+   "hi": 0.8205,
+   "p": 1e-05,
+   "n": 22,
+   "above": 20
+  },
+  "other_person": {
+   "mean": 0.3286,
+   "lo": 0.2491,
+   "hi": 0.4082,
+   "p": 0.0,
+   "n": 22,
+   "above": 20
+  }
+ },
+ "notch predicted course, out against on, same person and day": {
+  "cuneus": {
+   "own": {
+    "mean": 0.1787,
+    "lo": 0.0772,
+    "hi": 0.2802,
+    "p": 0.00162,
+    "n": 22,
+    "above": 18
+   },
+   "another_person": {
+    "mean": 0.1447,
+    "lo": 0.1168,
+    "hi": 0.1727,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.034,
+    "lo": -0.0568,
+    "hi": 0.1248,
+    "p": 0.45216,
+    "n": 22,
+    "above": 13
+   }
+  },
+  "Occipital pole": {
+   "own": {
+    "mean": 0.2002,
+    "lo": 0.1014,
+    "hi": 0.299,
+    "p": 0.00054,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.1207,
+    "lo": 0.0872,
+    "hi": 0.1543,
+    "p": 0.0,
+    "n": 22,
+    "above": 20
+   },
+   "difference": {
+    "mean": 0.0795,
+    "lo": -0.004,
+    "hi": 0.163,
+    "p": 0.06078,
+    "n": 22,
+    "above": 14
+   }
+  },
+  "Lateral occipital cortex": {
+   "own": {
+    "mean": 0.2271,
+    "lo": 0.1226,
+    "hi": 0.3315,
+    "p": 0.00023,
+    "n": 22,
+    "above": 18
+   },
+   "another_person": {
+    "mean": 0.1657,
+    "lo": 0.1339,
+    "hi": 0.1975,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0614,
+    "lo": -0.024,
+    "hi": 0.1467,
+    "p": 0.1487,
+    "n": 22,
+    "above": 12
+   }
+  }
+ },
+ "notch predicted course, out against off, same person and day": {
+  "cuneus": {
+   "own": {
+    "mean": 0.1944,
+    "lo": 0.1022,
+    "hi": 0.2867,
+    "p": 0.00016,
+    "n": 22,
+    "above": 20
+   },
+   "another_person": {
+    "mean": 0.1456,
+    "lo": 0.1171,
+    "hi": 0.1741,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0488,
+    "lo": -0.0374,
+    "hi": 0.1351,
+    "p": 0.25443,
+    "n": 22,
+    "above": 14
+   }
+  },
+  "Occipital pole": {
+   "own": {
+    "mean": 0.2329,
+    "lo": 0.1321,
+    "hi": 0.3336,
+    "p": 9e-05,
+    "n": 22,
+    "above": 18
+   },
+   "another_person": {
+    "mean": 0.1651,
+    "lo": 0.1233,
+    "hi": 0.2069,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.0678,
+    "lo": -0.0148,
+    "hi": 0.1503,
+    "p": 0.10213,
+    "n": 22,
+    "above": 14
+   }
+  },
+  "Lateral occipital cortex": {
+   "own": {
+    "mean": 0.2437,
+    "lo": 0.1274,
+    "hi": 0.36,
+    "p": 0.00031,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.2077,
+    "lo": 0.1686,
+    "hi": 0.2467,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.036,
+    "lo": -0.0698,
+    "hi": 0.1419,
+    "p": 0.48488,
+    "n": 22,
+    "above": 14
+   }
+  }
+ },
+ "notch predicted course, off against on, same person and day": {
+  "cuneus": {
+   "own": {
+    "mean": 0.1998,
+    "lo": 0.102,
+    "hi": 0.2976,
+    "p": 0.00015,
+    "n": 22,
+    "above": 17
+   },
+   "another_person": {
+    "mean": 0.097,
+    "lo": 0.0628,
+    "hi": 0.1312,
+    "p": 1e-05,
+    "n": 22,
+    "above": 20
+   },
+   "difference": {
+    "mean": 0.1028,
+    "lo": 0.0282,
+    "hi": 0.1774,
+    "p": 0.00806,
+    "n": 22,
+    "above": 17
+   }
+  },
+  "Occipital pole": {
+   "own": {
+    "mean": 0.2044,
+    "lo": 0.0841,
+    "hi": 0.3246,
+    "p": 0.00171,
+    "n": 22,
+    "above": 19
+   },
+   "another_person": {
+    "mean": 0.1313,
+    "lo": 0.0966,
+    "hi": 0.166,
+    "p": 0.0,
+    "n": 22,
+    "above": 21
+   },
+   "difference": {
+    "mean": 0.0731,
+    "lo": -0.0231,
+    "hi": 0.1692,
+    "p": 0.12979,
+    "n": 22,
+    "above": 14
+   }
+  },
+  "Lateral occipital cortex": {
+   "own": {
+    "mean": 0.1728,
+    "lo": 0.0451,
+    "hi": 0.3004,
+    "p": 0.01015,
+    "n": 22,
+    "above": 15
+   },
+   "another_person": {
+    "mean": 0.1438,
+    "lo": 0.1077,
+    "hi": 0.1799,
+    "p": 0.0,
+    "n": 22,
+    "above": 22
+   },
+   "difference": {
+    "mean": 0.029,
+    "lo": -0.0774,
+    "hi": 0.1353,
+    "p": 0.57822,
+    "n": 22,
+    "above": 14
+   }
+  }
+ },
+ "cuneus: people whose real signal falls in the flicker": {
+  "n": 13,
+  "r": {
+   "mean": 0.193,
+   "lo": 0.0782,
+   "hi": 0.3077,
+   "p": 0.00537,
+   "n": 13,
+   "above": 11
+  }
+ },
+ "cuneus: people whose real signal rises": {
+  "n": 8,
+  "r": {
+   "mean": -0.0229,
+   "lo": -0.1095,
+   "hi": 0.0636,
+   "p": 0.54688,
+   "n": 8,
+   "above": 3
+  }
+ },
+ "cuneus: size of the real response against size of the predicted one over people": {
+  "rho": 0.219,
+  "p_permutation": 0.3305,
+  "n": 21,
+  "predicted_falls": 17
+ }
+}

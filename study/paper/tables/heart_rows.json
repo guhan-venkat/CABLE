@@ -1,0 +1,73 @@
+[
+[
+"As tested",
+"main / all"
+],
+[
+"Beats found from past samples only: our detector",
+"gain, beats: own finder on the last 60 s before each moment / pooled"
+],
+[
+"\\quad a detector running strictly forwards",
+"gain, beats: online (strictly forward) / pooled"
+],
+[
+"\\quad a simple threshold",
+"gain, beats: online_pt / pooled"
+],
+null,
+[
+"Refitted: own heart rate, correct time",
+"refit: own / gain"
+],
+[
+"\\quad own heart rate, 2.4~s older",
+"refit: heart +2 s older / gain"
+],
+[
+"\\quad own heart rate, 8~s older",
+"refit: heart +8 s older / gain"
+],
+[
+"\\quad own heart rate, 24~s older",
+"refit: heart +24 s older / gain"
+],
+[
+"\\quad heart rate of another participant",
+"refit: other person, mean of 3"
+],
+[
+"\\quad heart rate without the spread",
+"refit: rate only / gain"
+],
+[
+"\\quad spread without heart rate",
+"refit: spread only / gain"
+],
+null,
+[
+"Volumes with head displacement below 0.2~mm",
+"still volumes (FD < .2 mm): gain / pooled"
+],
+[
+"Head movement regressed out of both sides",
+"movement regressed out of both sides: gain / pooled"
+],
+[
+"Six regions, global signal removed",
+"regions, own predicted global taken out: gain / pooled"
+],
+null,
+[
+"Below 0.02~Hz",
+"band below .02 Hz: gain / pooled"
+],
+[
+"0.02 to 0.05~Hz",
+"band .02 to .05 Hz: gain / pooled"
+],
+[
+"0.05 to 0.15~Hz",
+"band .05 to .15 Hz: gain / pooled"
+]
+]

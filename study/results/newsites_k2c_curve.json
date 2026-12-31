@@ -1,0 +1,1 @@
+{"curve": 0.2445, "EEG minus curve": {"mean": -0.0333, "low": -0.0854, "high": 0.0188, "up": 5, "n": 17, "p": 0.19238}, "EEG and heart minus curve": {"mean": 0.0353, "low": -0.0061, "high": 0.0767, "up": 12, "n": 17, "p": 0.08915}}

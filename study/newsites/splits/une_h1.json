@@ -1,0 +1,53 @@
+{
+ "train": [
+  "sub01-scan01",
+  "sub02-scan01",
+  "sub04-scan01",
+  "sub05-scan01",
+  "sub06-scan01",
+  "sub07-scan01",
+  "sub07-scan02",
+  "sub08-scan01",
+  "sub08-scan02",
+  "sub10-scan02",
+  "sub11-scan01",
+  "sub12-scan01",
+  "sub12-scan02",
+  "sub13-scan01",
+  "sub13-scan02",
+  "sub14-scan01",
+  "sub14-scan02",
+  "sub16-scan01",
+  "sub17-scan02",
+  "sub18-scan01",
+  "sub19-scan02",
+  "sub20-scan01",
+  "sub20-scan02",
+  "sub22-scan01"
+ ],
+ "val": [
+  "sub03-scan02",
+  "sub09-scan01",
+  "sub09-scan02",
+  "sub15-scan01",
+  "sub21-scan01"
+ ],
+ "test": [
+  "sub32-scan01",
+  "sub35-scan01",
+  "sub36-scan01",
+  "sub37-scan01",
+  "sub38-scan01",
+  "sub39-scan01",
+  "sub40-scan01",
+  "sub42-scan01",
+  "sub43-scan01",
+  "sub44-scan01",
+  "sub45-scan01",
+  "sub46-scan01",
+  "sub47-scan01",
+  "sub48-scan01",
+  "sub49-scan01",
+  "sub50-scan01"
+ ]
+}

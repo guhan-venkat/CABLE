@@ -1,0 +1,178 @@
+UCL set, heartbeat step, EEG only. Made by run.sh; what each part tests is written at the top of its script.
+
+== timing.py: is person 32's export cut at the right sample (35 for comparison)
+32 cut at sample 28946 | first noise after the mark, ms 4.0 | last noise after last volume's end, ms 8.0 | match with the mean volume: before the first 0.0 first 1.0 lowest inside 1.0 last 1.0 after the last -0.005 | best lag (r, samples of 4 ms): all (0.659, 0) first third (0.652, 0) last third (0.673, 0)
+35 cut at sample 0 | first noise after the mark, ms 1.8 | last noise after last volume's end, ms 7.8 | match with the mean volume: before the first -0.003 first 0.999 lowest inside 0.999 last 1.0 after the last -0.034 | best lag (r, samples of 4 ms): all (0.868, 0) first third (0.833, 0) last third (0.873, 0)
+
+== kernel.py: the authors' step written as weights on 31 beats, this beat in the middle
+32 channels 63 beats 745 median RR s 0.868 | r(before, export) 1-12 Hz 0.594
+window 0.1 to 0.5 s: explains 0.953 of what was removed; sum of weights 0.999; weights x 1000 from beat -15 to +15:
+   -5 -2 1 -2 -4 42 43 46 41 47 42 43 48 51 62 98 66 50 41 39 41 45 37 43 47 45 -2 1 -2 -2 -2
+35 channels 61 beats 598 median RR s 1.044 | r(before, export) 1-12 Hz 0.843
+window 0.1 to 0.5 s: explains 0.784 of what was removed; sum of weights 0.995; weights x 1000 from beat -15 to +15:
+   -5 0 -4 2 2 48 50 38 45 47 40 48 50 42 48 83 51 46 52 49 43 40 44 42 43 46 1 -1 2 -3 6
+36 channels 59 beats 749 median RR s 0.868 | r(before, export) 1-12 Hz 0.451
+window 0.1 to 0.5 s: explains 0.916 of what was removed; sum of weights 0.996; weights x 1000 from beat -15 to +15:
+   4 -1 1 -1 -7 40 38 48 44 49 52 47 44 35 43 150 41 37 42 40 41 48 41 47 39 41 1 -2 -0 -7 0
+37 channels 63 beats 750 median RR s 0.856 | r(before, export) 1-12 Hz 0.494
+window 0.1 to 0.5 s: explains 0.973 of what was removed; sum of weights 1.000; weights x 1000 from beat -15 to +15:
+   -3 5 0 -6 3 46 37 40 45 40 40 43 45 50 54 121 53 49 45 37 41 43 45 41 41 46 1 1 -4 -0 1
+38 channels 62 beats 804 median RR s 0.804 | r(before, export) 1-12 Hz 0.661
+window 0.1 to 0.5 s: explains 0.947 of what was removed; sum of weights 1.001; weights x 1000 from beat -15 to +15:
+   -2 -2 3 -4 3 42 44 42 46 49 49 53 44 50 50 67 52 46 49 43 46 43 43 43 48 47 -0 2 2 3 1
+39 channels 63 beats 635 median RR s 1.016 | r(before, export) 1-12 Hz 0.659
+window 0.1 to 0.5 s: explains 0.958 of what was removed; sum of weights 1.000; weights x 1000 from beat -15 to +15:
+   -0 2 2 -2 -2 46 48 47 50 49 44 48 40 48 40 75 42 51 46 45 49 45 49 45 48 48 -2 1 -3 1 1
+40 channels 63 beats 769 median RR s 0.84 | r(before, export) 1-12 Hz 0.587
+window 0.1 to 0.5 s: explains 0.941 of what was removed; sum of weights 0.999; weights x 1000 from beat -15 to +15:
+   4 -3 -2 -3 1 44 44 44 39 45 41 46 44 46 55 109 56 46 48 40 41 42 44 45 44 40 -1 1 -1 -2 2
+42 channels 59 beats 611 median RR s 1.06 | r(before, export) 1-12 Hz 0.678
+window 0.1 to 0.5 s: explains 0.933 of what was removed; sum of weights 1.000; weights x 1000 from beat -15 to +15:
+   -1 -2 -0 -3 -6 40 35 38 37 37 41 48 54 56 74 103 75 60 51 44 38 37 38 40 39 41 -10 -4 -4 1 5
+43 channels 63 beats 833 median RR s 0.776 | r(before, export) 1-12 Hz 0.501
+window 0.1 to 0.5 s: explains 0.954 of what was removed; sum of weights 0.999; weights x 1000 from beat -15 to +15:
+   2 -0 2 -1 5 47 46 43 43 39 34 42 44 48 60 103 62 47 47 42 39 40 42 48 44 47 -1 -5 -4 -1 -5
+44 channels 63 beats 607 median RR s 1.068 | r(before, export) 1-12 Hz 0.8
+window 0.1 to 0.5 s: explains 0.898 of what was removed; sum of weights 1.000; weights x 1000 from beat -15 to +15:
+   -2 -3 -2 -2 0 41 42 41 38 43 40 51 48 59 60 82 63 56 51 45 46 42 44 44 47 40 -2 -3 -4 -3 -3
+45 channels 63 beats 711 median RR s 0.912 | r(before, export) 1-12 Hz 0.775
+window 0.1 to 0.5 s: explains 0.947 of what was removed; sum of weights 0.999; weights x 1000 from beat -15 to +15:
+   -1 2 -0 1 -5 44 46 49 47 43 47 46 46 49 46 71 46 46 47 48 47 44 45 47 47 47 -2 0 2 0 3
+46 channels 60 beats 661 median RR s 0.98 | r(before, export) 1-12 Hz 0.744
+window 0.1 to 0.5 s: explains 0.951 of what was removed; sum of weights 1.001; weights x 1000 from beat -15 to +15:
+   3 2 -3 -1 1 44 53 44 45 48 46 47 47 48 47 59 43 49 49 51 47 49 43 50 48 44 -0 -6 1 3 -3
+47 channels 59 beats 681 median RR s 0.956 | r(before, export) 1-12 Hz 0.816
+window 0.1 to 0.5 s: explains 0.858 of what was removed; sum of weights 1.001; weights x 1000 from beat -15 to +15:
+   1 -2 -2 4 2 49 45 43 44 51 50 50 46 48 46 54 45 49 53 51 48 43 42 47 54 50 -2 -1 -1 -5 -3
+48 channels 63 beats 754 median RR s 0.856 | r(before, export) 1-12 Hz 0.719
+window 0.1 to 0.5 s: explains 0.956 of what was removed; sum of weights 1.002; weights x 1000 from beat -15 to +15:
+   -4 -0 3 0 1 47 46 45 45 46 44 47 41 49 52 75 53 52 43 45 48 46 45 44 47 45 -0 -1 3 -2 -5
+49 channels 63 beats 700 median RR s 0.924 | r(before, export) 1-12 Hz 0.818
+window 0.1 to 0.5 s: explains 0.930 of what was removed; sum of weights 0.999; weights x 1000 from beat -15 to +15:
+   1 0 -1 3 -0 48 45 50 48 45 44 48 47 47 48 60 45 48 48 42 46 48 50 43 48 46 2 -0 -4 -1 4
+50 channels 61 beats 701 median RR s 0.92 | r(before, export) 1-12 Hz 0.739
+window 0.1 to 0.5 s: explains 0.954 of what was removed; sum of weights 0.998; weights x 1000 from beat -15 to +15:
+   1 1 -3 -3 -1 49 47 46 51 44 45 48 46 44 48 71 47 44 44 48 47 46 46 48 42 52 2 -1 -2 -2 3
+
+== segment.py: where a beat's segment starts
+32 median RR 0.868 | switch from the previous beat's template to this one's, s after the mark: -0.164 | over channels 10-50-90 %: [-0.184, -0.172, -0.157] | short intervals -0.144 long intervals -0.188
+35 median RR 1.044 | switch from the previous beat's template to this one's, s after the mark: -0.248 | over channels 10-50-90 %: [-0.268, -0.252, -0.184] | short intervals -0.144 long intervals -0.344
+36 median RR 0.868 | switch from the previous beat's template to this one's, s after the mark: -0.368 | over channels 10-50-90 %: [-0.381, -0.368, -0.364] | short intervals -0.344 long intervals -0.38
+37 median RR 0.856 | switch from the previous beat's template to this one's, s after the mark: -0.216 | over channels 10-50-90 %: [-0.239, -0.22, -0.208] | short intervals -0.192 long intervals -0.264
+38 median RR 0.804 | switch from the previous beat's template to this one's, s after the mark: -0.044 | over channels 10-50-90 %: [-0.052, -0.048, -0.04] | short intervals -0.016 long intervals -0.076
+39 median RR 1.016 | switch from the previous beat's template to this one's, s after the mark: -0.204 | over channels 10-50-90 %: [-0.219, -0.2, -0.192] | short intervals -0.128 long intervals -0.292
+40 median RR 0.84 | switch from the previous beat's template to this one's, s after the mark: -0.22 | over channels 10-50-90 %: [-0.235, -0.22, -0.208] | short intervals -0.168 long intervals -0.224
+42 median RR 1.06 | switch from the previous beat's template to this one's, s after the mark: -0.192 | over channels 10-50-90 %: [-0.212, -0.196, -0.187] | short intervals -0.176 long intervals -0.232
+43 median RR 0.776 | switch from the previous beat's template to this one's, s after the mark: -0.184 | over channels 10-50-90 %: [-0.224, -0.184, -0.176] | short intervals -0.152 long intervals -0.188
+44 median RR 1.068 | switch from the previous beat's template to this one's, s after the mark: -0.288 | over channels 10-50-90 %: [-0.288, -0.288, -0.28] | short intervals -0.244 long intervals -0.304
+45 median RR 0.912 | switch from the previous beat's template to this one's, s after the mark: -0.088 | over channels 10-50-90 %: [-0.096, -0.092, -0.085] | short intervals -0.04 long intervals -0.148
+46 median RR 0.98 | switch from the previous beat's template to this one's, s after the mark: -0.156 | over channels 10-50-90 %: [-0.16, -0.156, -0.148] | short intervals -0.128 long intervals -0.184
+47 median RR 0.956 | switch from the previous beat's template to this one's, s after the mark: -0.328 | over channels 10-50-90 %: [-0.345, -0.332, -0.323] | short intervals -0.264 long intervals -0.368
+48 median RR 0.856 | switch from the previous beat's template to this one's, s after the mark: -0.256 | over channels 10-50-90 %: [-0.264, -0.256, -0.252] | short intervals -0.236 long intervals -0.292
+49 median RR 0.924 | switch from the previous beat's template to this one's, s after the mark: -0.108 | over channels 10-50-90 %: [-0.112, -0.108, -0.104] | short intervals -0.064 long intervals -0.144
+50 median RR 0.92 | switch from the previous beat's template to this one's, s after the mark: -0.084 | over channels 10-50-90 %: [-0.128, -0.084, -0.076] | short intervals -0.044 long intervals -0.212
+
+== heart.py and summary.py: EEG without artefact through the step (AAS the authors', OBS that of ds003768), and the rebuilt step against the export
+16 people
+
+known  AAS:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  0.936 (0.927) | 0.058 (0.074) | 0.970 (0.962) | 0.942 (0.911)
+   theta  0.957 (0.935) | 0.043 (0.056) | 0.978 (0.972) | 0.972 (0.931)
+   alpha  0.956 (0.927) | 0.045 (0.060) | 0.977 (0.970) | 0.968 (0.940)
+   beta   0.960 (0.958) | 0.055 (0.058) | 0.972 (0.971) | 0.949 (0.942)
+   model's feature, r true-cleaned (lowest): {'theta': '0.956 (0.931)', 'alpha': '0.959 (0.931)', 'alertness': '0.970 (0.921)', 'all_bins': '0.932 (0.929)'}
+   jump at window edges, uV: median 1.734 (2.347) 95 % 6.140 (8.300) | elsewhere 0.345 (0.367) | EEG's own change per sample 1.583 (1.611) | error in volumes 1, 2, 299, 300 against the middle: [2.04, 1.75, 1.04, 1.15] max [4.17, 4.53, 1.41, 1.59]
+
+known  OBS:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  0.486 (0.337) | 0.423 (0.578) | 0.762 (0.653) | 0.617 (0.457)
+   theta  0.406 (0.299) | 0.575 (0.714) | 0.652 (0.536) | 0.661 (0.552)
+   alpha  0.956 (0.700) | 0.101 (0.262) | 0.950 (0.859) | 0.921 (0.789)
+   beta   1.141 (1.106) | 0.160 (0.256) | 0.927 (0.890) | 0.822 (0.715)
+   model's feature, r true-cleaned (lowest): {'theta': '0.679 (0.596)', 'alpha': '0.722 (0.402)', 'alertness': '0.798 (0.619)', 'all_bins': '0.840 (0.787)'}
+   jump at window edges, uV: median 3.411 (4.058) 95 % 14.915 (16.270) | elsewhere 0.731 (0.825) | EEG's own change per sample 1.377 (1.419) | error in volumes 1, 2, 299, 300 against the middle: [1.54, 2.55, 0.89, 0.79] max [2.51, 4.01, 1.0, 0.98]
+
+twin   AAS:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  0.950 (0.940) | 0.050 (0.065) | 0.975 (0.967) | 0.950 (0.924)
+   theta  0.954 (0.947) | 0.046 (0.052) | 0.976 (0.974) | 0.952 (0.942)
+   alpha  0.954 (0.947) | 0.046 (0.052) | 0.977 (0.974) | 0.953 (0.947)
+   beta   0.954 (0.949) | 0.049 (0.051) | 0.975 (0.974) | 0.954 (0.948)
+   model's feature, r true-cleaned (lowest): {'theta': '0.943 (0.934)', 'alpha': '0.940 (0.927)', 'alertness': '0.942 (0.937)', 'all_bins': '0.938 (0.935)'}
+   jump at window edges, uV: median 1.254 (2.396) 95 % 4.730 (9.490) | elsewhere 0.417 (0.630) | EEG's own change per sample 1.877 (2.796) | error in volumes 1, 2, 299, 300 against the middle: [1.15, 1.24, 1.16, 1.28] max [1.59, 1.64, 1.71, 1.85]
+
+twin   OBS:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  0.679 (0.449) | 0.404 (0.531) | 0.774 (0.685) | 0.648 (0.507)
+   theta  0.994 (0.947) | 0.100 (0.197) | 0.950 (0.901) | 0.901 (0.825)
+   alpha  1.007 (0.739) | 0.075 (0.275) | 0.962 (0.852) | 0.926 (0.732)
+   beta   1.050 (1.007) | 0.077 (0.142) | 0.963 (0.935) | 0.930 (0.820)
+   model's feature, r true-cleaned (lowest): {'theta': '0.866 (0.798)', 'alpha': '0.918 (0.524)', 'alertness': '0.894 (0.738)', 'all_bins': '0.899 (0.816)'}
+   jump at window edges, uV: median 3.463 (6.042) 95 % 19.600 (107.020) | elsewhere 0.307 (0.570) | EEG's own change per sample 1.918 (2.894) | error in volumes 1, 2, 299, 300 against the middle: [0.87, 0.94, 0.87, 0.82] max [1.18, 1.2, 1.47, 1.27]
+
+real   no step:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  1.958 (1.271) | 1.050 (2.252) | 0.685 (0.504) | 0.750 (0.417)
+   theta  2.088 (1.342) | 1.145 (5.190) | 0.673 (0.392) | 0.586 (0.255)
+   alpha  1.365 (1.156) | 0.428 (2.238) | 0.831 (0.537) | 0.849 (0.439)
+   beta   1.347 (1.234) | 0.364 (1.293) | 0.855 (0.651) | 0.915 (0.633)
+
+real   AAS:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  0.972 (0.859) | 0.080 (0.229) | 0.960 (0.879) | 0.956 (0.830)
+   theta  1.003 (0.986) | 0.073 (0.184) | 0.964 (0.912) | 0.957 (0.856)
+   alpha  0.996 (0.976) | 0.056 (0.134) | 0.972 (0.932) | 0.976 (0.937)
+   beta   1.144 (1.103) | 0.157 (0.358) | 0.929 (0.844) | 0.963 (0.869)
+
+real   OBS:   kept (lowest) | error/true (highest) | r of signal (lowest) | r of 2 s power course (lowest)
+   delta  0.581 (0.322) | 0.586 (0.685) | 0.655 (0.561) | 0.726 (0.544)
+   theta  1.002 (0.650) | 0.320 (0.630) | 0.843 (0.634) | 0.844 (0.516)
+   alpha  1.022 (0.649) | 0.254 (0.431) | 0.878 (0.758) | 0.898 (0.791)
+   beta   1.218 (1.141) | 0.281 (0.494) | 0.879 (0.789) | 0.934 (0.787)
+
+beats before / after the scan in the authors' file: {'32': (0, 0), '35': (125, 11), '36': (87, 9), '37': (146, 15), '38': (55, 28), '39': (74, 7), '40': (49, 10), '42': (82, 8), '43': (25, 17), '44': (21, 9), '45': (15, 11), '46': (32, 8), '47': (76, 9), '48': (30, 13), '49': (14, 10), '50': (14, 11)}
+shortest, median, longest interval between marks, s: {'32': [0.77, 0.87, 1.04], '35': [0.71, 1.04, 1.53], '36': [0.7, 0.86, 1.0], '37': [0.59, 0.85, 1.22], '38': [0.65, 0.8, 0.97], '39': [0.6, 1.01, 1.4], '40': [0.66, 0.84, 0.96], '42': [0.82, 1.06, 1.2], '43': [0.64, 0.78, 0.91], '44': [0.94, 1.06, 1.2], '45': [0.73, 0.91, 1.13], '46': [0.74, 0.98, 1.12], '47': [0.65, 0.96, 1.14], '48': [0.75, 0.86, 1.48], '49': [0.76, 0.92, 1.23], '50': [0.69, 0.92, 1.21]}
+per person, real AAS theta r, alpha r: {'32': (0.963, 0.965), '35': (0.975, 0.972), '36': (0.912, 0.964), '37': (0.934, 0.938), '38': (0.94, 0.969), '39': (0.956, 0.974), '40': (0.933, 0.972), '42': (0.965, 0.973), '43': (0.917, 0.932), '44': (0.973, 0.97), '45': (0.966, 0.977), '46': (0.974, 0.969), '47': (0.964, 0.974), '48': (0.961, 0.977), '49': (0.965, 0.977), '50': (0.968, 0.977)}
+per person, real no-step theta r: {'32': 0.609, '35': 0.845, '36': 0.412, '37': 0.46, '38': 0.541, '39': 0.628, '40': 0.495, '42': 0.679, '43': 0.392, '44': 0.766, '45': 0.714, '46': 0.782, '47': 0.696, '48': 0.671, '49': 0.674, '50': 0.739}
+per person, real OBS theta r: {'32': 0.792, '35': 0.895, '36': 0.634, '37': 0.777, '38': 0.744, '39': 0.847, '40': 0.785, '42': 0.832, '43': 0.685, '44': 0.908, '45': 0.847, '46': 0.887, '47': 0.843, '48': 0.853, '49': 0.843, '50': 0.881}
+
+== leftover.py: heartbeat left
+median over people: locked average uV, its chance | theta power by heart phase, chance | alpha, chance
+before   [31.05, 2.6, 1.164, 0.096, 0.764, 0.096] highest [52.6, 5.12, 1.993, 0.121, 1.705, 0.131]
+authors  [1.11, 1.395, 0.238, 0.098, 0.203, 0.097] highest [8.57, 2.03, 0.678, 0.13, 0.593, 0.116]
+rebuilt  [0.815, 1.385, 0.227, 0.099, 0.193, 0.095] highest [7.05, 2.14, 0.581, 0.118, 0.548, 0.129]
+obs      [1.005, 1.205, 0.292, 0.106, 0.248, 0.101] highest [5.49, 1.83, 0.627, 0.129, 0.479, 0.135]
+
+== realedges.py: jumps at the window edges, first and last volumes of the export
+person | export: largest change near an edge against its surroundings, where (ms), spread of the surroundings | rebuilt step with hard edges | edges moved at random
+32 (1.045, -16, 0.094) (1.701, -4, 0.077) (1.022, -4, 0.041)
+35 (1.034, 24, 0.051) (2.014, -4, 0.044) (1.021, -12, 0.026)
+36 (1.095, -4, 0.018) (3.09, -4, 0.017) (1.022, 12, 0.025)
+37 (1.01, -20, 0.032) (1.679, -4, 0.027) (1.013, -16, 0.041)
+38 (1.017, 4, 0.014) (1.417, -4, 0.013) (1.016, -16, 0.011)
+39 (1.002, 0, 0.021) (1.532, -4, 0.02) (1.005, -24, 0.014)
+40 (1.02, 0, 0.023) (1.733, -4, 0.024) (1.066, 4, 0.017)
+42 (1.047, -24, 0.023) (1.617, -4, 0.021) (1.03, -4, 0.014)
+43 (1.078, 4, 0.067) (2.208, -4, 0.067) (0.999, 24, 0.027)
+44 (1.016, -24, 0.026) (1.35, -4, 0.028) (1.026, -20, 0.021)
+45 (1.049, 12, 0.038) (1.602, -4, 0.035) (1.01, -16, 0.019)
+46 (0.999, -20, 0.024) (1.29, -4, 0.024) (1.013, 0, 0.03)
+47 (0.994, -24, 0.034) (1.61, -4, 0.035) (1.026, -24, 0.023)
+48 (1.029, 16, 0.011) (1.667, -4, 0.011) (1.035, -12, 0.011)
+49 (1.011, -12, 0.015) (1.658, -4, 0.015) (1.008, 24, 0.015)
+50 (1.025, -4, 0.021) (2.11, -4, 0.02) (1.024, -24, 0.017)
+median over people [1.022, 1.663, 1.022]
+
+person first/mid second/mid last-but-one/mid last/mid | 1-45 Hz: first/mid last/mid | largest uV first, last, any | share of samples over 500 uV first, last, all
+32 1.16 1.05 1.22 1.03 1.25 1.14 | 90 119 194 | 0.0000 0.0000 0.0000
+35 0.54 1.02 1.52 1.11 0.81 0.75 | 1384 130 1384 | 0.3889 0.0000 0.0025
+36 0.93 0.64 0.66 0.77 1.28 0.94 | 108 195 677 | 0.0000 0.0000 0.0144
+37 1.21 0.76 1.32 1.01 1.97 0.85 | 195 79 253 | 0.0000 0.0000 0.0000
+38 1.74 1.70 1.18 1.15 1.73 1.11 | 201 93 452 | 0.0000 0.0000 0.0000
+39 1.08 0.73 0.95 0.92 1.06 0.95 | 175 52 336 | 0.0000 0.0000 0.0000
+40 1.04 0.69 1.53 1.18 1.31 1.23 | 216 52 401 | 0.0000 0.0000 0.0000
+42 1.22 1.12 1.53 1.17 1.38 1.03 | 505 96 505 | 0.0019 0.0000 0.0000
+43 0.91 0.78 0.75 1.26 1.06 1.36 | 271 168 514 | 0.0000 0.0000 0.0000
+44 0.86 0.82 1.56 1.13 1.10 1.05 | 132 82 172 | 0.0000 0.0000 0.0000
+45 0.89 0.51 0.84 0.91 1.09 0.96 | 84 62 470 | 0.0000 0.0000 0.0000
+46 0.93 0.80 0.61 0.63 1.47 0.96 | 204 72 316 | 0.0000 0.0000 0.0000
+47 0.86 0.67 0.66 2.32 1.19 1.04 | 99 292 451 | 0.0000 0.0000 0.0000
+48 0.96 0.67 0.67 2.67 1.15 1.42 | 196 331 372 | 0.0000 0.0000 0.0000
+49 0.65 0.61 1.08 0.84 0.93 1.08 | 92 102 731 | 0.0000 0.0000 0.0006
+50 0.99 0.77 0.94 0.69 1.11 0.81 | 131 48 217 | 0.0000 0.0000 0.0000
+median [0.95, 0.77, 1.01, 1.07, 1.17, 1.03] max [1.74, 1.7, 1.56, 2.67, 1.97, 1.42]

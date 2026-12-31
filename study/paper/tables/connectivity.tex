@@ -1,0 +1,19 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{Functional connectivity in held-out participants: correlation between the 1{,}485 pairwise correlations of 55 cortical regions in the predicted and in the measured scan. Baseline: the mean connectivity of the training scans, the same for every test participant of a fold. ``Beyond the baseline'': the baseline was regressed out of both sides. Expected results had been written down first for the folds of BOLDFlow only (table~\ref{tab:published}). For the four sets we had expected the baseline to lead every model by at least 0.15; its lead over CABLE was 0.12 to 0.15. On the folds of BOLDFlow an estimate that adds the covariance of what CABLE leaves unexplained reached 0.697, the baseline 0.693.}
+\label{tab:connectivity}
+\fontsize{9}{11}\selectfont
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & Penn State & NATVIEW & Oddball & Development & All \\
+\emph{Participants} & 32 & 22 & 17 & 22 & 93 \\
+\midrule
+Baseline: mean of the training participants, no EEG & 0.66 & 0.61 & 0.64 & 0.70 & 0.65 \\
+CABLE & 0.52 & 0.48 & 0.52 & 0.58 & 0.52 \\
+UnEBOLT & 0.44 & 0.37 & 0.32 & 0.38 & 0.39 \\
+\addlinespace
+CABLE, beyond the baseline & 0.10 & 0.07 & 0.06 & 0.12 & 0.09 \\
+UnEBOLT, beyond the baseline & 0.03 & 0.01 & 0.00 & $-$0.03 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

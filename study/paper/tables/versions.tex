@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\caption{The version of the model used for each result. ``Chosen'': $g$ was chosen within the training participants and may be zero. ``Validation participants'': whether the participants on whom the networks were stopped were added to CABLE's training.}
+\label{tab:versions}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.2cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+Result & Linear models & Alertness term & Validation participants \\
+\midrule
+CABLE in tables~\ref{tab:main}, \ref{tab:published}, \ref{tab:regions}, \ref{tab:body}, \ref{tab:signals} and \ref{tab:connectivity} and in figures~\ref{fig:people}, \ref{fig:features}(f), \ref{fig:body}(a), (c), (d) and \ref{fig:heart}(a), (d) & 12 & chosen & no \\
+\quad at the new sites & 12 & none & no \\
+Single linear model; exchange, whitening, size, number of participants, delays (figures~\ref{fig:features}(a)--(c), (e), \ref{fig:body}(b)) & 1 & none & no \\
+Ingredients removed (figure~\ref{fig:features}(d)) & 1 & chosen & no \\
+Models trained without the body signals (section~\ref{sec:shared}) & 1 and 12 & none & no \\
+Primary tests on alertness, another run and missing volumes (table~\ref{tab:claims}) & 12 & chosen & yes \\
+EEG and heart rate without fMRI (upper block of table~\ref{tab:sources}) & 12 & chosen; UCL: none & yes \\
+Heart rate added to the EEG (test in 43 participants, figure~\ref{fig:heart}(b)) and missing volumes (figure~\ref{fig:gaps}); a participant's own fMRI (table~\ref{tab:own}; its last row: 12) & 12; NATVIEW: 1 & chosen; UCL and NATVIEW: none & yes \\
+Refitted rows of table~\ref{tab:heart}, time shift (figure~\ref{fig:heart}(c)) & 1 & as above & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

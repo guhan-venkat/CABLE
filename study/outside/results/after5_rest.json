@@ -1,0 +1,470 @@
+{
+ "plain follows the flicker, four regions, out against on": {
+  "a": {
+   "mean": 0.025,
+   "lo": -0.0884,
+   "hi": 0.1384,
+   "p": 0.64675,
+   "n": 21,
+   "above": 13
+  },
+  "b": {
+   "mean": -0.0039,
+   "lo": -0.1405,
+   "hi": 0.1327,
+   "p": 0.95305,
+   "n": 21,
+   "above": 11
+  },
+  "difference": {
+   "mean": 0.0289,
+   "lo": -0.0836,
+   "hi": 0.1414,
+   "p": 0.60271,
+   "n": 21,
+   "above": 10
+  }
+ },
+ "plain follows the flicker, four regions, out against off": {
+  "a": {
+   "mean": 0.025,
+   "lo": -0.0884,
+   "hi": 0.1384,
+   "p": 0.64675,
+   "n": 21,
+   "above": 13
+  },
+  "b": {
+   "mean": 0.0763,
+   "lo": -0.0335,
+   "hi": 0.186,
+   "p": 0.16044,
+   "n": 21,
+   "above": 13
+  },
+  "difference": {
+   "mean": -0.0512,
+   "lo": -0.1683,
+   "hi": 0.0659,
+   "p": 0.37064,
+   "n": 21,
+   "above": 8
+  }
+ },
+ "plain follows the flicker, four regions, off against on": {
+  "a": {
+   "mean": 0.0763,
+   "lo": -0.0335,
+   "hi": 0.186,
+   "p": 0.16044,
+   "n": 21,
+   "above": 13
+  },
+  "b": {
+   "mean": -0.0039,
+   "lo": -0.1405,
+   "hi": 0.1327,
+   "p": 0.95305,
+   "n": 21,
+   "above": 11
+  },
+  "difference": {
+   "mean": 0.0801,
+   "lo": -0.0033,
+   "hi": 0.1636,
+   "p": 0.05768,
+   "n": 21,
+   "above": 13
+  }
+ },
+ "plain follows the flicker, cuneus (sign turned), out against on": {
+  "a": {
+   "mean": 0.2179,
+   "lo": 0.1168,
+   "hi": 0.319,
+   "p": 0.00034,
+   "n": 21,
+   "above": 17
+  },
+  "b": {
+   "mean": 0.1153,
+   "lo": 0.0323,
+   "hi": 0.1983,
+   "p": 0.00902,
+   "n": 21,
+   "above": 16
+  },
+  "difference": {
+   "mean": 0.1026,
+   "lo": -0.003,
+   "hi": 0.2082,
+   "p": 0.05566,
+   "n": 21,
+   "above": 16
+  }
+ },
+ "plain follows the flicker, cuneus (sign turned), out against off": {
+  "a": {
+   "mean": 0.2179,
+   "lo": 0.1168,
+   "hi": 0.319,
+   "p": 0.00034,
+   "n": 21,
+   "above": 17
+  },
+  "b": {
+   "mean": 0.0946,
+   "lo": 0.0071,
+   "hi": 0.1822,
+   "p": 0.0362,
+   "n": 21,
+   "above": 14
+  },
+  "difference": {
+   "mean": 0.1233,
+   "lo": 0.0092,
+   "hi": 0.2373,
+   "p": 0.03631,
+   "n": 21,
+   "above": 14
+  }
+ },
+ "plain follows the flicker, cuneus (sign turned), off against on": {
+  "a": {
+   "mean": 0.0946,
+   "lo": 0.0071,
+   "hi": 0.1822,
+   "p": 0.0362,
+   "n": 21,
+   "above": 14
+  },
+  "b": {
+   "mean": 0.1153,
+   "lo": 0.0323,
+   "hi": 0.1983,
+   "p": 0.00902,
+   "n": 21,
+   "above": 16
+  },
+  "difference": {
+   "mean": -0.0207,
+   "lo": -0.0787,
+   "hi": 0.0374,
+   "p": 0.46862,
+   "n": 21,
+   "above": 10
+  }
+ },
+ "notch follows the flicker, four regions, out against on": {
+  "a": {
+   "mean": 0.2035,
+   "lo": 0.0931,
+   "hi": 0.3139,
+   "p": 0.00167,
+   "n": 21,
+   "above": 16
+  },
+  "b": {
+   "mean": 0.1083,
+   "lo": -0.0281,
+   "hi": 0.2447,
+   "p": 0.11294,
+   "n": 21,
+   "above": 13
+  },
+  "difference": {
+   "mean": 0.0952,
+   "lo": -0.0075,
+   "hi": 0.1979,
+   "p": 0.06381,
+   "n": 21,
+   "above": 13
+  }
+ },
+ "notch follows the flicker, four regions, out against off": {
+  "a": {
+   "mean": 0.2035,
+   "lo": 0.0931,
+   "hi": 0.3139,
+   "p": 0.00167,
+   "n": 21,
+   "above": 16
+  },
+  "b": {
+   "mean": 0.1953,
+   "lo": 0.0849,
+   "hi": 0.3057,
+   "p": 0.00165,
+   "n": 21,
+   "above": 16
+  },
+  "difference": {
+   "mean": 0.0082,
+   "lo": -0.1015,
+   "hi": 0.1179,
+   "p": 0.87738,
+   "n": 21,
+   "above": 9
+  }
+ },
+ "notch follows the flicker, four regions, off against on": {
+  "a": {
+   "mean": 0.1953,
+   "lo": 0.0849,
+   "hi": 0.3057,
+   "p": 0.00165,
+   "n": 21,
+   "above": 16
+  },
+  "b": {
+   "mean": 0.1083,
+   "lo": -0.0281,
+   "hi": 0.2447,
+   "p": 0.11294,
+   "n": 21,
+   "above": 13
+  },
+  "difference": {
+   "mean": 0.087,
+   "lo": 0.0061,
+   "hi": 0.168,
+   "p": 0.03503,
+   "n": 21,
+   "above": 15
+  }
+ },
+ "notch follows the flicker, cuneus (sign turned), out against on": {
+  "a": {
+   "mean": 0.2501,
+   "lo": 0.1522,
+   "hi": 0.3479,
+   "p": 6e-05,
+   "n": 21,
+   "above": 19
+  },
+  "b": {
+   "mean": 0.1504,
+   "lo": 0.0702,
+   "hi": 0.2307,
+   "p": 0.00091,
+   "n": 21,
+   "above": 18
+  },
+  "difference": {
+   "mean": 0.0996,
+   "lo": -0.0054,
+   "hi": 0.2046,
+   "p": 0.06069,
+   "n": 21,
+   "above": 15
+  }
+ },
+ "notch follows the flicker, cuneus (sign turned), out against off": {
+  "a": {
+   "mean": 0.2501,
+   "lo": 0.1522,
+   "hi": 0.3479,
+   "p": 6e-05,
+   "n": 21,
+   "above": 19
+  },
+  "b": {
+   "mean": 0.1311,
+   "lo": 0.0476,
+   "hi": 0.2146,
+   "p": 0.00387,
+   "n": 21,
+   "above": 16
+  },
+  "difference": {
+   "mean": 0.119,
+   "lo": 0.0063,
+   "hi": 0.2316,
+   "p": 0.03983,
+   "n": 21,
+   "above": 14
+  }
+ },
+ "notch follows the flicker, cuneus (sign turned), off against on": {
+  "a": {
+   "mean": 0.1311,
+   "lo": 0.0476,
+   "hi": 0.2146,
+   "p": 0.00387,
+   "n": 21,
+   "above": 16
+  },
+  "b": {
+   "mean": 0.1504,
+   "lo": 0.0702,
+   "hi": 0.2307,
+   "p": 0.00091,
+   "n": 21,
+   "above": 18
+  },
+  "difference": {
+   "mean": -0.0193,
+   "lo": -0.0745,
+   "hi": 0.0359,
+   "p": 0.47552,
+   "n": 21,
+   "above": 10
+  }
+ },
+ "map plain out, 64 regions": {
+  "r_group": 0.24,
+  "p_broken_link": 0.4056,
+  "person_by_person": {
+   "mean": 0.1161,
+   "lo": -0.013,
+   "hi": 0.2451,
+   "p": 0.0763,
+   "n": 21,
+   "above": 13
+  },
+  "p_broken_link_person": 0.3536
+ },
+ "map plain out, 60 regions, without the four": {
+  "r_group": 0.541,
+  "p_broken_link": 0.013,
+  "person_by_person": {
+   "mean": 0.2267,
+   "lo": 0.1283,
+   "hi": 0.325,
+   "p": 0.00019,
+   "n": 21,
+   "above": 17
+  },
+  "p_broken_link_person": 0.004
+ },
+ "map plain off, 64 regions": {
+  "r_group": 0.284,
+  "p_broken_link": 0.2867,
+  "person_by_person": {
+   "mean": 0.1845,
+   "lo": 0.0476,
+   "hi": 0.3215,
+   "p": 0.01213,
+   "n": 21,
+   "above": 16
+  },
+  "p_broken_link_person": 0.0779
+ },
+ "map plain off, 60 regions, without the four": {
+  "r_group": 0.538,
+  "p_broken_link": 0.013,
+  "person_by_person": {
+   "mean": 0.2858,
+   "lo": 0.1769,
+   "hi": 0.3946,
+   "p": 6e-05,
+   "n": 21,
+   "above": 20
+  },
+  "p_broken_link_person": 0.001
+ },
+ "map plain on, 64 regions": {
+  "r_group": 0.145,
+  "p_broken_link": 0.6034,
+  "person_by_person": {
+   "mean": 0.1291,
+   "lo": -0.0647,
+   "hi": 0.3228,
+   "p": 0.17188,
+   "n": 15,
+   "above": 10
+  },
+  "p_broken_link_person": 0.2727
+ },
+ "map plain on, 60 regions, without the four": {
+  "r_group": 0.449,
+  "p_broken_link": 0.0599,
+  "person_by_person": {
+   "mean": 0.3023,
+   "lo": 0.1675,
+   "hi": 0.4371,
+   "p": 0.0011,
+   "n": 15,
+   "above": 13
+  },
+  "p_broken_link_person": 0.001
+ },
+ "map notch out, 64 regions": {
+  "r_group": 0.539,
+  "p_broken_link": 0.024,
+  "person_by_person": {
+   "mean": 0.3036,
+   "lo": 0.1804,
+   "hi": 0.4268,
+   "p": 0.00012,
+   "n": 21,
+   "above": 17
+  },
+  "p_broken_link_person": 0.002
+ },
+ "map notch out, 60 regions, without the four": {
+  "r_group": 0.695,
+  "p_broken_link": 0.002,
+  "person_by_person": {
+   "mean": 0.3047,
+   "lo": 0.2041,
+   "hi": 0.4053,
+   "p": 2e-05,
+   "n": 21,
+   "above": 19
+  },
+  "p_broken_link_person": 0.001
+ },
+ "map notch off, 64 regions": {
+  "r_group": 0.573,
+  "p_broken_link": 0.014,
+  "person_by_person": {
+   "mean": 0.3564,
+   "lo": 0.226,
+   "hi": 0.4867,
+   "p": 0.00011,
+   "n": 21,
+   "above": 19
+  },
+  "p_broken_link_person": 0.001
+ },
+ "map notch off, 60 regions, without the four": {
+  "r_group": 0.693,
+  "p_broken_link": 0.001,
+  "person_by_person": {
+   "mean": 0.3624,
+   "lo": 0.2592,
+   "hi": 0.4655,
+   "p": 1e-05,
+   "n": 21,
+   "above": 19
+  },
+  "p_broken_link_person": 0.001
+ },
+ "map notch on, 64 regions": {
+  "r_group": 0.526,
+  "p_broken_link": 0.031,
+  "person_by_person": {
+   "mean": 0.319,
+   "lo": 0.1531,
+   "hi": 0.4849,
+   "p": 0.00208,
+   "n": 15,
+   "above": 12
+  },
+  "p_broken_link_person": 0.002
+ },
+ "map notch on, 60 regions, without the four": {
+  "r_group": 0.671,
+  "p_broken_link": 0.002,
+  "person_by_person": {
+   "mean": 0.3945,
+   "lo": 0.2723,
+   "hi": 0.5167,
+   "p": 0.00012,
+   "n": 15,
+   "above": 14
+  },
+  "p_broken_link_person": 0.001
+ }
+}

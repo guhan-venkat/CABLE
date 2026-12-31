@@ -1,0 +1,32 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{What the gain from heart rate depends on: change in $r$ when heart rate and the spread of the beat intervals were added to the EEG, in the 43 participants of the test (UCL, NATVIEW and five participants of the development data). Refitted rows use the single linear model. Head displacement was known in 38 participants.}
+\label{tab:heart}
+\fontsize{9}{11}\selectfont
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Gain in $r$ & 95\% interval & Participants with a gain \\
+\midrule
+As tested & 0.063 & 0.048 to 0.079 & 42 \\
+Beats found from past samples only: our detector & 0.053 & 0.037 to 0.069 & 37 \\
+\quad a detector running strictly forwards & 0.048 & 0.031 to 0.065 & 35 \\
+\quad a simple threshold & $-$0.018 & $-$0.037 to 0.002 & 18 \\
+\addlinespace
+Refitted: own heart rate, correct time & 0.061 & 0.047 to 0.076 & 42 \\
+\quad own heart rate, 2.4~s older & 0.020 & 0.012 to 0.027 & 33 \\
+\quad own heart rate, 8~s older & 0.005 & $-$0.001 to 0.011 & 27 \\
+\quad own heart rate, 24~s older & $-$0.002 & $-$0.004 to $-$0.001 & 12 \\
+\quad heart rate of another participant & $-$0.003 & $-$0.004 to $-$0.002 & 9 \\
+\quad heart rate without the spread & 0.056 & 0.040 to 0.071 & 39 \\
+\quad spread without heart rate & 0.005 & $-$0.002 to 0.012 & 25 \\
+\addlinespace
+Volumes with head displacement below 0.2~mm & 0.073 & 0.054 to 0.091 & 36 \\
+Head movement regressed out of both sides & 0.082 & 0.061 to 0.102 & 37 \\
+Six regions, global signal removed & 0.019 & 0.012 to 0.026 & 35 \\
+\addlinespace
+Below 0.02~Hz & 0.036 & 0.015 to 0.058 & 30 \\
+0.02 to 0.05~Hz & 0.032 & 0.013 to 0.052 & 33 \\
+0.05 to 0.15~Hz & 0.119 & 0.099 to 0.139 & 43 \\
+\bottomrule
+\end{tabular}
+\end{table}

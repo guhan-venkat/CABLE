@@ -1,0 +1,334 @@
+{
+"curve, 8 people: linear 0.2630, one layer 0.2543, one layer minus linear": {
+"mean": -0.0086,
+"low": -0.012,
+"high": -0.0053,
+"up": 37,
+"n": 119,
+"p": 1e-05
+},
+"curve, 16 people: linear 0.2873, one layer 0.2790, one layer minus linear": {
+"mean": -0.0083,
+"low": -0.0113,
+"high": -0.0053,
+"up": 38,
+"n": 119,
+"p": 1e-05
+},
+"curve, 32 people: linear 0.3010, one layer 0.2991, one layer minus linear": {
+"mean": -0.0019,
+"low": -0.0043,
+"high": 0.0005,
+"up": 49,
+"n": 119,
+"p": 0.11527
+},
+"curve, 64 people: linear 0.3103, one layer 0.3116, one layer minus linear": {
+"mean": 0.0013,
+"low": -0.001,
+"high": 0.0036,
+"up": 61,
+"n": 119,
+"p": 0.26497
+},
+"curve, 87 people: linear 0.3139, one layer 0.3177, one layer minus linear": {
+"mean": 0.0039,
+"low": 0.0013,
+"high": 0.0064,
+"up": 71,
+"n": 119,
+"p": 0.00218
+},
+"curve, est: from 32 to all people": {
+"mean": 0.0129,
+"low": 0.0103,
+"high": 0.0155,
+"up": 101,
+"n": 119,
+"p": 1e-05
+},
+"curve, est: from 64 to all people": {
+"mean": 0.0036,
+"low": 0.0021,
+"high": 0.005,
+"up": 76,
+"n": 119,
+"p": 1e-05
+},
+"curve, mlp: from 32 to all people": {
+"mean": 0.0187,
+"low": 0.0156,
+"high": 0.0217,
+"up": 108,
+"n": 119,
+"p": 1e-05
+},
+"curve, mlp: from 64 to all people": {
+"mean": 0.0061,
+"low": 0.0043,
+"high": 0.008,
+"up": 90,
+"n": 119,
+"p": 1e-05
+},
+"curve: gain of the network minus gain of the linear model, 32 to all": {
+"mean": 0.0058,
+"low": 0.0037,
+"high": 0.0078,
+"up": 82,
+"n": 119,
+"p": 1e-05
+},
+"curve: gain of the network minus gain of the linear model, 8 to all": {
+"mean": 0.0125,
+"low": 0.009,
+"high": 0.0159,
+"up": 87,
+"n": 119,
+"p": 1e-05
+},
+"left-out sets, 119 people: one layer minus linear": {
+"mean": 0.0019,
+"low": -0.0007,
+"high": 0.0044,
+"up": 62,
+"n": 119,
+"p": 0.14704
+},
+"ds000116: trained elsewhere on 54 people 0.2077 minus trained on the site's own people 0.2140": {
+"mean": -0.0063,
+"low": -0.0215,
+"high": 0.009,
+"up": 7,
+"n": 17,
+"p": 0.39481
+},
+"neurobolt cable kept": {
+"six": 0.42961885670872546,
+"noglobal": 0.24711674242424236,
+"share_global": 0.5751999442421669,
+"seven": 0.4445421949641792,
+"noheart": null,
+"share_heart": null
+},
+"neurobolt siren kept": {
+"six": 0.37458285234561256,
+"noglobal": 0.18197977272727275,
+"share_global": 0.4858198168648877,
+"seven": 0.38765712945134756,
+"noheart": null,
+"share_heart": null
+},
+"neurobolt sparcnet kept": {
+"six": 0.3625121864741567,
+"noglobal": 0.1474562121212121,
+"share_global": 0.4067620831050991,
+"seven": 0.3771391774403007,
+"noheart": null,
+"share_heart": null
+},
+"neurobolt mel2 kept": {
+"six": 0.37723768614810815,
+"noglobal": 0.16772712121212122,
+"share_global": 0.44461920791834536,
+"seven": 0.39180114610573136,
+"noheart": null,
+"share_heart": null
+},
+"neurobolt mel2ridge kept": {
+"six": 0.35641230532942647,
+"noglobal": 0.15293037878787877,
+"share_global": 0.4290827687515658,
+"seven": 0.3683672089669093,
+"noheart": null,
+"share_heart": null
+},
+"neurobolt unebolt kept": {
+"six": 0.32397078803750373,
+"noglobal": 0.13177045454545455,
+"share_global": 0.4067356052182101,
+"seven": 0.3344860886385813,
+"noheart": null,
+"share_heart": null
+},
+"neurobolt neurobolt kept": {
+"six": 0.31671400001261013,
+"noglobal": 0.10664106060606061,
+"share_global": 0.33671091458481356,
+"seven": 0.32796023380311523,
+"noheart": null,
+"share_heart": null
+},
+"ds003768 cable kept": {
+"six": 0.3823882616203401,
+"noglobal": 0.20473260416666667,
+"share_global": 0.5354050443366865,
+"seven": 0.3967896957344538,
+"noheart": null,
+"share_heart": null
+},
+"ds003768 siren kept": {
+"six": 0.34592365796820035,
+"noglobal": 0.14918510416666667,
+"share_global": 0.4312659765536498,
+"seven": 0.36031925730994013,
+"noheart": null,
+"share_heart": null
+},
+"ds003768 sparcnet kept": {
+"six": 0.3154866596171253,
+"noglobal": 0.048320416666666664,
+"share_global": 0.15316152107765296,
+"seven": 0.331361914436946,
+"noheart": null,
+"share_heart": null
+},
+"ds003768 mel2 kept": {
+"six": 0.32502960026645444,
+"noglobal": 0.15495171875000002,
+"share_global": 0.4767310996382265,
+"seven": 0.3388166353273943,
+"noheart": null,
+"share_heart": null
+},
+"ds003768 melridge kept": {
+"six": 0.31946065899862824,
+"noglobal": 0.1417975,
+"share_global": 0.443865296103984,
+"seven": 0.3322338499760149,
+"noheart": null,
+"share_heart": null
+},
+"ds003768 unebolt kept": {
+"six": 0.3088641483617395,
+"noglobal": 0.12093046874999999,
+"share_global": 0.39153287745253973,
+"seven": 0.3209126916272427,
+"noheart": null,
+"share_heart": null
+},
+"ds000116 cable kept": {
+"six": 0.20645676800411494,
+"noglobal": 0.11377607843137255,
+"share_global": 0.5510891191956703,
+"seven": 0.21400329672555735,
+"noheart": null,
+"share_heart": null
+},
+"ds000116 mel2 kept": {
+"six": 0.15837512866750755,
+"noglobal": 0.0735500980392157,
+"share_global": 0.4644043459224373,
+"seven": 0.16655324203782562,
+"noheart": null,
+"share_heart": null
+},
+"ds000116 mel2ridge kept": {
+"six": 0.1660011745434732,
+"noglobal": 0.06014323529411766,
+"share_global": 0.3623060828305588,
+"seven": 0.17246969873202708,
+"noheart": null,
+"share_heart": null
+},
+"ds000116 siren kept": {
+"six": 0.15016465467278906,
+"noglobal": 0.0431836274509804,
+"share_global": 0.2875751790265036,
+"seven": 0.15711766736424027,
+"noheart": null,
+"share_heart": null
+},
+"ds000116 sparcnet kept": {
+"six": 0.15519429200033674,
+"noglobal": 0.029339705882352938,
+"share_global": 0.18905144966471626,
+"seven": 0.1625219754511629,
+"noheart": null,
+"share_heart": null
+},
+"ds000116 unebolt kept": {
+"six": 0.1492357716611974,
+"noglobal": 0.03151088235294117,
+"share_global": 0.21114831921450292,
+"seven": 0.1570976425930894,
+"noheart": null,
+"share_heart": null
+},
+"natview cable kept": {
+"six": 0.32969683313465903,
+"noglobal": 0.17461916666666671,
+"share_global": 0.5296355594515113,
+"seven": 0.33509189924370325,
+"noheart": null,
+"share_heart": null
+},
+"natview mel2 kept": {
+"six": 0.29652697326956257,
+"noglobal": 0.11788681818181818,
+"share_global": 0.3975584982437712,
+"seven": 0.30293840313383785,
+"noheart": null,
+"share_heart": null
+},
+"natview mel2ridge kept": {
+"six": 0.2828781516263969,
+"noglobal": 0.09783325757575757,
+"share_global": 0.3458494656206889,
+"seven": 0.2889393551384827,
+"noheart": null,
+"share_heart": null
+},
+"released split, people": [
+"sub07",
+"sub11",
+"sub16",
+"sub18",
+"sub21"
+],
+"released split, CABLE minus our UnEBOLT per person": [
+0.127,
+0.175,
+0.119,
+0.136,
+0.115
+],
+"released split, mean over scans": {
+"cable": 0.5235,
+"cable_with_validation": 0.5464,
+"unebolt": 0.3903
+},
+"released split, CABLE by scan": [
+0.564,
+0.509,
+0.591,
+0.573,
+0.444,
+0.46
+],
+"released split, CABLE minus UnEBOLT over five people": {
+"mean": 0.1344,
+"low": 0.1048,
+"high": 0.1641,
+"up": 5,
+"n": 5,
+"p": 0.06349
+},
+"five sites minus one, by left-out site": {
+"dg": 0.0116,
+"nat": 0.0141,
+"nb": 0.0321,
+"odd": 0.0174,
+"rest": 0.0366,
+"ucl": 0.0273
+},
+"exact two-sided p over six sites": 0.03125,
+"three sites minus one, by left-out site": {
+"dg": 0.0117,
+"nat": 0.0177,
+"nb": 0.026,
+"odd": 0.0154,
+"rest": 0.0257,
+"ucl": 0.0297
+}
+}

@@ -1,0 +1,962 @@
+{
+ "four regions | plain out": {
+  "own EEG": {
+   "mean": 0.0157,
+   "lo": -0.0593,
+   "hi": 0.0907,
+   "p": 0.66666,
+   "n": 21,
+   "above": 10
+  },
+  "another person's EEG": {
+   "mean": -0.01,
+   "lo": -0.0515,
+   "hi": 0.0314,
+   "p": 0.62114,
+   "n": 21,
+   "above": 8
+  },
+  "own minus another person's": {
+   "mean": 0.0257,
+   "lo": -0.0604,
+   "hi": 0.1117,
+   "p": 0.53723,
+   "n": 21,
+   "above": 12
+  },
+  "prediction with the stimulus course": {
+   "mean": 0.0287,
+   "lo": -0.0871,
+   "hi": 0.1444,
+   "p": 0.6072,
+   "n": 21,
+   "above": 13
+  },
+  "stimulus course with the real fMRI": {
+   "mean": 0.5291,
+   "lo": 0.4628,
+   "hi": 0.5955,
+   "p": 0.0,
+   "n": 21,
+   "above": 21
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0038,
+   "lo": -0.0463,
+   "hi": 0.0538,
+   "p": 0.88753,
+   "n": 21,
+   "above": 10
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0,
+   "lo": -0.0564,
+   "hi": 0.0565,
+   "p": 0.99936,
+   "n": 21,
+   "above": 10
+  },
+  "best shift of the prediction, volumes": -4,
+  "people": {
+   "nat01": 0.141,
+   "nat02": -0.032,
+   "nat03": -0.003,
+   "nat04": 0.195,
+   "nat05": 0.043,
+   "nat06": -0.192,
+   "nat07": -0.053,
+   "nat08": 0.176,
+   "nat09": -0.103,
+   "nat10": 0.196,
+   "nat11": -0.163,
+   "nat12": -0.072,
+   "nat13": -0.232,
+   "nat14": 0.071,
+   "nat15": 0.004,
+   "nat16": -0.055,
+   "nat17": 0.091,
+   "nat18": 0.269,
+   "nat20": -0.109,
+   "nat21": -0.212,
+   "nat22": 0.37
+  }
+ },
+ "four regions | plain off": {
+  "own EEG": {
+   "mean": 0.0079,
+   "lo": -0.0604,
+   "hi": 0.0762,
+   "p": 0.81021,
+   "n": 21,
+   "above": 11
+  },
+  "another person's EEG": {
+   "mean": 0.0336,
+   "lo": -0.0125,
+   "hi": 0.0797,
+   "p": 0.14397,
+   "n": 21,
+   "above": 13
+  },
+  "own minus another person's": {
+   "mean": -0.0257,
+   "lo": -0.1144,
+   "hi": 0.0631,
+   "p": 0.55297,
+   "n": 21,
+   "above": 6
+  },
+  "prediction with the stimulus course": {
+   "mean": 0.0549,
+   "lo": -0.0497,
+   "hi": 0.1594,
+   "p": 0.28492,
+   "n": 21,
+   "above": 13
+  },
+  "stimulus course with the real fMRI": {
+   "mean": 0.5291,
+   "lo": 0.4628,
+   "hi": 0.5955,
+   "p": 0.0,
+   "n": 21,
+   "above": 21
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": -0.0316,
+   "lo": -0.0769,
+   "hi": 0.0138,
+   "p": 0.16136,
+   "n": 21,
+   "above": 8
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": -0.049,
+   "lo": -0.1021,
+   "hi": 0.0041,
+   "p": 0.0692,
+   "n": 21,
+   "above": 7
+  },
+  "best shift of the prediction, volumes": -3,
+  "people": {
+   "nat01": 0.314,
+   "nat02": 0.176,
+   "nat03": -0.074,
+   "nat04": 0.274,
+   "nat05": 0.1,
+   "nat06": -0.151,
+   "nat07": 0.129,
+   "nat08": -0.104,
+   "nat09": -0.058,
+   "nat10": -0.124,
+   "nat11": 0.025,
+   "nat12": 0.128,
+   "nat13": -0.22,
+   "nat14": 0.013,
+   "nat15": -0.026,
+   "nat16": 0.039,
+   "nat17": 0.108,
+   "nat18": -0.208,
+   "nat20": -0.11,
+   "nat21": -0.145,
+   "nat22": 0.079
+  }
+ },
+ "four regions | plain on": {
+  "own EEG": {
+   "mean": 0.032,
+   "lo": -0.0604,
+   "hi": 0.1244,
+   "p": 0.46332,
+   "n": 15,
+   "above": 8
+  },
+  "another person's EEG": {
+   "mean": 0.033,
+   "lo": -0.0302,
+   "hi": 0.0963,
+   "p": 0.28149,
+   "n": 15,
+   "above": 8
+  },
+  "own minus another person's": {
+   "mean": -0.001,
+   "lo": -0.1012,
+   "hi": 0.0992,
+   "p": 0.98279,
+   "n": 15,
+   "above": 10
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.0335,
+   "lo": -0.1959,
+   "hi": 0.1289,
+   "p": 0.65839,
+   "n": 15,
+   "above": 7
+  },
+  "stimulus course with the real fMRI": {
+   "mean": 0.5424,
+   "lo": 0.4606,
+   "hi": 0.6242,
+   "p": 6e-05,
+   "n": 15,
+   "above": 15
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0505,
+   "lo": 0.0009,
+   "hi": 0.1001,
+   "p": 0.04626,
+   "n": 15,
+   "above": 13
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0431,
+   "lo": -0.0178,
+   "hi": 0.1041,
+   "p": 0.15082,
+   "n": 15,
+   "above": 11
+  },
+  "best shift of the prediction, volumes": -1,
+  "people": {
+   "nat04": 0.208,
+   "nat05": 0.242,
+   "nat06": -0.162,
+   "nat07": -0.06,
+   "nat08": -0.028,
+   "nat11": 0.009,
+   "nat12": 0.074,
+   "nat13": -0.188,
+   "nat14": 0.188,
+   "nat15": -0.045,
+   "nat16": 0.097,
+   "nat17": 0.28,
+   "nat20": -0.282,
+   "nat21": -0.018,
+   "nat22": 0.164
+  }
+ },
+ "four regions | notch out": {
+  "own EEG": {
+   "mean": 0.1116,
+   "lo": 0.0336,
+   "hi": 0.1896,
+   "p": 0.00777,
+   "n": 21,
+   "above": 15
+  },
+  "another person's EEG": {
+   "mean": 0.0888,
+   "lo": 0.0464,
+   "hi": 0.1312,
+   "p": 0.00027,
+   "n": 21,
+   "above": 18
+  },
+  "own minus another person's": {
+   "mean": 0.0228,
+   "lo": -0.0666,
+   "hi": 0.1123,
+   "p": 0.59427,
+   "n": 21,
+   "above": 13
+  },
+  "prediction with the stimulus course": {
+   "mean": 0.2067,
+   "lo": 0.0947,
+   "hi": 0.3186,
+   "p": 0.00164,
+   "n": 21,
+   "above": 16
+  },
+  "stimulus course with the real fMRI": {
+   "mean": 0.5291,
+   "lo": 0.4628,
+   "hi": 0.5955,
+   "p": 0.0,
+   "n": 21,
+   "above": 21
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0027,
+   "lo": -0.0465,
+   "hi": 0.052,
+   "p": 0.91764,
+   "n": 21,
+   "above": 10
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0006,
+   "lo": -0.0564,
+   "hi": 0.0576,
+   "p": 0.98269,
+   "n": 21,
+   "above": 9
+  },
+  "best shift of the prediction, volumes": -2,
+  "people": {
+   "nat01": 0.318,
+   "nat02": 0.195,
+   "nat03": 0.034,
+   "nat04": 0.298,
+   "nat05": 0.095,
+   "nat06": -0.117,
+   "nat07": 0.06,
+   "nat08": 0.215,
+   "nat09": -0.052,
+   "nat10": 0.235,
+   "nat11": -0.069,
+   "nat12": 0.034,
+   "nat13": -0.075,
+   "nat14": 0.261,
+   "nat15": 0.006,
+   "nat16": 0.06,
+   "nat17": 0.364,
+   "nat18": 0.257,
+   "nat20": -0.037,
+   "nat21": -0.161,
+   "nat22": 0.425
+  }
+ },
+ "four regions | notch off": {
+  "own EEG": {
+   "mean": 0.0799,
+   "lo": 0.0055,
+   "hi": 0.1543,
+   "p": 0.03716,
+   "n": 21,
+   "above": 12
+  },
+  "another person's EEG": {
+   "mean": 0.1,
+   "lo": 0.0511,
+   "hi": 0.149,
+   "p": 0.00024,
+   "n": 21,
+   "above": 18
+  },
+  "own minus another person's": {
+   "mean": -0.0201,
+   "lo": -0.1066,
+   "hi": 0.0663,
+   "p": 0.63022,
+   "n": 21,
+   "above": 8
+  },
+  "prediction with the stimulus course": {
+   "mean": 0.1794,
+   "lo": 0.0729,
+   "hi": 0.2859,
+   "p": 0.00248,
+   "n": 21,
+   "above": 16
+  },
+  "stimulus course with the real fMRI": {
+   "mean": 0.5291,
+   "lo": 0.4628,
+   "hi": 0.5955,
+   "p": 0.0,
+   "n": 21,
+   "above": 21
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": -0.0283,
+   "lo": -0.0745,
+   "hi": 0.0179,
+   "p": 0.2147,
+   "n": 21,
+   "above": 9
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": -0.0443,
+   "lo": -0.1002,
+   "hi": 0.0117,
+   "p": 0.11582,
+   "n": 21,
+   "above": 8
+  },
+  "best shift of the prediction, volumes": -1,
+  "people": {
+   "nat01": 0.367,
+   "nat02": 0.303,
+   "nat03": -0.061,
+   "nat04": 0.305,
+   "nat05": 0.134,
+   "nat06": -0.089,
+   "nat07": 0.156,
+   "nat08": -0.077,
+   "nat09": 0.01,
+   "nat10": -0.106,
+   "nat11": 0.1,
+   "nat12": 0.192,
+   "nat13": -0.022,
+   "nat14": 0.103,
+   "nat15": -0.009,
+   "nat16": 0.153,
+   "nat17": 0.371,
+   "nat18": -0.185,
+   "nat20": -0.016,
+   "nat21": -0.082,
+   "nat22": 0.132
+  }
+ },
+ "four regions | notch on": {
+  "own EEG": {
+   "mean": 0.101,
+   "lo": 0.0027,
+   "hi": 0.1992,
+   "p": 0.04602,
+   "n": 15,
+   "above": 9
+  },
+  "another person's EEG": {
+   "mean": 0.0938,
+   "lo": 0.0234,
+   "hi": 0.1642,
+   "p": 0.01257,
+   "n": 15,
+   "above": 10
+  },
+  "own minus another person's": {
+   "mean": 0.0072,
+   "lo": -0.0936,
+   "hi": 0.1079,
+   "p": 0.87933,
+   "n": 15,
+   "above": 8
+  },
+  "prediction with the stimulus course": {
+   "mean": 0.0923,
+   "lo": -0.0736,
+   "hi": 0.2583,
+   "p": 0.24896,
+   "n": 15,
+   "above": 8
+  },
+  "stimulus course with the real fMRI": {
+   "mean": 0.5424,
+   "lo": 0.4606,
+   "hi": 0.6242,
+   "p": 6e-05,
+   "n": 15,
+   "above": 15
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0495,
+   "lo": 0.0037,
+   "hi": 0.0953,
+   "p": 0.03674,
+   "n": 15,
+   "above": 10
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0437,
+   "lo": -0.0155,
+   "hi": 0.1029,
+   "p": 0.13336,
+   "n": 15,
+   "above": 10
+  },
+  "best shift of the prediction, volumes": 0,
+  "people": {
+   "nat04": 0.302,
+   "nat05": 0.287,
+   "nat06": -0.116,
+   "nat07": -0.034,
+   "nat08": -0.019,
+   "nat11": 0.104,
+   "nat12": 0.144,
+   "nat13": -0.071,
+   "nat14": 0.288,
+   "nat15": -0.028,
+   "nat16": 0.204,
+   "nat17": 0.408,
+   "nat20": -0.182,
+   "nat21": 0.02,
+   "nat22": 0.206
+  }
+ },
+ "cuneus | plain out": {
+  "own EEG": {
+   "mean": 0.1107,
+   "lo": 0.0232,
+   "hi": 0.1982,
+   "p": 0.0162,
+   "n": 21,
+   "above": 14
+  },
+  "another person's EEG": {
+   "mean": 0.1135,
+   "lo": 0.0474,
+   "hi": 0.1797,
+   "p": 0.00226,
+   "n": 21,
+   "above": 15
+  },
+  "own minus another person's": {
+   "mean": -0.0028,
+   "lo": -0.0774,
+   "hi": 0.0717,
+   "p": 0.93799,
+   "n": 21,
+   "above": 8
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.2039,
+   "lo": -0.3144,
+   "hi": -0.0934,
+   "p": 0.00129,
+   "n": 21,
+   "above": 4
+  },
+  "stimulus course with the real fMRI": {
+   "mean": -0.1221,
+   "lo": -0.2721,
+   "hi": 0.028,
+   "p": 0.10513,
+   "n": 21,
+   "above": 8
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0832,
+   "lo": 0.0233,
+   "hi": 0.1432,
+   "p": 0.0087,
+   "n": 21,
+   "above": 14
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0243,
+   "lo": -0.0527,
+   "hi": 0.1013,
+   "p": 0.51585,
+   "n": 21,
+   "above": 12
+  },
+  "best shift of the prediction, volumes": 0,
+  "people": {
+   "nat01": 0.329,
+   "nat02": 0.204,
+   "nat03": -0.157,
+   "nat04": -0.032,
+   "nat05": 0.074,
+   "nat06": -0.109,
+   "nat07": 0.251,
+   "nat08": 0.442,
+   "nat09": 0.146,
+   "nat10": -0.215,
+   "nat11": 0.061,
+   "nat12": 0.388,
+   "nat13": -0.098,
+   "nat14": -0.061,
+   "nat15": 0.054,
+   "nat16": -0.032,
+   "nat17": 0.138,
+   "nat18": 0.074,
+   "nat20": 0.392,
+   "nat21": 0.153,
+   "nat22": 0.323
+  }
+ },
+ "cuneus | plain off": {
+  "own EEG": {
+   "mean": 0.1186,
+   "lo": 0.0447,
+   "hi": 0.1926,
+   "p": 0.0035,
+   "n": 21,
+   "above": 16
+  },
+  "another person's EEG": {
+   "mean": 0.0758,
+   "lo": 0.0341,
+   "hi": 0.1175,
+   "p": 0.00084,
+   "n": 21,
+   "above": 15
+  },
+  "own minus another person's": {
+   "mean": 0.0429,
+   "lo": -0.0267,
+   "hi": 0.1125,
+   "p": 0.21628,
+   "n": 21,
+   "above": 13
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.1004,
+   "lo": -0.1848,
+   "hi": -0.0161,
+   "p": 0.02205,
+   "n": 21,
+   "above": 7
+  },
+  "stimulus course with the real fMRI": {
+   "mean": -0.1221,
+   "lo": -0.2721,
+   "hi": 0.028,
+   "p": 0.10513,
+   "n": 21,
+   "above": 8
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0975,
+   "lo": 0.0222,
+   "hi": 0.1729,
+   "p": 0.01457,
+   "n": 21,
+   "above": 16
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0432,
+   "lo": -0.0112,
+   "hi": 0.0976,
+   "p": 0.11344,
+   "n": 21,
+   "above": 12
+  },
+  "best shift of the prediction, volumes": 0,
+  "people": {
+   "nat01": 0.182,
+   "nat02": 0.385,
+   "nat03": -0.22,
+   "nat04": 0.187,
+   "nat05": -0.104,
+   "nat06": 0.105,
+   "nat07": 0.106,
+   "nat08": 0.18,
+   "nat09": 0.117,
+   "nat10": 0.029,
+   "nat11": 0.095,
+   "nat12": 0.112,
+   "nat13": -0.03,
+   "nat14": -0.06,
+   "nat15": 0.165,
+   "nat16": 0.21,
+   "nat17": 0.36,
+   "nat18": -0.039,
+   "nat20": 0.316,
+   "nat21": 0.008,
+   "nat22": 0.387
+  }
+ },
+ "cuneus | plain on": {
+  "own EEG": {
+   "mean": 0.1162,
+   "lo": 0.0221,
+   "hi": 0.2102,
+   "p": 0.01495,
+   "n": 15,
+   "above": 11
+  },
+  "another person's EEG": {
+   "mean": 0.0929,
+   "lo": 0.0366,
+   "hi": 0.1492,
+   "p": 0.0033,
+   "n": 15,
+   "above": 12
+  },
+  "own minus another person's": {
+   "mean": 0.0233,
+   "lo": -0.0494,
+   "hi": 0.0959,
+   "p": 0.50171,
+   "n": 15,
+   "above": 8
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.1382,
+   "lo": -0.2444,
+   "hi": -0.032,
+   "p": 0.01501,
+   "n": 15,
+   "above": 3
+  },
+  "stimulus course with the real fMRI": {
+   "mean": -0.0967,
+   "lo": -0.295,
+   "hi": 0.1016,
+   "p": 0.30579,
+   "n": 15,
+   "above": 7
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0828,
+   "lo": -0.0022,
+   "hi": 0.1679,
+   "p": 0.05505,
+   "n": 15,
+   "above": 12
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0359,
+   "lo": -0.0297,
+   "hi": 0.1015,
+   "p": 0.27582,
+   "n": 15,
+   "above": 10
+  },
+  "best shift of the prediction, volumes": 1,
+  "people": {
+   "nat04": 0.087,
+   "nat05": -0.109,
+   "nat06": -0.041,
+   "nat07": 0.16,
+   "nat08": 0.206,
+   "nat11": 0.102,
+   "nat12": 0.217,
+   "nat13": -0.108,
+   "nat14": -0.086,
+   "nat15": 0.044,
+   "nat16": 0.305,
+   "nat17": 0.171,
+   "nat20": 0.525,
+   "nat21": 0.087,
+   "nat22": 0.182
+  }
+ },
+ "cuneus | notch out": {
+  "own EEG": {
+   "mean": 0.1153,
+   "lo": 0.0258,
+   "hi": 0.2048,
+   "p": 0.01465,
+   "n": 21,
+   "above": 14
+  },
+  "another person's EEG": {
+   "mean": 0.1203,
+   "lo": 0.0518,
+   "hi": 0.1887,
+   "p": 0.00188,
+   "n": 21,
+   "above": 16
+  },
+  "own minus another person's": {
+   "mean": -0.0049,
+   "lo": -0.0785,
+   "hi": 0.0686,
+   "p": 0.89089,
+   "n": 21,
+   "above": 7
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.2359,
+   "lo": -0.3429,
+   "hi": -0.129,
+   "p": 0.00025,
+   "n": 21,
+   "above": 4
+  },
+  "stimulus course with the real fMRI": {
+   "mean": -0.1221,
+   "lo": -0.2721,
+   "hi": 0.028,
+   "p": 0.10513,
+   "n": 21,
+   "above": 8
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0852,
+   "lo": 0.0249,
+   "hi": 0.1454,
+   "p": 0.00759,
+   "n": 21,
+   "above": 13
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0239,
+   "lo": -0.0549,
+   "hi": 0.1026,
+   "p": 0.53318,
+   "n": 21,
+   "above": 12
+  },
+  "best shift of the prediction, volumes": 0,
+  "people": {
+   "nat01": 0.344,
+   "nat02": 0.233,
+   "nat03": -0.158,
+   "nat04": -0.012,
+   "nat05": 0.068,
+   "nat06": -0.116,
+   "nat07": 0.251,
+   "nat08": 0.456,
+   "nat09": 0.165,
+   "nat10": -0.199,
+   "nat11": 0.059,
+   "nat12": 0.395,
+   "nat13": -0.122,
+   "nat14": -0.064,
+   "nat15": 0.058,
+   "nat16": -0.032,
+   "nat17": 0.137,
+   "nat18": 0.082,
+   "nat20": 0.403,
+   "nat21": 0.147,
+   "nat22": 0.328
+  }
+ },
+ "cuneus | notch off": {
+  "own EEG": {
+   "mean": 0.1252,
+   "lo": 0.0483,
+   "hi": 0.2021,
+   "p": 0.00322,
+   "n": 21,
+   "above": 16
+  },
+  "another person's EEG": {
+   "mean": 0.0822,
+   "lo": 0.0381,
+   "hi": 0.1263,
+   "p": 0.00066,
+   "n": 21,
+   "above": 16
+  },
+  "own minus another person's": {
+   "mean": 0.043,
+   "lo": -0.0266,
+   "hi": 0.1127,
+   "p": 0.21327,
+   "n": 21,
+   "above": 13
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.1366,
+   "lo": -0.2176,
+   "hi": -0.0556,
+   "p": 0.00211,
+   "n": 21,
+   "above": 5
+  },
+  "stimulus course with the real fMRI": {
+   "mean": -0.1221,
+   "lo": -0.2721,
+   "hi": 0.028,
+   "p": 0.10513,
+   "n": 21,
+   "above": 8
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.1007,
+   "lo": 0.0247,
+   "hi": 0.1768,
+   "p": 0.01254,
+   "n": 21,
+   "above": 16
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0459,
+   "lo": -0.0093,
+   "hi": 0.1011,
+   "p": 0.0982,
+   "n": 21,
+   "above": 13
+  },
+  "best shift of the prediction, volumes": 0,
+  "people": {
+   "nat01": 0.2,
+   "nat02": 0.418,
+   "nat03": -0.216,
+   "nat04": 0.208,
+   "nat05": -0.112,
+   "nat06": 0.091,
+   "nat07": 0.114,
+   "nat08": 0.193,
+   "nat09": 0.144,
+   "nat10": 0.038,
+   "nat11": 0.094,
+   "nat12": 0.139,
+   "nat13": -0.064,
+   "nat14": -0.069,
+   "nat15": 0.179,
+   "nat16": 0.209,
+   "nat17": 0.356,
+   "nat18": -0.03,
+   "nat20": 0.334,
+   "nat21": 0.015,
+   "nat22": 0.388
+  }
+ },
+ "cuneus | notch on": {
+  "own EEG": {
+   "mean": 0.1185,
+   "lo": 0.0198,
+   "hi": 0.2172,
+   "p": 0.01929,
+   "n": 15,
+   "above": 11
+  },
+  "another person's EEG": {
+   "mean": 0.0974,
+   "lo": 0.0358,
+   "hi": 0.159,
+   "p": 0.00409,
+   "n": 15,
+   "above": 12
+  },
+  "own minus another person's": {
+   "mean": 0.0211,
+   "lo": -0.0503,
+   "hi": 0.0925,
+   "p": 0.53448,
+   "n": 15,
+   "above": 7
+  },
+  "prediction with the stimulus course": {
+   "mean": -0.1767,
+   "lo": -0.2772,
+   "hi": -0.0762,
+   "p": 0.00201,
+   "n": 15,
+   "above": 2
+  },
+  "stimulus course with the real fMRI": {
+   "mean": -0.0967,
+   "lo": -0.295,
+   "hi": 0.1016,
+   "p": 0.30579,
+   "n": 15,
+   "above": 7
+  },
+  "left when the stimulus course is regressed out of both": {
+   "mean": 0.0831,
+   "lo": -0.0025,
+   "hi": 0.1687,
+   "p": 0.05621,
+   "n": 15,
+   "above": 11
+  },
+  "left when the course of the other people is regressed out of both": {
+   "mean": 0.0328,
+   "lo": -0.0355,
+   "hi": 0.1011,
+   "p": 0.32892,
+   "n": 15,
+   "above": 10
+  },
+  "best shift of the prediction, volumes": 1,
+  "people": {
+   "nat04": 0.105,
+   "nat05": -0.113,
+   "nat06": -0.069,
+   "nat07": 0.175,
+   "nat08": 0.233,
+   "nat11": 0.109,
+   "nat12": 0.24,
+   "nat13": -0.131,
+   "nat14": -0.095,
+   "nat15": 0.045,
+   "nat16": 0.3,
+   "nat17": 0.161,
+   "nat20": 0.527,
+   "nat21": 0.083,
+   "nat22": 0.208
+  }
+ }
+}

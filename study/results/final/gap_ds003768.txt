@@ -1,0 +1,94 @@
+== C3 all gap 2, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.7787 (nan) | with, population weights 0.7752 (nan) | with, first version 0.7395 (nan) | without 0.7507 (nan) | without, population weights 0.7494 (nan) | without, first version 0.7506 (nan) | fMRI alone 0.7479 (nan) | fMRI alone, plain 0.7255 (nan) | fMRI alone, line 0.7055 (nan) | fMRI alone, cubic 0.7026 (nan) | fMRI alone, lomb 0.6608 (nan)
+   with minus fMRI alone: +0.0308 [+0.0176, +0.0440] 28/32 p 0.00001
+   without minus fMRI alone: +0.0028 [-0.0041, +0.0098] 17/32 p 0.42002
+   with minus with, population weights: +0.0035 [+0.0020, +0.0050] 28/32 p 0.00001
+   without minus without, population weights: +0.0013 [+0.0007, +0.0020] 28/32 p 0.00004
+   with minus without: +0.0280 [+0.0176, +0.0383] 29/32 p 0.00001
+   with minus with, first version: +0.0392 [+0.0318, +0.0466] 31/32 p 0.00001
+   inside the stated 95% range: 0.9551482796669006 | without the heart: 0.9517072439193726
+== C3 all gap 5, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.6527 (0.663) | with, population weights 0.6458 (0.656) | with, first version 0.5938 (0.608) | without 0.6069 (0.599) | without, population weights 0.6025 (0.596) | without, first version 0.6111 (0.606) | fMRI alone 0.5357 (0.541) | fMRI alone, plain 0.5100 (0.529) | fMRI alone, line 0.4373 (0.484) | fMRI alone, cubic 0.3816 (0.357) | fMRI alone, lomb 0.3439 (0.388)
+   with minus fMRI alone: +0.1170 [+0.0982, +0.1359] 32/32 p 0.00001
+   without minus fMRI alone: +0.0712 [+0.0571, +0.0854] 31/32 p 0.00001
+   with minus with, population weights: +0.0069 [+0.0043, +0.0095] 25/32 p 0.00001
+   without minus without, population weights: +0.0044 [+0.0030, +0.0059] 30/32 p 0.00001
+   with minus without: +0.0458 [+0.0333, +0.0583] 30/32 p 0.00001
+   with minus with, first version: +0.0589 [+0.0498, +0.0681] 32/32 p 0.00001
+   inside the stated 95% range: 0.9538131952285767 | without the heart: 0.9508551359176636
+== C3 all gap 10, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5867 (0.606) | with, population weights 0.5829 (0.597) | with, first version 0.5071 (0.537) | without 0.5350 (0.536) | without, population weights 0.5304 (0.530) | without, first version 0.5371 (0.547) | fMRI alone 0.4183 (0.413) | fMRI alone, plain 0.3969 (0.395) | fMRI alone, line 0.2281 (0.316) | fMRI alone, cubic 0.1592 (0.152) | fMRI alone, lomb 0.1744 (0.257)
+   with minus fMRI alone: +0.1684 [+0.1435, +0.1932] 32/32 p 0.00001
+   without minus fMRI alone: +0.1167 [+0.0980, +0.1353] 32/32 p 0.00001
+   with minus with, population weights: +0.0037 [-0.0018, +0.0092] 21/32 p 0.18556
+   without minus without, population weights: +0.0046 [+0.0026, +0.0066] 26/32 p 0.00002
+   with minus without: +0.0517 [+0.0344, +0.0690] 29/32 p 0.00001
+   with minus with, first version: +0.0795 [+0.0647, +0.0943] 32/32 p 0.00001
+   inside the stated 95% range: 0.9535155892372131 | without the heart: 0.9504607915878296
+== C3 all gap 20, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5486 (0.564) | with, population weights 0.5445 (0.554) | with, first version 0.4677 (0.499) | with, EEG of another scan 0.1534 (0.157) | without 0.4904 (0.496) | without, population weights 0.4860 (0.488) | without, first version 0.4870 (0.503) | without, EEG of another scan 0.1795 (0.175) | fMRI alone 0.3112 (0.287) | fMRI alone, plain 0.3009 (0.274) | fMRI alone, line 0.0985 (0.165) | fMRI alone, cubic 0.0548 (0.035) | fMRI alone, lomb 0.0959 (0.167)
+   with minus fMRI alone: +0.2374 [+0.2125, +0.2623] 32/32 p 0.00001
+   without minus fMRI alone: +0.1792 [+0.1559, +0.2025] 32/32 p 0.00001
+   with minus with, population weights: +0.0041 [-0.0003, +0.0084] 18/32 p 0.06670
+   without minus without, population weights: +0.0044 [+0.0016, +0.0073] 24/32 p 0.00277
+   with minus without: +0.0582 [+0.0400, +0.0764] 30/32 p 0.00001
+   with minus with, first version: +0.0809 [+0.0694, +0.0924] 32/32 p 0.00001
+   with, EEG of another scan minus fMRI alone: -0.1578 [-0.1777, -0.1378] 0/32 p 0.00001
+   inside the stated 95% range: 0.9539531469345093 | without the heart: 0.9505466222763062
+== C3 all gap 40, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5218 (0.526) | with, population weights 0.5158 (0.516) | with, first version 0.4375 (0.457) | without 0.4595 (0.458) | without, population weights 0.4537 (0.450) | without, first version 0.4642 (0.470) | fMRI alone 0.2064 (0.180) | fMRI alone, plain 0.2003 (0.172) | fMRI alone, line 0.0200 (0.051) | fMRI alone, cubic 0.0059 (-0.012) | fMRI alone, lomb 0.0290 (0.100)
+   with minus fMRI alone: +0.3154 [+0.2857, +0.3452] 32/32 p 0.00001
+   without minus fMRI alone: +0.2531 [+0.2214, +0.2848] 32/32 p 0.00001
+   with minus with, population weights: +0.0061 [+0.0017, +0.0104] 22/32 p 0.00801
+   without minus without, population weights: +0.0058 [+0.0032, +0.0084] 25/32 p 0.00006
+   with minus without: +0.0623 [+0.0426, +0.0821] 30/32 p 0.00001
+   with minus with, first version: +0.0843 [+0.0710, +0.0976] 32/32 p 0.00001
+   inside the stated 95% range: 0.9530012607574463 | without the heart: 0.9499830007553101
+== C3 all gap 80, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.5117 (0.514) | with, population weights 0.5040 (0.505) | with, first version 0.4349 (0.442) | without 0.4460 (0.445) | without, population weights 0.4395 (0.439) | without, first version 0.4519 (0.453) | fMRI alone 0.1545 (0.146) | fMRI alone, plain 0.1502 (0.141) | fMRI alone, line 0.0055 (0.022) | fMRI alone, cubic 0.0077 (-0.004) | fMRI alone, lomb 0.0291 (0.066)
+   with minus fMRI alone: +0.3572 [+0.3273, +0.3871] 32/32 p 0.00001
+   without minus fMRI alone: +0.2915 [+0.2586, +0.3243] 32/32 p 0.00001
+   with minus with, population weights: +0.0076 [+0.0036, +0.0117] 26/32 p 0.00016
+   without minus without, population weights: +0.0065 [+0.0033, +0.0096] 26/32 p 0.00002
+   with minus without: +0.0657 [+0.0453, +0.0861] 29/32 p 0.00001
+   with minus with, first version: +0.0768 [+0.0662, +0.0873] 32/32 p 0.00001
+   inside the stated 95% range: 0.953687846660614 | without the heart: 0.9502509832382202
+== C3 all motion 1, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.6326 (0.625) | with, population weights 0.6269 (0.613) | with, first version 0.5861 (0.577) | without 0.5838 (0.563) | without, population weights 0.5768 (0.553) | without, first version 0.5878 (0.578) | fMRI alone 0.4900 (0.453) | fMRI alone, plain 0.4669 (0.442) | fMRI alone, line 0.3466 (0.380) | fMRI alone, cubic 0.2671 (0.232) | fMRI alone, lomb 0.2619 (0.323)
+   with minus fMRI alone: +0.1426 [+0.1097, +0.1755] 30/32 p 0.00001
+   without minus fMRI alone: +0.0938 [+0.0627, +0.1250] 29/32 p 0.00001
+   with minus with, population weights: +0.0057 [+0.0005, +0.0109] 22/32 p 0.03225
+   without minus without, population weights: +0.0070 [+0.0039, +0.0102] 27/32 p 0.00002
+   with minus without: +0.0488 [+0.0313, +0.0662] 28/32 p 0.00001
+   with minus with, first version: +0.0465 [+0.0336, +0.0594] 29/32 p 0.00001
+   inside the stated 95% range: 0.9578474760055542 | without the heart: 0.9543763399124146
+== C3 all motion 2, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.6342 (0.625) | with, population weights 0.6246 (0.613) | with, first version 0.5886 (0.585) | without 0.5780 (0.559) | without, population weights 0.5724 (0.553) | without, first version 0.5835 (0.575) | fMRI alone 0.5018 (0.460) | fMRI alone, plain 0.4710 (0.441) | fMRI alone, line 0.3509 (0.382) | fMRI alone, cubic 0.2590 (0.215) | fMRI alone, lomb 0.2710 (0.315)
+   with minus fMRI alone: +0.1324 [+0.1056, +0.1592] 32/32 p 0.00001
+   without minus fMRI alone: +0.0762 [+0.0536, +0.0987] 27/32 p 0.00001
+   with minus with, population weights: +0.0096 [+0.0052, +0.0140] 25/32 p 0.00003
+   without minus without, population weights: +0.0055 [+0.0031, +0.0079] 26/32 p 0.00002
+   with minus without: +0.0562 [+0.0369, +0.0756] 27/32 p 0.00001
+   with minus with, first version: +0.0456 [+0.0341, +0.0571] 29/32 p 0.00001
+   inside the stated 95% range: 0.9560964107513428 | without the heart: 0.9518371820449829
+== C3 all motion 3, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   with 0.6397 (0.640) | with, population weights 0.6314 (0.627) | with, first version 0.5921 (0.605) | without 0.5945 (0.574) | without, population weights 0.5879 (0.565) | without, first version 0.5969 (0.585) | fMRI alone 0.5223 (0.498) | fMRI alone, plain 0.4989 (0.481) | fMRI alone, line 0.4023 (0.423) | fMRI alone, cubic 0.3082 (0.268) | fMRI alone, lomb 0.2909 (0.339)
+   with minus fMRI alone: +0.1173 [+0.0889, +0.1458] 31/32 p 0.00001
+   without minus fMRI alone: +0.0721 [+0.0507, +0.0935] 28/32 p 0.00001
+   with minus with, population weights: +0.0083 [+0.0026, +0.0139] 24/32 p 0.00261
+   without minus without, population weights: +0.0065 [+0.0028, +0.0102] 25/32 p 0.00009
+   with minus without: +0.0452 [+0.0246, +0.0658] 25/32 p 0.00008
+   with minus with, first version: +0.0476 [+0.0313, +0.0638] 29/32 p 0.00001
+   inside the stated 95% range: 0.9548617601394653 | without the heart: 0.954209566116333
+== C3 all sparse 2, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   fMRI alone 0.8574 (nan) | fMRI alone, plain 0.8485 (nan) | fMRI alone, line 0.8468 (nan) | fMRI alone, cubic 0.8424 (nan)
+   inside the stated 95% range: None | without the heart: None
+== C3 all sparse 5, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   fMRI alone 0.5581 (0.560) | fMRI alone, plain 0.5350 (0.547) | fMRI alone, line 0.4935 (0.505) | fMRI alone, cubic 0.4859 (0.478)
+   inside the stated 95% range: None | without the heart: None
+== C3 all sparse 10, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   fMRI alone 0.3822 (0.409) | fMRI alone, plain 0.3606 (0.395) | fMRI alone, line 0.2609 (0.331) | fMRI alone, cubic 0.2528 (0.305)
+   inside the stated 95% range: None | without the heart: None
+== C3 all sparse 20, 32 people | r inside each pass (in brackets: mean of every hidden stretch removed)
+   fMRI alone 0.2601 (0.275) | fMRI alone, plain 0.2473 (0.261) | fMRI alone, line 0.1051 (0.177) | fMRI alone, cubic 0.0956 (0.154)
+   inside the stated 95% range: None | without the heart: None

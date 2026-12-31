@@ -1,0 +1,266 @@
+{
+ "checkerboard | below 7 Hz | four regions": {
+  "mean": -0.1613,
+  "lo": -0.2366,
+  "hi": -0.086,
+  "p": 0.00028,
+  "n": 21,
+  "above": 4
+ },
+ "checkerboard | below 7 Hz | cuneus": {
+  "mean": 0.0717,
+  "lo": -0.0075,
+  "hi": 0.1509,
+  "p": 0.07376,
+  "n": 21,
+  "above": 16
+ },
+ "checkerboard | below 7 Hz | occipital pole": {
+  "mean": -0.1975,
+  "lo": -0.2735,
+  "hi": -0.1215,
+  "p": 3e-05,
+  "n": 21,
+  "above": 2
+ },
+ "checkerboard | 7 to 15 Hz | four regions": {
+  "mean": -0.108,
+  "lo": -0.1722,
+  "hi": -0.0438,
+  "p": 0.00231,
+  "n": 21,
+  "above": 6
+ },
+ "checkerboard | 7 to 15 Hz | cuneus": {
+  "mean": 0.0291,
+  "lo": -0.0334,
+  "hi": 0.0917,
+  "p": 0.34447,
+  "n": 21,
+  "above": 12
+ },
+ "checkerboard | 7 to 15 Hz | occipital pole": {
+  "mean": -0.1169,
+  "lo": -0.1847,
+  "hi": -0.0492,
+  "p": 0.00138,
+  "n": 21,
+  "above": 4
+ },
+ "checkerboard | above 15 Hz | four regions": {
+  "mean": -0.0584,
+  "lo": -0.1222,
+  "hi": 0.0054,
+  "p": 0.07154,
+  "n": 21,
+  "above": 7
+ },
+ "checkerboard | above 15 Hz | cuneus": {
+  "mean": 0.0485,
+  "lo": -0.0201,
+  "hi": 0.117,
+  "p": 0.15485,
+  "n": 21,
+  "above": 12
+ },
+ "checkerboard | above 15 Hz | occipital pole": {
+  "mean": -0.0617,
+  "lo": -0.1316,
+  "hi": 0.0083,
+  "p": 0.0808,
+  "n": 21,
+  "above": 9
+ },
+ "films | below 7 Hz | four regions": {
+  "mean": 0.021,
+  "lo": -0.0257,
+  "hi": 0.0678,
+  "p": 0.37121,
+  "n": 22,
+  "above": 11
+ },
+ "films | below 7 Hz | cuneus": {
+  "mean": 0.0669,
+  "lo": 0.0225,
+  "hi": 0.1113,
+  "p": 0.00581,
+  "n": 22,
+  "above": 16
+ },
+ "films | below 7 Hz | occipital pole": {
+  "mean": 0.0082,
+  "lo": -0.0509,
+  "hi": 0.0674,
+  "p": 0.77701,
+  "n": 22,
+  "above": 11
+ },
+ "films | 7 to 15 Hz | four regions": {
+  "mean": -0.0292,
+  "lo": -0.0667,
+  "hi": 0.0082,
+  "p": 0.11879,
+  "n": 22,
+  "above": 9
+ },
+ "films | 7 to 15 Hz | cuneus": {
+  "mean": 0.0045,
+  "lo": -0.0431,
+  "hi": 0.0522,
+  "p": 0.85496,
+  "n": 22,
+  "above": 13
+ },
+ "films | 7 to 15 Hz | occipital pole": {
+  "mean": -0.0381,
+  "lo": -0.0831,
+  "hi": 0.0069,
+  "p": 0.09262,
+  "n": 22,
+  "above": 8
+ },
+ "films | above 15 Hz | four regions": {
+  "mean": -0.0318,
+  "lo": -0.0631,
+  "hi": -0.0004,
+  "p": 0.04702,
+  "n": 22,
+  "above": 7
+ },
+ "films | above 15 Hz | cuneus": {
+  "mean": -0.0046,
+  "lo": -0.0529,
+  "hi": 0.0437,
+  "p": 0.84407,
+  "n": 22,
+  "above": 14
+ },
+ "films | above 15 Hz | occipital pole": {
+  "mean": -0.0363,
+  "lo": -0.0717,
+  "hi": -0.0008,
+  "p": 0.04636,
+  "n": 22,
+  "above": 6
+ },
+ "rest | below 7 Hz | four regions": {
+  "mean": 0.0284,
+  "lo": -0.0344,
+  "hi": 0.0912,
+  "p": 0.35345,
+  "n": 19,
+  "above": 11
+ },
+ "rest | below 7 Hz | cuneus": {
+  "mean": 0.0775,
+  "lo": 0.0031,
+  "hi": 0.1519,
+  "p": 0.04341,
+  "n": 19,
+  "above": 13
+ },
+ "rest | below 7 Hz | occipital pole": {
+  "mean": -0.0039,
+  "lo": -0.0739,
+  "hi": 0.0661,
+  "p": 0.90815,
+  "n": 19,
+  "above": 8
+ },
+ "rest | 7 to 15 Hz | four regions": {
+  "mean": -0.0332,
+  "lo": -0.0869,
+  "hi": 0.0206,
+  "p": 0.2113,
+  "n": 19,
+  "above": 6
+ },
+ "rest | 7 to 15 Hz | cuneus": {
+  "mean": 0.005,
+  "lo": -0.0677,
+  "hi": 0.0777,
+  "p": 0.88882,
+  "n": 19,
+  "above": 10
+ },
+ "rest | 7 to 15 Hz | occipital pole": {
+  "mean": -0.0682,
+  "lo": -0.1374,
+  "hi": 0.001,
+  "p": 0.05401,
+  "n": 19,
+  "above": 5
+ },
+ "rest | above 15 Hz | four regions": {
+  "mean": -0.0121,
+  "lo": -0.0681,
+  "hi": 0.044,
+  "p": 0.6561,
+  "n": 19,
+  "above": 10
+ },
+ "rest | above 15 Hz | cuneus": {
+  "mean": 0.0322,
+  "lo": -0.0421,
+  "hi": 0.1065,
+  "p": 0.36891,
+  "n": 19,
+  "above": 12
+ },
+ "rest | above 15 Hz | occipital pole": {
+  "mean": -0.0483,
+  "lo": -0.1063,
+  "hi": 0.0097,
+  "p": 0.0983,
+  "n": 19,
+  "above": 6
+ },
+ "checkerboard minus rest | below 7 Hz | four regions": {
+  "mean": -0.1977,
+  "lo": -0.3025,
+  "hi": -0.093,
+  "p": 0.0002,
+  "n": 18,
+  "above": 3
+ },
+ "checkerboard minus films | below 7 Hz | four regions": {
+  "mean": -0.1831,
+  "lo": -0.2587,
+  "hi": -0.1075,
+  "p": 3e-05,
+  "n": 21,
+  "above": 4
+ },
+ "checkerboard minus rest | 7 to 15 Hz | four regions": {
+  "mean": -0.0788,
+  "lo": -0.1635,
+  "hi": 0.0058,
+  "p": 0.06643,
+  "n": 18,
+  "above": 8
+ },
+ "checkerboard minus films | 7 to 15 Hz | four regions": {
+  "mean": -0.0837,
+  "lo": -0.1428,
+  "hi": -0.0247,
+  "p": 0.00813,
+  "n": 21,
+  "above": 6
+ },
+ "checkerboard minus rest | above 15 Hz | four regions": {
+  "mean": -0.0528,
+  "lo": -0.1524,
+  "hi": 0.0467,
+  "p": 0.27972,
+  "n": 18,
+  "above": 7
+ },
+ "checkerboard minus films | above 15 Hz | four regions": {
+  "mean": -0.0289,
+  "lo": -0.0967,
+  "hi": 0.039,
+  "p": 0.38502,
+  "n": 21,
+  "above": 10
+ }
+}

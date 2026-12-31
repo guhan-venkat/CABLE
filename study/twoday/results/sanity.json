@@ -1,0 +1,114 @@
+{
+ "population arm against cablea.combine: largest difference in SD of the prediction": 0.0,
+ "runs compared": 243,
+ "m01 trained on true fMRI, scored on true fMRI": {
+  "people": 16,
+  "r": [
+   0.3206,
+   0.2842,
+   0.357
+  ],
+  "p": 3e-05,
+  "above_zero": 16
+ },
+ "m01 trained on turned fMRI, scored on true fMRI": {
+  "people": 16,
+  "r": [
+   -0.0301,
+   -0.0539,
+   -0.0062
+  ],
+  "p": 0.01938,
+  "above_zero": 3
+ },
+ "m01 trained on turned fMRI, scored on turned fMRI": {
+  "people": 16,
+  "r": [
+   0.0153,
+   0.0029,
+   0.0276
+  ],
+  "p": 0.02094,
+  "above_zero": 12
+ },
+ "picked on turned fMRI": {
+  "nat0": {
+   "g": 0.15,
+   "lam": 30000.0
+  },
+  "nat1": {
+   "g": 0.0,
+   "lam": 30000.0
+  },
+  "nat2": {
+   "g": 0.0,
+   "lam": 30000.0
+  },
+  "nat3": {
+   "g": 0.3,
+   "lam": 30000.0
+  },
+  "nat4": {
+   "g": 0.6,
+   "lam": 10000.0
+  },
+  "nat5": {
+   "g": 0.0,
+   "lam": 30000.0
+  }
+ },
+ "m01 trained on true fMRI, scored on turned fMRI": {
+  "people": 16,
+  "r": [
+   -0.0088,
+   -0.0199,
+   0.0023
+  ],
+  "p": 0.11264,
+  "above_zero": 4
+ },
+ "picked": {
+  "nat0": [
+   {
+    "g": 0.0,
+    "lam": 1000.0
+   },
+   0.3389
+  ],
+  "nat1": [
+   {
+    "g": 0.0,
+    "lam": 1000.0
+   },
+   0.3428
+  ],
+  "nat2": [
+   {
+    "g": 0.0,
+    "lam": 1000.0
+   },
+   0.3407
+  ],
+  "nat3": [
+   {
+    "g": 0.0,
+    "lam": 1000.0
+   },
+   0.3238
+  ],
+  "nat4": [
+   {
+    "g": 0.0,
+    "lam": 1000.0
+   },
+   0.3353
+  ],
+  "nat5": [
+   {
+    "g": 0.0,
+    "lam": 1000.0
+   },
+   0.3399
+  ]
+ }
+}

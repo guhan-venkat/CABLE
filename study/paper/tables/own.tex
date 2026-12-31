@@ -1,0 +1,24 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{What a participant's own fMRI adds. $r$ in the rest of the scan or in the other scans of the participant, with the weights of the training participants (without) and with weights moved by equation~(\ref{eq:personal}) (with), from EEG and heart rate. This rule had been chosen on the development and Penn State data after a first version, with one fixed $v$, had failed: there another run of the participant brought no improvement (table~\ref{tab:claims}), and at UCL heart rate did not raise $r$ in the gaps (table~\ref{tab:tests}). The values for UCL here and in table~\ref{tab:sources} were computed after that change and are no independent test. The rows marked $^\ast$ used the first version of the rule and no heart rate, and $r$ is that of CABLE without heart rate. In NATVIEW the single linear model was used, except in the last row. ``Better'': number of participants with a gain.}
+\label{tab:own}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Own fMRI & Data & Participants & \multicolumn{2}{c}{$r$} & Gain & 95\% interval & Better \\
+ & & & without & with & & & \\
+\midrule
+First three minutes of the scan & UCL & 16 & 0.35 & 0.36 & 0.010 & 0.002 to 0.017 & 13 \\
+First eight minutes of the scan & UCL & 16 & 0.38 & 0.42 & 0.040 & 0.019 to 0.060 & 15 \\
+One other run of the day & Penn State, rest & 25 & 0.43 & 0.44 & 0.007 & $-$0.002 to 0.015 & 17 \\
+One other run of the day & NATVIEW & 22 & 0.39 & 0.41 & 0.015 & 0.003 to 0.026 & 13 \\
+One other run of the day & Oddball & 17 & 0.29 & 0.30 & 0.008 & 0.002 to 0.013 & 11 \\
+Three other runs of the day & NATVIEW & 16 & 0.39 & 0.43 & 0.038 & 0.014 to 0.062 & 16 \\
+Five other runs of the day & Oddball & 17 & 0.29 & 0.32 & 0.031 & 0.018 to 0.045 & 15 \\
+One other scan & Development & 7 & 0.49 & 0.57 & 0.079 & 0.025 to 0.133 & 7 \\
+Three other runs, asleep$^\ast$ & Penn State & 15 & 0.41 & 0.44 & 0.037 & 0.019 to 0.055 & 12 \\
+All runs of another day (45 min)$^\ast$ & NATVIEW & 16 & 0.33 & 0.36 & 0.026 & 0.012 to 0.040 & 14 \\
+\bottomrule
+\end{tabular}
+\end{table}

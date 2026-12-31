@@ -1,0 +1,10846 @@
+{
+ "rest | out | mean of 64 regions": {
+  "mean": 0.0091,
+  "lo": -0.0318,
+  "hi": 0.0499,
+  "p": 0.65142,
+  "n": 21,
+  "above": 12
+ },
+ "rest | off | mean of 64 regions": {
+  "mean": 0.0254,
+  "lo": -0.0097,
+  "hi": 0.0605,
+  "p": 0.14655,
+  "n": 21,
+  "above": 14
+ },
+ "rest | on | mean of 64 regions": {
+  "mean": 0.0376,
+  "lo": -0.0047,
+  "hi": 0.0799,
+  "p": 0.07764,
+  "n": 15,
+  "above": 12
+ },
+ "rest | out minus on | mean of 64 regions": {
+  "mean": -0.0293,
+  "lo": -0.0809,
+  "hi": 0.0223,
+  "p": 0.24091,
+  "n": 15,
+  "above": 5
+ },
+ "rest | out minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0192,
+   "lo": -0.0805,
+   "hi": 0.042,
+   "p": 0.51544,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.018,
+   "lo": -0.091,
+   "hi": 0.055,
+   "p": 0.6095,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0537,
+   "lo": -0.1491,
+   "hi": 0.0417,
+   "p": 0.24237,
+   "n": 15,
+   "above": 3,
+   "p_corrected": 0.9994
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0076,
+   "lo": -0.0762,
+   "hi": 0.0915,
+   "p": 0.85742,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0017,
+   "lo": -0.0651,
+   "hi": 0.0685,
+   "p": 0.95801,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0342,
+   "lo": -0.1002,
+   "hi": 0.0317,
+   "p": 0.28381,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0136,
+   "lo": -0.0866,
+   "hi": 0.0595,
+   "p": 0.69775,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": -0.0355,
+   "lo": -0.0985,
+   "hi": 0.0275,
+   "p": 0.263,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9994
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0328,
+   "lo": -0.1357,
+   "hi": 0.07,
+   "p": 0.49969,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0774,
+   "lo": -0.1722,
+   "hi": 0.0175,
+   "p": 0.10199,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9249
+  },
+  "Transverse sinus": {
+   "mean": -0.0629,
+   "lo": -0.1658,
+   "hi": 0.04,
+   "p": 0.21405,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9978
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0529,
+   "lo": -0.1476,
+   "hi": 0.0418,
+   "p": 0.24506,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9995
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0295,
+   "lo": -0.1234,
+   "hi": 0.0644,
+   "p": 0.50464,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0103,
+   "lo": -0.0804,
+   "hi": 0.1011,
+   "p": 0.81238,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0596,
+   "lo": -0.1286,
+   "hi": 0.0093,
+   "p": 0.08466,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8823
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0673,
+   "lo": -0.1502,
+   "hi": 0.0155,
+   "p": 0.10327,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9265
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0583,
+   "lo": -0.1125,
+   "hi": -0.0041,
+   "p": 0.04028,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.6276
+  },
+  "Precuneus superior": {
+   "mean": -0.0043,
+   "lo": -0.0947,
+   "hi": 0.0862,
+   "p": 0.9198,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0066,
+   "lo": -0.0562,
+   "hi": 0.0695,
+   "p": 0.82251,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0178,
+   "lo": -0.0456,
+   "hi": 0.0812,
+   "p": 0.55243,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": 0.028,
+   "lo": -0.0429,
+   "hi": 0.0989,
+   "p": 0.43781,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0446,
+   "lo": -0.1202,
+   "hi": 0.0311,
+   "p": 0.23181,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.999
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.036,
+   "lo": -0.1188,
+   "hi": 0.0467,
+   "p": 0.36523,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0065,
+   "lo": -0.0687,
+   "hi": 0.0556,
+   "p": 0.82361,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.0375,
+   "lo": -0.1056,
+   "hi": 0.0307,
+   "p": 0.2533,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9996
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0332,
+   "lo": -0.0886,
+   "hi": 0.0221,
+   "p": 0.21436,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.9983
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.037,
+   "lo": -0.1181,
+   "hi": 0.044,
+   "p": 0.33514,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.034,
+   "lo": -0.1211,
+   "hi": 0.0531,
+   "p": 0.41412,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0559,
+   "lo": -0.165,
+   "hi": 0.0533,
+   "p": 0.28375,
+   "n": 15,
+   "above": 3,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0192,
+   "lo": -0.0964,
+   "hi": 0.058,
+   "p": 0.60052,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0278,
+   "lo": -0.0556,
+   "hi": 0.1111,
+   "p": 0.47949,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0201,
+   "lo": -0.0523,
+   "hi": 0.0925,
+   "p": 0.55481,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0688,
+   "lo": -0.1423,
+   "hi": 0.0047,
+   "p": 0.06567,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.8054
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0453,
+   "lo": -0.1109,
+   "hi": 0.0203,
+   "p": 0.15936,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.988
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0053,
+   "lo": -0.089,
+   "hi": 0.0995,
+   "p": 0.90479,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0093,
+   "lo": -0.1023,
+   "hi": 0.0836,
+   "p": 0.82922,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0331,
+   "lo": -0.1218,
+   "hi": 0.0556,
+   "p": 0.44006,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0346,
+   "lo": -0.127,
+   "hi": 0.0579,
+   "p": 0.43488,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0375,
+   "lo": -0.1069,
+   "hi": 0.032,
+   "p": 0.27118,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9997
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0567,
+   "lo": -0.1304,
+   "hi": 0.017,
+   "p": 0.12097,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9579
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0278,
+   "lo": -0.1118,
+   "hi": 0.0562,
+   "p": 0.48169,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0408,
+   "lo": -0.1079,
+   "hi": 0.0264,
+   "p": 0.21112,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9983
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0467,
+   "lo": -0.1364,
+   "hi": 0.043,
+   "p": 0.2807,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0783,
+   "lo": -0.1816,
+   "hi": 0.025,
+   "p": 0.12793,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9636
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0008,
+   "lo": -0.0708,
+   "hi": 0.0723,
+   "p": 0.98193,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.054,
+   "lo": -0.1534,
+   "hi": 0.0454,
+   "p": 0.26135,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9997
+  },
+  "Thalamus": {
+   "mean": -0.0626,
+   "lo": -0.1473,
+   "hi": 0.0221,
+   "p": 0.13361,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9742
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0471,
+   "lo": -0.1511,
+   "hi": 0.057,
+   "p": 0.34839,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0441,
+   "lo": -0.1116,
+   "hi": 0.0235,
+   "p": 0.18036,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9936
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0457,
+   "lo": -0.1232,
+   "hi": 0.0318,
+   "p": 0.22644,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.999
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.04,
+   "lo": -0.1218,
+   "hi": 0.0417,
+   "p": 0.30957,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0509,
+   "lo": -0.1182,
+   "hi": 0.0163,
+   "p": 0.12775,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.964
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0585,
+   "lo": -0.0243,
+   "hi": 0.1412,
+   "p": 0.15082,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9844
+  },
+  "Precuneus anterior": {
+   "mean": -0.0115,
+   "lo": -0.1107,
+   "hi": 0.0877,
+   "p": 0.80518,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": -0.0002,
+   "lo": -0.0882,
+   "hi": 0.0879,
+   "p": 0.99695,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0447,
+   "lo": -0.1305,
+   "hi": 0.0412,
+   "p": 0.28394,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0668,
+   "lo": -0.1444,
+   "hi": 0.0108,
+   "p": 0.08698,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8852
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0343,
+   "lo": -0.097,
+   "hi": 0.0284,
+   "p": 0.26068,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9996
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0073,
+   "lo": -0.0988,
+   "hi": 0.0842,
+   "p": 0.86517,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0062,
+   "lo": -0.0779,
+   "hi": 0.0903,
+   "p": 0.87799,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0173,
+   "lo": -0.077,
+   "hi": 0.0423,
+   "p": 0.53662,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.063,
+   "lo": -0.1362,
+   "hi": 0.0102,
+   "p": 0.08679,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.8867
+  },
+  "Central sulcus": {
+   "mean": -0.0444,
+   "lo": -0.126,
+   "hi": 0.0373,
+   "p": 0.25836,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9997
+  },
+  "Caudate": {
+   "mean": -0.0294,
+   "lo": -0.1091,
+   "hi": 0.0502,
+   "p": 0.43579,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  }
+ },
+ "rest | out minus off | mean of 64 regions": {
+  "mean": -0.0164,
+  "lo": -0.0527,
+  "hi": 0.0199,
+  "p": 0.37597,
+  "n": 21,
+  "above": 6
+ },
+ "rest | out minus off | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0647,
+   "lo": -0.1301,
+   "hi": 0.0007,
+   "p": 0.05248,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.8242
+  },
+  "Fusiform gyrus": {
+   "mean": 0.0057,
+   "lo": -0.0463,
+   "hi": 0.0577,
+   "p": 0.82282,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0179,
+   "lo": -0.1247,
+   "hi": 0.0889,
+   "p": 0.72681,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": -0.037,
+   "lo": -0.108,
+   "hi": 0.0339,
+   "p": 0.28495,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.003,
+   "lo": -0.0633,
+   "hi": 0.0694,
+   "p": 0.92468,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.0003,
+   "lo": -0.0734,
+   "hi": 0.0739,
+   "p": 0.99401,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0509,
+   "lo": -0.1225,
+   "hi": 0.0207,
+   "p": 0.15669,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9935
+  },
+  "Planum temporale": {
+   "mean": -0.0463,
+   "lo": -0.1081,
+   "hi": 0.0155,
+   "p": 0.13402,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9871
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0127,
+   "lo": -0.0817,
+   "hi": 0.0563,
+   "p": 0.7065,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0375,
+   "lo": -0.1085,
+   "hi": 0.0334,
+   "p": 0.28166,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0044,
+   "lo": -0.0583,
+   "hi": 0.0496,
+   "p": 0.86995,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0453,
+   "lo": -0.106,
+   "hi": 0.0154,
+   "p": 0.13545,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9877
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0062,
+   "lo": -0.0788,
+   "hi": 0.0665,
+   "p": 0.85997,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.035,
+   "lo": -0.1019,
+   "hi": 0.0319,
+   "p": 0.29004,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0261,
+   "lo": -0.0881,
+   "hi": 0.0358,
+   "p": 0.39107,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": 0.0154,
+   "lo": -0.049,
+   "hi": 0.0799,
+   "p": 0.62017,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.027,
+   "lo": -0.1024,
+   "hi": 0.0484,
+   "p": 0.46517,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0231,
+   "lo": -0.0535,
+   "hi": 0.0997,
+   "p": 0.53657,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0086,
+   "lo": -0.042,
+   "hi": 0.0592,
+   "p": 0.73225,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0255,
+   "lo": -0.0321,
+   "hi": 0.0831,
+   "p": 0.36752,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": 0.016,
+   "lo": -0.0477,
+   "hi": 0.0798,
+   "p": 0.62236,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0227,
+   "lo": -0.0932,
+   "hi": 0.0478,
+   "p": 0.50876,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0336,
+   "lo": -0.0894,
+   "hi": 0.0222,
+   "p": 0.22455,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9997
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0545,
+   "lo": -0.0235,
+   "hi": 0.1326,
+   "p": 0.16065,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 0.9951
+  },
+  "Putamen": {
+   "mean": -0.071,
+   "lo": -0.1204,
+   "hi": -0.0216,
+   "p": 0.00751,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.2504
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.006,
+   "lo": -0.0635,
+   "hi": 0.0755,
+   "p": 0.86756,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": 0.0324,
+   "lo": -0.0496,
+   "hi": 0.1143,
+   "p": 0.4313,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0454,
+   "lo": -0.1229,
+   "hi": 0.032,
+   "p": 0.23762,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0123,
+   "lo": -0.1167,
+   "hi": 0.092,
+   "p": 0.80915,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0537,
+   "lo": -0.1097,
+   "hi": 0.0024,
+   "p": 0.06016,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.8618
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0147,
+   "lo": -0.0652,
+   "hi": 0.0947,
+   "p": 0.69939,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0003,
+   "lo": -0.0657,
+   "hi": 0.0663,
+   "p": 0.99235,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0331,
+   "lo": -0.0988,
+   "hi": 0.0325,
+   "p": 0.30285,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.042,
+   "lo": -0.1034,
+   "hi": 0.0195,
+   "p": 0.17158,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 0.9968
+  },
+  "Lingual gyrus anterior": {
+   "mean": -0.0187,
+   "lo": -0.0871,
+   "hi": 0.0497,
+   "p": 0.57036,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0575,
+   "lo": -0.1338,
+   "hi": 0.0188,
+   "p": 0.13196,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.9859
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0072,
+   "lo": -0.0493,
+   "hi": 0.0637,
+   "p": 0.79186,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0066,
+   "lo": -0.0818,
+   "hi": 0.0685,
+   "p": 0.85625,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0513,
+   "lo": -0.1088,
+   "hi": 0.0061,
+   "p": 0.07582,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9173
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0401,
+   "lo": -0.1247,
+   "hi": 0.0445,
+   "p": 0.33026,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0127,
+   "lo": -0.0796,
+   "hi": 0.0542,
+   "p": 0.69834,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0532,
+   "lo": -0.0223,
+   "hi": 0.1286,
+   "p": 0.15861,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 0.9944
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0132,
+   "lo": -0.0743,
+   "hi": 0.0478,
+   "p": 0.66403,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0519,
+   "lo": -0.126,
+   "hi": 0.0221,
+   "p": 0.16061,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9948
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": -0.0308,
+   "lo": -0.0762,
+   "hi": 0.0145,
+   "p": 0.17186,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 0.9971
+  },
+  "Occipital pole": {
+   "mean": 0.0067,
+   "lo": -0.1013,
+   "hi": 0.1148,
+   "p": 0.89709,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0115,
+   "lo": -0.0549,
+   "hi": 0.0779,
+   "p": 0.72157,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0198,
+   "lo": -0.1132,
+   "hi": 0.0735,
+   "p": 0.66167,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0058,
+   "lo": -0.0775,
+   "hi": 0.0659,
+   "p": 0.86818,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0321,
+   "lo": -0.0805,
+   "hi": 0.0162,
+   "p": 0.18069,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.998
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0582,
+   "lo": -0.1315,
+   "hi": 0.0151,
+   "p": 0.11361,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.9743
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0374,
+   "lo": -0.1003,
+   "hi": 0.0255,
+   "p": 0.22859,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": -0.006,
+   "lo": -0.0763,
+   "hi": 0.0644,
+   "p": 0.86072,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": -0.0311,
+   "lo": -0.1036,
+   "hi": 0.0414,
+   "p": 0.40497,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0187,
+   "lo": -0.0448,
+   "hi": 0.0823,
+   "p": 0.55238,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": 0.0544,
+   "lo": -0.0518,
+   "hi": 0.1605,
+   "p": 0.30085,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0299,
+   "lo": -0.0644,
+   "hi": 0.1243,
+   "p": 0.52135,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0029,
+   "lo": -0.0562,
+   "hi": 0.0504,
+   "p": 0.91179,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0288,
+   "lo": -0.0999,
+   "hi": 0.0423,
+   "p": 0.40514,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": -0.0079,
+   "lo": -0.0853,
+   "hi": 0.0695,
+   "p": 0.83124,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0247,
+   "lo": -0.0888,
+   "hi": 0.0395,
+   "p": 0.44138,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0757,
+   "lo": -0.1462,
+   "hi": -0.0052,
+   "p": 0.03646,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.7154
+  },
+  "Central sulcus": {
+   "mean": -0.0331,
+   "lo": -0.0894,
+   "hi": 0.0232,
+   "p": 0.23955,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9999
+  },
+  "Caudate": {
+   "mean": -0.0636,
+   "lo": -0.1241,
+   "hi": -0.0032,
+   "p": 0.03992,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.7444
+  }
+ },
+ "rest | off minus on | mean of 64 regions": {
+  "mean": 0.0165,
+  "lo": -0.0317,
+  "hi": 0.0648,
+  "p": 0.47546,
+  "n": 15,
+  "above": 8
+ },
+ "rest | off minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": 0.0871,
+   "lo": -0.0038,
+   "hi": 0.178,
+   "p": 0.05719,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.7889
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0111,
+   "lo": -0.0732,
+   "hi": 0.051,
+   "p": 0.70483,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0256,
+   "lo": -0.0294,
+   "hi": 0.0807,
+   "p": 0.32971,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0274,
+   "lo": -0.0527,
+   "hi": 0.1075,
+   "p": 0.46979,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0126,
+   "lo": -0.0711,
+   "hi": 0.0963,
+   "p": 0.74902,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.0074,
+   "lo": -0.0643,
+   "hi": 0.079,
+   "p": 0.82697,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0541,
+   "lo": -0.0167,
+   "hi": 0.125,
+   "p": 0.12238,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9604
+  },
+  "Planum temporale": {
+   "mean": 0.0334,
+   "lo": -0.042,
+   "hi": 0.1088,
+   "p": 0.35754,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0226,
+   "lo": -0.0885,
+   "hi": 0.0433,
+   "p": 0.46637,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": 0.0103,
+   "lo": -0.0912,
+   "hi": 0.1117,
+   "p": 0.8252,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0285,
+   "lo": -0.1071,
+   "hi": 0.0501,
+   "p": 0.44525,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": 0.0204,
+   "lo": -0.0628,
+   "hi": 0.1035,
+   "p": 0.61102,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0087,
+   "lo": -0.0624,
+   "hi": 0.045,
+   "p": 0.73132,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0436,
+   "lo": -0.0401,
+   "hi": 0.1273,
+   "p": 0.28143,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9998
+  },
+  "ventricles": {
+   "mean": -0.0036,
+   "lo": -0.061,
+   "hi": 0.0537,
+   "p": 0.89264,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.041,
+   "lo": -0.1252,
+   "hi": 0.0432,
+   "p": 0.31061,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": 0.012,
+   "lo": -0.0801,
+   "hi": 0.104,
+   "p": 0.77911,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0143,
+   "lo": -0.0587,
+   "hi": 0.0873,
+   "p": 0.67908,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0209,
+   "lo": -0.0628,
+   "hi": 0.1046,
+   "p": 0.59943,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0295,
+   "lo": -0.0312,
+   "hi": 0.0903,
+   "p": 0.33215,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": -0.0213,
+   "lo": -0.0927,
+   "hi": 0.05,
+   "p": 0.52667,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.0306,
+   "lo": -0.0363,
+   "hi": 0.0974,
+   "p": 0.33911,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": 0.0315,
+   "lo": -0.0456,
+   "hi": 0.1086,
+   "p": 0.39178,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0429,
+   "lo": -0.1297,
+   "hi": 0.0439,
+   "p": 0.30066,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": 0.0572,
+   "lo": -0.0132,
+   "hi": 0.1275,
+   "p": 0.10303,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9318
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0049,
+   "lo": -0.1067,
+   "hi": 0.0969,
+   "p": 0.91809,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0159,
+   "lo": -0.0801,
+   "hi": 0.0483,
+   "p": 0.60437,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": 0.0494,
+   "lo": -0.035,
+   "hi": 0.1338,
+   "p": 0.23096,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.999
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0137,
+   "lo": -0.0531,
+   "hi": 0.0805,
+   "p": 0.66779,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.053,
+   "lo": -0.0474,
+   "hi": 0.1534,
+   "p": 0.27692,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9998
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0147,
+   "lo": -0.0392,
+   "hi": 0.0685,
+   "p": 0.56213,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0352,
+   "lo": -0.0348,
+   "hi": 0.1052,
+   "p": 0.30139,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0018,
+   "lo": -0.0939,
+   "hi": 0.0902,
+   "p": 0.96588,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": 0.0317,
+   "lo": -0.0417,
+   "hi": 0.1051,
+   "p": 0.36414,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0183,
+   "lo": -0.0405,
+   "hi": 0.0772,
+   "p": 0.51172,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0611,
+   "lo": -0.0244,
+   "hi": 0.1466,
+   "p": 0.14404,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9804
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0137,
+   "lo": -0.0906,
+   "hi": 0.0632,
+   "p": 0.7066,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": 0.0323,
+   "lo": -0.0556,
+   "hi": 0.1202,
+   "p": 0.44324,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": 0.0031,
+   "lo": -0.0669,
+   "hi": 0.0731,
+   "p": 0.92444,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": 0.0408,
+   "lo": -0.0424,
+   "hi": 0.1239,
+   "p": 0.30933,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.0368,
+   "lo": -0.0396,
+   "hi": 0.1132,
+   "p": 0.31421,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0304,
+   "lo": -0.1054,
+   "hi": 0.0446,
+   "p": 0.4068,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": 0.0023,
+   "lo": -0.0858,
+   "hi": 0.0904,
+   "p": 0.95514,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": 0.0309,
+   "lo": -0.0748,
+   "hi": 0.1366,
+   "p": 0.53479,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0637,
+   "lo": -0.0089,
+   "hi": 0.1362,
+   "p": 0.08209,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.8777
+  },
+  "Occipital pole": {
+   "mean": -0.0263,
+   "lo": -0.1006,
+   "hi": 0.0479,
+   "p": 0.46307,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.0585,
+   "lo": -0.1393,
+   "hi": 0.0222,
+   "p": 0.14209,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9781
+  },
+  "Intraparietal sulcus RH": {
+   "mean": 0.0348,
+   "lo": -0.0489,
+   "hi": 0.1186,
+   "p": 0.38123,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.008,
+   "lo": -0.0878,
+   "hi": 0.0717,
+   "p": 0.83356,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": 0.0117,
+   "lo": -0.0779,
+   "hi": 0.1012,
+   "p": 0.7782,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0614,
+   "lo": -0.0198,
+   "hi": 0.1426,
+   "p": 0.13013,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9643
+  },
+  "Inferior frontal gyrus": {
+   "mean": 0.0217,
+   "lo": -0.0558,
+   "hi": 0.0992,
+   "p": 0.58923,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0495,
+   "lo": -0.032,
+   "hi": 0.1311,
+   "p": 0.21295,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9984
+  },
+  "Precuneus anterior": {
+   "mean": 0.0518,
+   "lo": -0.0319,
+   "hi": 0.1356,
+   "p": 0.20184,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9978
+  },
+  "Lingual gyrus": {
+   "mean": 0.0252,
+   "lo": -0.0377,
+   "hi": 0.088,
+   "p": 0.4021,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0563,
+   "lo": -0.118,
+   "hi": 0.0055,
+   "p": 0.07251,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8433
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0284,
+   "lo": -0.0914,
+   "hi": 0.0347,
+   "p": 0.34711,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0121,
+   "lo": -0.057,
+   "hi": 0.0811,
+   "p": 0.71039,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": 0.0204,
+   "lo": -0.0649,
+   "hi": 0.1058,
+   "p": 0.61127,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0243,
+   "lo": -0.0461,
+   "hi": 0.0946,
+   "p": 0.47107,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": 0.0316,
+   "lo": -0.0481,
+   "hi": 0.1112,
+   "p": 0.40936,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": 0.0522,
+   "lo": -0.0151,
+   "hi": 0.1196,
+   "p": 0.11749,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9535
+  },
+  "Central sulcus": {
+   "mean": 0.0151,
+   "lo": -0.0771,
+   "hi": 0.1073,
+   "p": 0.72644,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": 0.0647,
+   "lo": 0.0032,
+   "hi": 0.1262,
+   "p": 0.04224,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.6699
+  }
+ },
+ "rest | out | Thalamus": {
+  "mean": -0.0012,
+  "lo": -0.0627,
+  "hi": 0.0603,
+  "p": 0.96741,
+  "n": 21,
+  "above": 9
+ },
+ "rest | off | Thalamus": {
+  "mean": -0.0128,
+  "lo": -0.0683,
+  "hi": 0.0428,
+  "p": 0.63812,
+  "n": 21,
+  "above": 8
+ },
+ "rest | on | Thalamus": {
+  "mean": 0.0867,
+  "lo": 0.0106,
+  "hi": 0.1628,
+  "p": 0.0293,
+  "n": 15,
+  "above": 12
+ },
+ "rest notch | out | mean of 64 regions": {
+  "mean": 0.0188,
+  "lo": -0.0236,
+  "hi": 0.0612,
+  "p": 0.36976,
+  "n": 21,
+  "above": 12
+ },
+ "rest notch | off | mean of 64 regions": {
+  "mean": 0.0319,
+  "lo": -0.0041,
+  "hi": 0.0679,
+  "p": 0.08038,
+  "n": 21,
+  "above": 14
+ },
+ "rest notch | on | mean of 64 regions": {
+  "mean": 0.0437,
+  "lo": 0.0009,
+  "hi": 0.0865,
+  "p": 0.04492,
+  "n": 15,
+  "above": 12
+ },
+ "rest notch | out minus on | mean of 64 regions": {
+  "mean": -0.025,
+  "lo": -0.0768,
+  "hi": 0.0267,
+  "p": 0.31299,
+  "n": 15,
+  "above": 6
+ },
+ "rest notch | out minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0191,
+   "lo": -0.077,
+   "hi": 0.0388,
+   "p": 0.48724,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0165,
+   "lo": -0.0897,
+   "hi": 0.0566,
+   "p": 0.64172,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0263,
+   "lo": -0.1192,
+   "hi": 0.0665,
+   "p": 0.54797,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0046,
+   "lo": -0.0758,
+   "hi": 0.085,
+   "p": 0.91168,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0017,
+   "lo": -0.0633,
+   "hi": 0.0666,
+   "p": 0.95581,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0279,
+   "lo": -0.0932,
+   "hi": 0.0373,
+   "p": 0.3714,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0171,
+   "lo": -0.0864,
+   "hi": 0.0521,
+   "p": 0.6087,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": -0.0266,
+   "lo": -0.0899,
+   "hi": 0.0367,
+   "p": 0.40924,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0383,
+   "lo": -0.141,
+   "hi": 0.0644,
+   "p": 0.43188,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0699,
+   "lo": -0.159,
+   "hi": 0.0192,
+   "p": 0.11475,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9501
+  },
+  "Transverse sinus": {
+   "mean": -0.0634,
+   "lo": -0.1645,
+   "hi": 0.0377,
+   "p": 0.20514,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9975
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0499,
+   "lo": -0.1442,
+   "hi": 0.0443,
+   "p": 0.27039,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0302,
+   "lo": -0.1261,
+   "hi": 0.0656,
+   "p": 0.50385,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.004,
+   "lo": -0.0854,
+   "hi": 0.0933,
+   "p": 0.92218,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0622,
+   "lo": -0.1284,
+   "hi": 0.0039,
+   "p": 0.06531,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.7998
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0703,
+   "lo": -0.1537,
+   "hi": 0.0131,
+   "p": 0.0932,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9059
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0526,
+   "lo": -0.1072,
+   "hi": 0.002,
+   "p": 0.05994,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.7733
+  },
+  "Precuneus superior": {
+   "mean": -0.0006,
+   "lo": -0.0892,
+   "hi": 0.088,
+   "p": 0.98755,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0192,
+   "lo": -0.0442,
+   "hi": 0.0825,
+   "p": 0.52588,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0265,
+   "lo": -0.0367,
+   "hi": 0.0897,
+   "p": 0.37805,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0254,
+   "lo": -0.0456,
+   "hi": 0.0965,
+   "p": 0.50488,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0456,
+   "lo": -0.1217,
+   "hi": 0.0305,
+   "p": 0.22485,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9991
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0329,
+   "lo": -0.1139,
+   "hi": 0.0481,
+   "p": 0.39691,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0073,
+   "lo": -0.0513,
+   "hi": 0.0659,
+   "p": 0.78876,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.0351,
+   "lo": -0.1048,
+   "hi": 0.0346,
+   "p": 0.29236,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0213,
+   "lo": -0.0802,
+   "hi": 0.0376,
+   "p": 0.44403,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0369,
+   "lo": -0.1177,
+   "hi": 0.0438,
+   "p": 0.33447,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0192,
+   "lo": -0.1058,
+   "hi": 0.0675,
+   "p": 0.64398,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0152,
+   "lo": -0.1235,
+   "hi": 0.0932,
+   "p": 0.76532,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0174,
+   "lo": -0.0941,
+   "hi": 0.0593,
+   "p": 0.63098,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0304,
+   "lo": -0.0505,
+   "hi": 0.1113,
+   "p": 0.42694,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0187,
+   "lo": -0.055,
+   "hi": 0.0924,
+   "p": 0.59247,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0631,
+   "lo": -0.1315,
+   "hi": 0.0052,
+   "p": 0.06879,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.8189
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0364,
+   "lo": -0.1,
+   "hi": 0.0272,
+   "p": 0.23511,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9997
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0075,
+   "lo": -0.0856,
+   "hi": 0.1007,
+   "p": 0.86469,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0118,
+   "lo": -0.102,
+   "hi": 0.0783,
+   "p": 0.7771,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0251,
+   "lo": -0.1103,
+   "hi": 0.06,
+   "p": 0.53857,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0378,
+   "lo": -0.1305,
+   "hi": 0.0549,
+   "p": 0.39801,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0379,
+   "lo": -0.11,
+   "hi": 0.0341,
+   "p": 0.28052,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0558,
+   "lo": -0.1276,
+   "hi": 0.016,
+   "p": 0.11725,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9545
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.022,
+   "lo": -0.1085,
+   "hi": 0.0646,
+   "p": 0.58783,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.044,
+   "lo": -0.1077,
+   "hi": 0.0197,
+   "p": 0.15808,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.989
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.038,
+   "lo": -0.1265,
+   "hi": 0.0505,
+   "p": 0.36761,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0669,
+   "lo": -0.169,
+   "hi": 0.0352,
+   "p": 0.1864,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9947
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0127,
+   "lo": -0.06,
+   "hi": 0.0853,
+   "p": 0.7132,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.0145,
+   "lo": -0.11,
+   "hi": 0.081,
+   "p": 0.74982,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.061,
+   "lo": -0.143,
+   "hi": 0.021,
+   "p": 0.13141,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.972
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0464,
+   "lo": -0.1495,
+   "hi": 0.0567,
+   "p": 0.35211,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0466,
+   "lo": -0.1146,
+   "hi": 0.0214,
+   "p": 0.1618,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.99
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0395,
+   "lo": -0.1183,
+   "hi": 0.0393,
+   "p": 0.30334,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0401,
+   "lo": -0.1205,
+   "hi": 0.0404,
+   "p": 0.30054,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0511,
+   "lo": -0.1193,
+   "hi": 0.0171,
+   "p": 0.12885,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9697
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0555,
+   "lo": -0.0255,
+   "hi": 0.1364,
+   "p": 0.16199,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9899
+  },
+  "Precuneus anterior": {
+   "mean": -0.0075,
+   "lo": -0.1048,
+   "hi": 0.0897,
+   "p": 0.87006,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0087,
+   "lo": -0.0813,
+   "hi": 0.0986,
+   "p": 0.83722,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.044,
+   "lo": -0.128,
+   "hi": 0.0401,
+   "p": 0.28253,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0634,
+   "lo": -0.1408,
+   "hi": 0.014,
+   "p": 0.10132,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9244
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0301,
+   "lo": -0.0915,
+   "hi": 0.0313,
+   "p": 0.31097,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0088,
+   "lo": -0.0981,
+   "hi": 0.0806,
+   "p": 0.83612,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0044,
+   "lo": -0.076,
+   "hi": 0.0847,
+   "p": 0.91083,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.015,
+   "lo": -0.0754,
+   "hi": 0.0455,
+   "p": 0.59662,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0641,
+   "lo": -0.137,
+   "hi": 0.0088,
+   "p": 0.0799,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8687
+  },
+  "Central sulcus": {
+   "mean": -0.0365,
+   "lo": -0.1175,
+   "hi": 0.0445,
+   "p": 0.34399,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0276,
+   "lo": -0.1041,
+   "hi": 0.0488,
+   "p": 0.44373,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  }
+ },
+ "rest notch | out minus off | mean of 64 regions": {
+  "mean": -0.0131,
+  "lo": -0.0497,
+  "hi": 0.0235,
+  "p": 0.48528,
+  "n": 21,
+  "above": 10
+ },
+ "rest notch | out minus off | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0609,
+   "lo": -0.1282,
+   "hi": 0.0064,
+   "p": 0.07411,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9082
+  },
+  "Fusiform gyrus": {
+   "mean": 0.004,
+   "lo": -0.0518,
+   "hi": 0.0598,
+   "p": 0.8834,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0006,
+   "lo": -0.1025,
+   "hi": 0.1013,
+   "p": 0.99081,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": -0.0389,
+   "lo": -0.1095,
+   "hi": 0.0318,
+   "p": 0.26068,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0021,
+   "lo": -0.0682,
+   "hi": 0.0725,
+   "p": 0.9492,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.0004,
+   "lo": -0.0725,
+   "hi": 0.0733,
+   "p": 0.99069,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0561,
+   "lo": -0.1274,
+   "hi": 0.0152,
+   "p": 0.11735,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9742
+  },
+  "Planum temporale": {
+   "mean": -0.0438,
+   "lo": -0.1049,
+   "hi": 0.0174,
+   "p": 0.15099,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9925
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0129,
+   "lo": -0.0865,
+   "hi": 0.0607,
+   "p": 0.72395,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0304,
+   "lo": -0.0989,
+   "hi": 0.0381,
+   "p": 0.36302,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0004,
+   "lo": -0.0584,
+   "hi": 0.0576,
+   "p": 0.9895,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0461,
+   "lo": -0.1038,
+   "hi": 0.0115,
+   "p": 0.11115,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9687
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0111,
+   "lo": -0.0843,
+   "hi": 0.0621,
+   "p": 0.75258,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0353,
+   "lo": -0.1033,
+   "hi": 0.0327,
+   "p": 0.29282,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0236,
+   "lo": -0.085,
+   "hi": 0.0377,
+   "p": 0.43407,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": 0.0174,
+   "lo": -0.0451,
+   "hi": 0.08,
+   "p": 0.56482,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0283,
+   "lo": -0.1049,
+   "hi": 0.0483,
+   "p": 0.45048,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0235,
+   "lo": -0.0532,
+   "hi": 0.1002,
+   "p": 0.52978,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0144,
+   "lo": -0.0374,
+   "hi": 0.0663,
+   "p": 0.5763,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0321,
+   "lo": -0.0259,
+   "hi": 0.0902,
+   "p": 0.26449,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 0.9999
+  },
+  "Cerebellum I-V": {
+   "mean": 0.018,
+   "lo": -0.0454,
+   "hi": 0.0815,
+   "p": 0.58348,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0211,
+   "lo": -0.0932,
+   "hi": 0.0511,
+   "p": 0.55048,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0336,
+   "lo": -0.089,
+   "hi": 0.0219,
+   "p": 0.22162,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9994
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0668,
+   "lo": -0.0036,
+   "hi": 0.1371,
+   "p": 0.06035,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 0.869
+  },
+  "Putamen": {
+   "mean": -0.0652,
+   "lo": -0.1173,
+   "hi": -0.0132,
+   "p": 0.01753,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.4541
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0061,
+   "lo": -0.0651,
+   "hi": 0.0773,
+   "p": 0.86638,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": 0.0336,
+   "lo": -0.0441,
+   "hi": 0.1112,
+   "p": 0.38694,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0348,
+   "lo": -0.1098,
+   "hi": 0.0402,
+   "p": 0.34875,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0214,
+   "lo": -0.0774,
+   "hi": 0.1202,
+   "p": 0.65863,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0526,
+   "lo": -0.1066,
+   "hi": 0.0014,
+   "p": 0.0558,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.8429
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.016,
+   "lo": -0.062,
+   "hi": 0.094,
+   "p": 0.66744,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0017,
+   "lo": -0.0673,
+   "hi": 0.0706,
+   "p": 0.96085,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0199,
+   "lo": -0.0873,
+   "hi": 0.0475,
+   "p": 0.54286,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0374,
+   "lo": -0.0975,
+   "hi": 0.0226,
+   "p": 0.21051,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 0.9991
+  },
+  "Lingual gyrus anterior": {
+   "mean": -0.0208,
+   "lo": -0.0879,
+   "hi": 0.0462,
+   "p": 0.52056,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0597,
+   "lo": -0.1344,
+   "hi": 0.015,
+   "p": 0.11144,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.9691
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0114,
+   "lo": -0.0435,
+   "hi": 0.0663,
+   "p": 0.66657,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0082,
+   "lo": -0.0827,
+   "hi": 0.0663,
+   "p": 0.82114,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0534,
+   "lo": -0.1122,
+   "hi": 0.0055,
+   "p": 0.07207,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9073
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0332,
+   "lo": -0.1171,
+   "hi": 0.0506,
+   "p": 0.41264,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0096,
+   "lo": -0.0752,
+   "hi": 0.0559,
+   "p": 0.76388,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0494,
+   "lo": -0.0204,
+   "hi": 0.1193,
+   "p": 0.15709,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 0.9937
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0069,
+   "lo": -0.0688,
+   "hi": 0.0549,
+   "p": 0.82017,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0445,
+   "lo": -0.1151,
+   "hi": 0.026,
+   "p": 0.20794,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9989
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": -0.0278,
+   "lo": -0.0728,
+   "hi": 0.0173,
+   "p": 0.21242,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9993
+  },
+  "Occipital pole": {
+   "mean": 0.0393,
+   "lo": -0.0629,
+   "hi": 0.1415,
+   "p": 0.42905,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0155,
+   "lo": -0.053,
+   "hi": 0.084,
+   "p": 0.64248,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0146,
+   "lo": -0.1099,
+   "hi": 0.0808,
+   "p": 0.75295,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0056,
+   "lo": -0.0757,
+   "hi": 0.0646,
+   "p": 0.87134,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0295,
+   "lo": -0.0777,
+   "hi": 0.0187,
+   "p": 0.21581,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9993
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0515,
+   "lo": -0.1293,
+   "hi": 0.0264,
+   "p": 0.18341,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.9978
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0347,
+   "lo": -0.0969,
+   "hi": 0.0276,
+   "p": 0.25862,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9998
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": -0.0077,
+   "lo": -0.0785,
+   "hi": 0.063,
+   "p": 0.82102,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": -0.0279,
+   "lo": -0.1003,
+   "hi": 0.0446,
+   "p": 0.45311,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0212,
+   "lo": -0.0449,
+   "hi": 0.0874,
+   "p": 0.51682,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": 0.0585,
+   "lo": -0.0434,
+   "hi": 0.1603,
+   "p": 0.24827,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 0.9998
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0327,
+   "lo": -0.0615,
+   "hi": 0.1269,
+   "p": 0.48267,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0007,
+   "lo": -0.0534,
+   "hi": 0.0548,
+   "p": 0.97866,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0272,
+   "lo": -0.0953,
+   "hi": 0.0409,
+   "p": 0.41051,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": -0.0099,
+   "lo": -0.0856,
+   "hi": 0.0658,
+   "p": 0.78497,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0307,
+   "lo": -0.0939,
+   "hi": 0.0324,
+   "p": 0.33649,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0773,
+   "lo": -0.1497,
+   "hi": -0.0048,
+   "p": 0.0375,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.7209
+  },
+  "Central sulcus": {
+   "mean": -0.0296,
+   "lo": -0.0839,
+   "hi": 0.0248,
+   "p": 0.27687,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0615,
+   "lo": -0.1221,
+   "hi": -0.0008,
+   "p": 0.04681,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.7921
+  }
+ },
+ "rest notch | off minus on | mean of 64 regions": {
+  "mean": 0.0162,
+  "lo": -0.0324,
+  "hi": 0.0649,
+  "p": 0.48694,
+  "n": 15,
+  "above": 8
+ },
+ "rest notch | off minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": 0.0841,
+   "lo": -0.0081,
+   "hi": 0.1763,
+   "p": 0.06982,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.8477
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0107,
+   "lo": -0.0714,
+   "hi": 0.0501,
+   "p": 0.70825,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0364,
+   "lo": -0.0265,
+   "hi": 0.0993,
+   "p": 0.23303,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.999
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0298,
+   "lo": -0.0501,
+   "hi": 0.1097,
+   "p": 0.43121,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0146,
+   "lo": -0.0693,
+   "hi": 0.0986,
+   "p": 0.70929,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.0111,
+   "lo": -0.0595,
+   "hi": 0.0816,
+   "p": 0.74786,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0547,
+   "lo": -0.0119,
+   "hi": 0.1213,
+   "p": 0.09857,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9297
+  },
+  "Planum temporale": {
+   "mean": 0.0375,
+   "lo": -0.0379,
+   "hi": 0.113,
+   "p": 0.30389,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9999
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.024,
+   "lo": -0.0933,
+   "hi": 0.0453,
+   "p": 0.45953,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": 0.0074,
+   "lo": -0.0973,
+   "hi": 0.1122,
+   "p": 0.87384,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0311,
+   "lo": -0.1116,
+   "hi": 0.0494,
+   "p": 0.41492,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": 0.02,
+   "lo": -0.0649,
+   "hi": 0.1049,
+   "p": 0.62262,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0064,
+   "lo": -0.0578,
+   "hi": 0.0451,
+   "p": 0.79169,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0405,
+   "lo": -0.0416,
+   "hi": 0.1225,
+   "p": 0.30792,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "ventricles": {
+   "mean": -0.0078,
+   "lo": -0.0649,
+   "hi": 0.0493,
+   "p": 0.77454,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0523,
+   "lo": -0.1295,
+   "hi": 0.025,
+   "p": 0.16724,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9915
+  },
+  "Superior frontal gyrus medial": {
+   "mean": 0.0181,
+   "lo": -0.0737,
+   "hi": 0.1099,
+   "p": 0.67175,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0158,
+   "lo": -0.0588,
+   "hi": 0.0904,
+   "p": 0.65601,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0247,
+   "lo": -0.0591,
+   "hi": 0.1084,
+   "p": 0.53522,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0318,
+   "lo": -0.031,
+   "hi": 0.0946,
+   "p": 0.32141,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "Cerebellum I-V": {
+   "mean": -0.025,
+   "lo": -0.0984,
+   "hi": 0.0484,
+   "p": 0.47095,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.0301,
+   "lo": -0.0382,
+   "hi": 0.0985,
+   "p": 0.35657,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": 0.0331,
+   "lo": -0.0446,
+   "hi": 0.1108,
+   "p": 0.37286,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.044,
+   "lo": -0.1173,
+   "hi": 0.0292,
+   "p": 0.21417,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9983
+  },
+  "Putamen": {
+   "mean": 0.0534,
+   "lo": -0.0193,
+   "hi": 0.1261,
+   "p": 0.13672,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9754
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0036,
+   "lo": -0.0984,
+   "hi": 0.1056,
+   "p": 0.94159,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0236,
+   "lo": -0.0892,
+   "hi": 0.042,
+   "p": 0.45142,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": 0.0482,
+   "lo": -0.0361,
+   "hi": 0.1326,
+   "p": 0.24066,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9991
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0187,
+   "lo": -0.0513,
+   "hi": 0.0886,
+   "p": 0.57489,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.0536,
+   "lo": -0.0456,
+   "hi": 0.1527,
+   "p": 0.26422,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9997
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0168,
+   "lo": -0.0389,
+   "hi": 0.0724,
+   "p": 0.52515,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0336,
+   "lo": -0.0367,
+   "hi": 0.1038,
+   "p": 0.32581,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9999
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0082,
+   "lo": -0.1047,
+   "hi": 0.0882,
+   "p": 0.85449,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": 0.0332,
+   "lo": -0.0399,
+   "hi": 0.1064,
+   "p": 0.341,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0224,
+   "lo": -0.0361,
+   "hi": 0.0808,
+   "p": 0.42383,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0616,
+   "lo": -0.0242,
+   "hi": 0.1474,
+   "p": 0.14258,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9808
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0114,
+   "lo": -0.0888,
+   "hi": 0.066,
+   "p": 0.75702,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": 0.029,
+   "lo": -0.0594,
+   "hi": 0.1174,
+   "p": 0.4906,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": 0.0061,
+   "lo": -0.0651,
+   "hi": 0.0774,
+   "p": 0.85498,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": 0.0297,
+   "lo": -0.0565,
+   "hi": 0.1159,
+   "p": 0.47003,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.0386,
+   "lo": -0.0359,
+   "hi": 0.1131,
+   "p": 0.28027,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0362,
+   "lo": -0.1062,
+   "hi": 0.0338,
+   "p": 0.29175,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9999
+  },
+  "Callosomarginal sulcus": {
+   "mean": 0.0014,
+   "lo": -0.087,
+   "hi": 0.0898,
+   "p": 0.97278,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": 0.0301,
+   "lo": -0.0782,
+   "hi": 0.1383,
+   "p": 0.55676,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0675,
+   "lo": -0.0056,
+   "hi": 0.1406,
+   "p": 0.06702,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.8363
+  },
+  "Occipital pole": {
+   "mean": -0.0213,
+   "lo": -0.0902,
+   "hi": 0.0476,
+   "p": 0.52472,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.0617,
+   "lo": -0.1421,
+   "hi": 0.0187,
+   "p": 0.12262,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.9611
+  },
+  "Intraparietal sulcus RH": {
+   "mean": 0.0309,
+   "lo": -0.0518,
+   "hi": 0.1136,
+   "p": 0.42963,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0143,
+   "lo": -0.0899,
+   "hi": 0.0612,
+   "p": 0.69,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": 0.0061,
+   "lo": -0.088,
+   "hi": 0.1003,
+   "p": 0.88995,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0576,
+   "lo": -0.0221,
+   "hi": 0.1374,
+   "p": 0.14508,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9794
+  },
+  "Inferior frontal gyrus": {
+   "mean": 0.0218,
+   "lo": -0.0565,
+   "hi": 0.1,
+   "p": 0.59253,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0508,
+   "lo": -0.0318,
+   "hi": 0.1334,
+   "p": 0.20789,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9974
+  },
+  "Precuneus anterior": {
+   "mean": 0.0504,
+   "lo": -0.0331,
+   "hi": 0.1339,
+   "p": 0.2135,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9982
+  },
+  "Lingual gyrus": {
+   "mean": 0.0281,
+   "lo": -0.0345,
+   "hi": 0.0907,
+   "p": 0.3479,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0654,
+   "lo": -0.1238,
+   "hi": -0.0071,
+   "p": 0.03137,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.598
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0343,
+   "lo": -0.0965,
+   "hi": 0.0279,
+   "p": 0.2536,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9996
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0136,
+   "lo": -0.0558,
+   "hi": 0.0831,
+   "p": 0.67603,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": 0.0186,
+   "lo": -0.0679,
+   "hi": 0.1051,
+   "p": 0.64752,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0248,
+   "lo": -0.0449,
+   "hi": 0.0945,
+   "p": 0.45575,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": 0.0412,
+   "lo": -0.038,
+   "hi": 0.1203,
+   "p": 0.28577,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Superior frontal gyrus": {
+   "mean": 0.0549,
+   "lo": -0.016,
+   "hi": 0.1259,
+   "p": 0.11859,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9584
+  },
+  "Central sulcus": {
+   "mean": 0.0164,
+   "lo": -0.0753,
+   "hi": 0.108,
+   "p": 0.7016,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": 0.0645,
+   "lo": 0.0041,
+   "hi": 0.1249,
+   "p": 0.03894,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.6657
+  }
+ },
+ "rest notch | out | Thalamus": {
+  "mean": -0.0003,
+  "lo": -0.063,
+  "hi": 0.0624,
+  "p": 0.99218,
+  "n": 21,
+  "above": 10
+ },
+ "rest notch | off | Thalamus": {
+  "mean": -0.0158,
+  "lo": -0.0724,
+  "hi": 0.0408,
+  "p": 0.56639,
+  "n": 21,
+  "above": 8
+ },
+ "rest notch | on | Thalamus": {
+  "mean": 0.087,
+  "lo": 0.0092,
+  "hi": 0.1648,
+  "p": 0.03241,
+  "n": 15,
+  "above": 12
+ },
+ "all | out | mean of 64 regions": {
+  "mean": 0.0224,
+  "lo": -0.0193,
+  "hi": 0.064,
+  "p": 0.27751,
+  "n": 21,
+  "above": 14
+ },
+ "all | off | mean of 64 regions": {
+  "mean": 0.0367,
+  "lo": 0.0011,
+  "hi": 0.0723,
+  "p": 0.04506,
+  "n": 21,
+  "above": 15
+ },
+ "all | on | mean of 64 regions": {
+  "mean": 0.0489,
+  "lo": 0.005,
+  "hi": 0.0928,
+  "p": 0.03033,
+  "n": 15,
+  "above": 12
+ },
+ "all | out minus on | mean of 64 regions": {
+  "mean": -0.0253,
+  "lo": -0.0759,
+  "hi": 0.0253,
+  "p": 0.29779,
+  "n": 15,
+  "above": 6
+ },
+ "all | out minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0203,
+   "lo": -0.08,
+   "hi": 0.0394,
+   "p": 0.48169,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0186,
+   "lo": -0.0933,
+   "hi": 0.0561,
+   "p": 0.60785,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0338,
+   "lo": -0.1282,
+   "hi": 0.0605,
+   "p": 0.45044,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0122,
+   "lo": -0.0721,
+   "hi": 0.0966,
+   "p": 0.76831,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0085,
+   "lo": -0.06,
+   "hi": 0.0771,
+   "p": 0.79303,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0345,
+   "lo": -0.1011,
+   "hi": 0.0321,
+   "p": 0.28601,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0056,
+   "lo": -0.0801,
+   "hi": 0.0689,
+   "p": 0.8714,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": -0.0275,
+   "lo": -0.0894,
+   "hi": 0.0345,
+   "p": 0.38928,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0352,
+   "lo": -0.1368,
+   "hi": 0.0664,
+   "p": 0.46411,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0735,
+   "lo": -0.1658,
+   "hi": 0.0189,
+   "p": 0.11005,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.949
+  },
+  "Transverse sinus": {
+   "mean": -0.0614,
+   "lo": -0.1602,
+   "hi": 0.0374,
+   "p": 0.20709,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9973
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0534,
+   "lo": -0.1439,
+   "hi": 0.037,
+   "p": 0.22229,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9988
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0274,
+   "lo": -0.1215,
+   "hi": 0.0667,
+   "p": 0.53284,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0154,
+   "lo": -0.0743,
+   "hi": 0.1051,
+   "p": 0.71844,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0612,
+   "lo": -0.1313,
+   "hi": 0.0089,
+   "p": 0.0838,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.8884
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0634,
+   "lo": -0.1435,
+   "hi": 0.0167,
+   "p": 0.11163,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9519
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0563,
+   "lo": -0.1084,
+   "hi": -0.0042,
+   "p": 0.03864,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.6316
+  },
+  "Precuneus superior": {
+   "mean": 0.0009,
+   "lo": -0.0878,
+   "hi": 0.0895,
+   "p": 0.98309,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0125,
+   "lo": -0.0489,
+   "hi": 0.074,
+   "p": 0.66937,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0323,
+   "lo": -0.0272,
+   "hi": 0.0917,
+   "p": 0.26007,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9998
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0264,
+   "lo": -0.0447,
+   "hi": 0.0975,
+   "p": 0.479,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0382,
+   "lo": -0.1127,
+   "hi": 0.0362,
+   "p": 0.29974,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0352,
+   "lo": -0.1165,
+   "hi": 0.0462,
+   "p": 0.36755,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0021,
+   "lo": -0.0615,
+   "hi": 0.0572,
+   "p": 0.9389,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.0425,
+   "lo": -0.1082,
+   "hi": 0.0233,
+   "p": 0.1853,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9958
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0303,
+   "lo": -0.0877,
+   "hi": 0.027,
+   "p": 0.27069,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0365,
+   "lo": -0.1154,
+   "hi": 0.0423,
+   "p": 0.32898,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0321,
+   "lo": -0.1167,
+   "hi": 0.0524,
+   "p": 0.42743,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0257,
+   "lo": -0.123,
+   "hi": 0.0717,
+   "p": 0.57397,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.018,
+   "lo": -0.1006,
+   "hi": 0.0645,
+   "p": 0.64404,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0365,
+   "lo": -0.0445,
+   "hi": 0.1175,
+   "p": 0.34314,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0236,
+   "lo": -0.0494,
+   "hi": 0.0967,
+   "p": 0.4978,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0698,
+   "lo": -0.1406,
+   "hi": 0.001,
+   "p": 0.05402,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.7531
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0405,
+   "lo": -0.1019,
+   "hi": 0.0208,
+   "p": 0.17633,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9941
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0119,
+   "lo": -0.0807,
+   "hi": 0.1044,
+   "p": 0.78381,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.006,
+   "lo": -0.101,
+   "hi": 0.0889,
+   "p": 0.89185,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0265,
+   "lo": -0.116,
+   "hi": 0.0629,
+   "p": 0.53711,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0395,
+   "lo": -0.1316,
+   "hi": 0.0525,
+   "p": 0.36914,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0417,
+   "lo": -0.1151,
+   "hi": 0.0318,
+   "p": 0.24969,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9996
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0556,
+   "lo": -0.132,
+   "hi": 0.0208,
+   "p": 0.13953,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9807
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0287,
+   "lo": -0.11,
+   "hi": 0.0527,
+   "p": 0.45435,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0398,
+   "lo": -0.1041,
+   "hi": 0.0246,
+   "p": 0.20337,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9976
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0418,
+   "lo": -0.1322,
+   "hi": 0.0485,
+   "p": 0.33374,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0737,
+   "lo": -0.1747,
+   "hi": 0.0272,
+   "p": 0.14215,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9802
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0062,
+   "lo": -0.0647,
+   "hi": 0.077,
+   "p": 0.85535,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.0138,
+   "lo": -0.0998,
+   "hi": 0.0722,
+   "p": 0.73627,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.0582,
+   "lo": -0.1409,
+   "hi": 0.0246,
+   "p": 0.15131,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9876
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0491,
+   "lo": -0.1528,
+   "hi": 0.0546,
+   "p": 0.3269,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0413,
+   "lo": -0.107,
+   "hi": 0.0244,
+   "p": 0.19592,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.997
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0404,
+   "lo": -0.1146,
+   "hi": 0.0338,
+   "p": 0.26154,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9998
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0371,
+   "lo": -0.1214,
+   "hi": 0.0471,
+   "p": 0.35535,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0516,
+   "lo": -0.1193,
+   "hi": 0.016,
+   "p": 0.12469,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9675
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0695,
+   "lo": -0.0113,
+   "hi": 0.1503,
+   "p": 0.08716,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.899
+  },
+  "Precuneus anterior": {
+   "mean": -0.0055,
+   "lo": -0.1056,
+   "hi": 0.0947,
+   "p": 0.90692,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0044,
+   "lo": -0.0828,
+   "hi": 0.0916,
+   "p": 0.91345,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0427,
+   "lo": -0.1277,
+   "hi": 0.0424,
+   "p": 0.30206,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0684,
+   "lo": -0.1467,
+   "hi": 0.0099,
+   "p": 0.08301,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8875
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0308,
+   "lo": -0.091,
+   "hi": 0.0294,
+   "p": 0.29034,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0083,
+   "lo": -0.099,
+   "hi": 0.0824,
+   "p": 0.84546,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0087,
+   "lo": -0.0741,
+   "hi": 0.0915,
+   "p": 0.82489,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0114,
+   "lo": -0.0702,
+   "hi": 0.0474,
+   "p": 0.68005,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0621,
+   "lo": -0.1357,
+   "hi": 0.0116,
+   "p": 0.09235,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9138
+  },
+  "Central sulcus": {
+   "mean": -0.041,
+   "lo": -0.1195,
+   "hi": 0.0376,
+   "p": 0.27692,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0287,
+   "lo": -0.1073,
+   "hi": 0.0499,
+   "p": 0.44104,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  }
+ },
+ "all | out minus off | mean of 64 regions": {
+  "mean": -0.0143,
+  "lo": -0.0506,
+  "hi": 0.0219,
+  "p": 0.43925,
+  "n": 21,
+  "above": 7
+ },
+ "all | out minus off | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0653,
+   "lo": -0.1291,
+   "hi": -0.0015,
+   "p": 0.04594,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.7816
+  },
+  "Fusiform gyrus": {
+   "mean": 0.0033,
+   "lo": -0.0479,
+   "hi": 0.0545,
+   "p": 0.89431,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0018,
+   "lo": -0.1006,
+   "hi": 0.1042,
+   "p": 0.97098,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": -0.0345,
+   "lo": -0.1063,
+   "hi": 0.0372,
+   "p": 0.32334,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0022,
+   "lo": -0.062,
+   "hi": 0.0664,
+   "p": 0.94314,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.0005,
+   "lo": -0.0741,
+   "hi": 0.0752,
+   "p": 0.98815,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0495,
+   "lo": -0.1231,
+   "hi": 0.0241,
+   "p": 0.17873,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9961
+  },
+  "Planum temporale": {
+   "mean": -0.0403,
+   "lo": -0.1032,
+   "hi": 0.0226,
+   "p": 0.19695,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9979
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0152,
+   "lo": -0.0858,
+   "hi": 0.0554,
+   "p": 0.66072,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0305,
+   "lo": -0.1021,
+   "hi": 0.0411,
+   "p": 0.38337,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0002,
+   "lo": -0.0555,
+   "hi": 0.0551,
+   "p": 0.99374,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0427,
+   "lo": -0.1021,
+   "hi": 0.0167,
+   "p": 0.14967,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9917
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0052,
+   "lo": -0.0766,
+   "hi": 0.0662,
+   "p": 0.87971,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0355,
+   "lo": -0.1021,
+   "hi": 0.0312,
+   "p": 0.28299,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0275,
+   "lo": -0.0914,
+   "hi": 0.0365,
+   "p": 0.38257,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": 0.0172,
+   "lo": -0.0459,
+   "hi": 0.0802,
+   "p": 0.57279,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0281,
+   "lo": -0.1046,
+   "hi": 0.0485,
+   "p": 0.45379,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0223,
+   "lo": -0.0521,
+   "hi": 0.0968,
+   "p": 0.53877,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0118,
+   "lo": -0.0403,
+   "hi": 0.0639,
+   "p": 0.64833,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0343,
+   "lo": -0.0196,
+   "hi": 0.0881,
+   "p": 0.20072,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 0.9982
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0149,
+   "lo": -0.0456,
+   "hi": 0.0755,
+   "p": 0.62635,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0186,
+   "lo": -0.0881,
+   "hi": 0.0509,
+   "p": 0.58376,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0359,
+   "lo": -0.0887,
+   "hi": 0.0168,
+   "p": 0.1711,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9954
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0635,
+   "lo": -0.0105,
+   "hi": 0.1375,
+   "p": 0.08709,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 0.9443
+  },
+  "Putamen": {
+   "mean": -0.0729,
+   "lo": -0.1235,
+   "hi": -0.0223,
+   "p": 0.0074,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.2475
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0055,
+   "lo": -0.0635,
+   "hi": 0.0744,
+   "p": 0.87734,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": 0.0314,
+   "lo": -0.0517,
+   "hi": 0.1145,
+   "p": 0.45206,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0441,
+   "lo": -0.1223,
+   "hi": 0.0341,
+   "p": 0.25623,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9998
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.019,
+   "lo": -0.0755,
+   "hi": 0.1134,
+   "p": 0.68935,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0543,
+   "lo": -0.1092,
+   "hi": 0.0006,
+   "p": 0.05243,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.8234
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0162,
+   "lo": -0.0602,
+   "hi": 0.0927,
+   "p": 0.65684,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": -0.0002,
+   "lo": -0.0656,
+   "hi": 0.0652,
+   "p": 0.99514,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0272,
+   "lo": -0.0927,
+   "hi": 0.0383,
+   "p": 0.39327,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0394,
+   "lo": -0.0996,
+   "hi": 0.0208,
+   "p": 0.18952,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 0.9972
+  },
+  "Lingual gyrus anterior": {
+   "mean": -0.0182,
+   "lo": -0.0863,
+   "hi": 0.0499,
+   "p": 0.57977,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0563,
+   "lo": -0.1351,
+   "hi": 0.0225,
+   "p": 0.15142,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.9923
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0078,
+   "lo": -0.0498,
+   "hi": 0.0654,
+   "p": 0.78041,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0103,
+   "lo": -0.0873,
+   "hi": 0.0667,
+   "p": 0.78464,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0584,
+   "lo": -0.1165,
+   "hi": -0.0003,
+   "p": 0.04754,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.8042
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0408,
+   "lo": -0.1268,
+   "hi": 0.0453,
+   "p": 0.33097,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0115,
+   "lo": -0.0773,
+   "hi": 0.0544,
+   "p": 0.72244,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0481,
+   "lo": -0.0254,
+   "hi": 0.1216,
+   "p": 0.18877,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 0.9972
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0114,
+   "lo": -0.0724,
+   "hi": 0.0495,
+   "p": 0.70596,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.047,
+   "lo": -0.1203,
+   "hi": 0.0262,
+   "p": 0.19923,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9978
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": -0.0292,
+   "lo": -0.0751,
+   "hi": 0.0167,
+   "p": 0.19929,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9982
+  },
+  "Occipital pole": {
+   "mean": 0.035,
+   "lo": -0.0579,
+   "hi": 0.1278,
+   "p": 0.4426,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0099,
+   "lo": -0.0545,
+   "hi": 0.0743,
+   "p": 0.75293,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0194,
+   "lo": -0.113,
+   "hi": 0.0743,
+   "p": 0.66982,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0074,
+   "lo": -0.0783,
+   "hi": 0.0636,
+   "p": 0.83155,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.025,
+   "lo": -0.0757,
+   "hi": 0.0257,
+   "p": 0.31531,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0545,
+   "lo": -0.1302,
+   "hi": 0.0212,
+   "p": 0.14898,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.9915
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0385,
+   "lo": -0.1045,
+   "hi": 0.0275,
+   "p": 0.2389,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 0.9997
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": -0.0041,
+   "lo": -0.0754,
+   "hi": 0.0672,
+   "p": 0.90526,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": -0.0289,
+   "lo": -0.0997,
+   "hi": 0.042,
+   "p": 0.4315,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0235,
+   "lo": -0.0408,
+   "hi": 0.0878,
+   "p": 0.46547,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": 0.0548,
+   "lo": -0.0517,
+   "hi": 0.1614,
+   "p": 0.29894,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0282,
+   "lo": -0.0676,
+   "hi": 0.124,
+   "p": 0.55036,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0019,
+   "lo": -0.0532,
+   "hi": 0.0494,
+   "p": 0.94026,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0321,
+   "lo": -0.1041,
+   "hi": 0.0398,
+   "p": 0.35871,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": -0.0092,
+   "lo": -0.0856,
+   "hi": 0.0672,
+   "p": 0.80145,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0242,
+   "lo": -0.0868,
+   "hi": 0.0384,
+   "p": 0.43948,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0821,
+   "lo": -0.1521,
+   "hi": -0.0122,
+   "p": 0.02334,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.5745
+  },
+  "Central sulcus": {
+   "mean": -0.0286,
+   "lo": -0.0851,
+   "hi": 0.028,
+   "p": 0.31008,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0635,
+   "lo": -0.1235,
+   "hi": -0.0034,
+   "p": 0.03924,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.737
+  }
+ },
+ "all | off minus on | mean of 64 regions": {
+  "mean": 0.0168,
+  "lo": -0.0306,
+  "hi": 0.0641,
+  "p": 0.46228,
+  "n": 15,
+  "above": 9
+ },
+ "all | off minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": 0.0825,
+   "lo": -0.0067,
+   "hi": 0.1718,
+   "p": 0.06635,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.8405
+  },
+  "Fusiform gyrus": {
+   "mean": -0.012,
+   "lo": -0.0746,
+   "hi": 0.0507,
+   "p": 0.68494,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0407,
+   "lo": -0.0191,
+   "hi": 0.1005,
+   "p": 0.16522,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9913
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0263,
+   "lo": -0.0534,
+   "hi": 0.1061,
+   "p": 0.48608,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0162,
+   "lo": -0.0662,
+   "hi": 0.0987,
+   "p": 0.67401,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.0039,
+   "lo": -0.0673,
+   "hi": 0.0752,
+   "p": 0.90686,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0538,
+   "lo": -0.0179,
+   "hi": 0.1255,
+   "p": 0.12903,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9736
+  },
+  "Planum temporale": {
+   "mean": 0.0312,
+   "lo": -0.0418,
+   "hi": 0.1042,
+   "p": 0.37402,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0229,
+   "lo": -0.0894,
+   "hi": 0.0436,
+   "p": 0.46326,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": 0.0055,
+   "lo": -0.095,
+   "hi": 0.1059,
+   "p": 0.9071,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0281,
+   "lo": -0.1048,
+   "hi": 0.0486,
+   "p": 0.44135,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": 0.0153,
+   "lo": -0.0692,
+   "hi": 0.0998,
+   "p": 0.70441,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0089,
+   "lo": -0.0633,
+   "hi": 0.0455,
+   "p": 0.72906,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0444,
+   "lo": -0.0396,
+   "hi": 0.1283,
+   "p": 0.2746,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "ventricles": {
+   "mean": -0.0025,
+   "lo": -0.0603,
+   "hi": 0.0553,
+   "p": 0.92841,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0399,
+   "lo": -0.1211,
+   "hi": 0.0413,
+   "p": 0.30829,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": 0.0108,
+   "lo": -0.0807,
+   "hi": 0.1024,
+   "p": 0.79834,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0158,
+   "lo": -0.0559,
+   "hi": 0.0875,
+   "p": 0.64264,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.019,
+   "lo": -0.0626,
+   "hi": 0.1006,
+   "p": 0.6236,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0313,
+   "lo": -0.0306,
+   "hi": 0.0932,
+   "p": 0.315,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "Cerebellum I-V": {
+   "mean": -0.0228,
+   "lo": -0.0926,
+   "hi": 0.047,
+   "p": 0.48993,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.0298,
+   "lo": -0.0353,
+   "hi": 0.0949,
+   "p": 0.33905,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": 0.0303,
+   "lo": -0.0445,
+   "hi": 0.1052,
+   "p": 0.39636,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.044,
+   "lo": -0.125,
+   "hi": 0.037,
+   "p": 0.25897,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9999
+  },
+  "Putamen": {
+   "mean": 0.0565,
+   "lo": -0.0133,
+   "hi": 0.1264,
+   "p": 0.10522,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9408
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0067,
+   "lo": -0.1079,
+   "hi": 0.0946,
+   "p": 0.8905,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0143,
+   "lo": -0.0766,
+   "hi": 0.048,
+   "p": 0.62695,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": 0.0462,
+   "lo": -0.0385,
+   "hi": 0.1309,
+   "p": 0.2619,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0254,
+   "lo": -0.0433,
+   "hi": 0.0941,
+   "p": 0.44513,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.0497,
+   "lo": -0.0483,
+   "hi": 0.1478,
+   "p": 0.29364,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0184,
+   "lo": -0.0342,
+   "hi": 0.071,
+   "p": 0.45612,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0369,
+   "lo": -0.0329,
+   "hi": 0.1066,
+   "p": 0.2785,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0102,
+   "lo": -0.1059,
+   "hi": 0.0855,
+   "p": 0.8197,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": 0.03,
+   "lo": -0.0432,
+   "hi": 0.1032,
+   "p": 0.3877,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0224,
+   "lo": -0.0348,
+   "hi": 0.0796,
+   "p": 0.41144,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0611,
+   "lo": -0.0246,
+   "hi": 0.1468,
+   "p": 0.14471,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9843
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0135,
+   "lo": -0.0908,
+   "hi": 0.0637,
+   "p": 0.71088,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": 0.0306,
+   "lo": -0.0586,
+   "hi": 0.1198,
+   "p": 0.47119,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": 0.0024,
+   "lo": -0.067,
+   "hi": 0.0718,
+   "p": 0.93951,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": 0.0368,
+   "lo": -0.0471,
+   "hi": 0.1207,
+   "p": 0.36206,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.0344,
+   "lo": -0.0399,
+   "hi": 0.1086,
+   "p": 0.33112,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0275,
+   "lo": -0.1024,
+   "hi": 0.0474,
+   "p": 0.4566,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": 0.0011,
+   "lo": -0.0863,
+   "hi": 0.0884,
+   "p": 0.97876,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": 0.0282,
+   "lo": -0.0763,
+   "hi": 0.1328,
+   "p": 0.56604,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0624,
+   "lo": -0.0089,
+   "hi": 0.1338,
+   "p": 0.08118,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.8888
+  },
+  "Occipital pole": {
+   "mean": -0.0069,
+   "lo": -0.0784,
+   "hi": 0.0646,
+   "p": 0.83771,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.0547,
+   "lo": -0.1352,
+   "hi": 0.0258,
+   "p": 0.16644,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9914
+  },
+  "Intraparietal sulcus RH": {
+   "mean": 0.0299,
+   "lo": -0.0523,
+   "hi": 0.1121,
+   "p": 0.44196,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0052,
+   "lo": -0.0831,
+   "hi": 0.0727,
+   "p": 0.888,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": 0.01,
+   "lo": -0.0798,
+   "hi": 0.0998,
+   "p": 0.81268,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0607,
+   "lo": -0.0191,
+   "hi": 0.1404,
+   "p": 0.12695,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9693
+  },
+  "Inferior frontal gyrus": {
+   "mean": 0.0177,
+   "lo": -0.0591,
+   "hi": 0.0945,
+   "p": 0.65796,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0511,
+   "lo": -0.0272,
+   "hi": 0.1293,
+   "p": 0.18158,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9946
+  },
+  "Precuneus anterior": {
+   "mean": 0.0506,
+   "lo": -0.0308,
+   "hi": 0.1321,
+   "p": 0.20111,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9977
+  },
+  "Lingual gyrus": {
+   "mean": 0.028,
+   "lo": -0.0366,
+   "hi": 0.0925,
+   "p": 0.36536,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0555,
+   "lo": -0.1161,
+   "hi": 0.0051,
+   "p": 0.07086,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8511
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0278,
+   "lo": -0.0905,
+   "hi": 0.035,
+   "p": 0.35809,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0106,
+   "lo": -0.0574,
+   "hi": 0.0787,
+   "p": 0.74084,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": 0.0198,
+   "lo": -0.0656,
+   "hi": 0.1052,
+   "p": 0.62415,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0261,
+   "lo": -0.0433,
+   "hi": 0.0955,
+   "p": 0.43054,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": 0.0348,
+   "lo": -0.0445,
+   "hi": 0.1142,
+   "p": 0.36194,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": 0.0585,
+   "lo": -0.0087,
+   "hi": 0.1257,
+   "p": 0.08441,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.8921
+  },
+  "Central sulcus": {
+   "mean": 0.0126,
+   "lo": -0.0786,
+   "hi": 0.1037,
+   "p": 0.76794,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": 0.0654,
+   "lo": 0.0043,
+   "hi": 0.1266,
+   "p": 0.03821,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.6636
+  }
+ },
+ "all | out | Thalamus": {
+  "mean": 0.0004,
+  "lo": -0.0609,
+  "hi": 0.0618,
+  "p": 0.98772,
+  "n": 21,
+  "above": 9
+ },
+ "all | off | Thalamus": {
+  "mean": -0.0095,
+  "lo": -0.0629,
+  "hi": 0.044,
+  "p": 0.71688,
+  "n": 21,
+  "above": 9
+ },
+ "all | on | Thalamus": {
+  "mean": 0.0848,
+  "lo": 0.0108,
+  "hi": 0.1587,
+  "p": 0.02838,
+  "n": 15,
+  "above": 12
+ },
+ "all notch | out | mean of 64 regions": {
+  "mean": 0.0253,
+  "lo": -0.0175,
+  "hi": 0.068,
+  "p": 0.23367,
+  "n": 21,
+  "above": 14
+ },
+ "all notch | off | mean of 64 regions": {
+  "mean": 0.039,
+  "lo": 0.0031,
+  "hi": 0.0749,
+  "p": 0.03602,
+  "n": 21,
+  "above": 15
+ },
+ "all notch | on | mean of 64 regions": {
+  "mean": 0.051,
+  "lo": 0.0069,
+  "hi": 0.0951,
+  "p": 0.02448,
+  "n": 15,
+  "above": 12
+ },
+ "all notch | out minus on | mean of 64 regions": {
+  "mean": -0.0241,
+  "lo": -0.0749,
+  "hi": 0.0266,
+  "p": 0.3205,
+  "n": 15,
+  "above": 6
+ },
+ "all notch | out minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0218,
+   "lo": -0.0786,
+   "hi": 0.0349,
+   "p": 0.42419,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0175,
+   "lo": -0.0925,
+   "hi": 0.0575,
+   "p": 0.63422,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0267,
+   "lo": -0.1191,
+   "hi": 0.0657,
+   "p": 0.53949,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.007,
+   "lo": -0.0733,
+   "hi": 0.0874,
+   "p": 0.86237,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0062,
+   "lo": -0.0605,
+   "hi": 0.0728,
+   "p": 0.84296,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.029,
+   "lo": -0.0954,
+   "hi": 0.0375,
+   "p": 0.36237,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.013,
+   "lo": -0.0833,
+   "hi": 0.0573,
+   "p": 0.69928,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": -0.0222,
+   "lo": -0.0849,
+   "hi": 0.0405,
+   "p": 0.48505,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0405,
+   "lo": -0.1421,
+   "hi": 0.0611,
+   "p": 0.40076,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0666,
+   "lo": -0.1546,
+   "hi": 0.0214,
+   "p": 0.12732,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9656
+  },
+  "Transverse sinus": {
+   "mean": -0.0614,
+   "lo": -0.1591,
+   "hi": 0.0362,
+   "p": 0.20367,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9973
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0507,
+   "lo": -0.1414,
+   "hi": 0.0399,
+   "p": 0.24719,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9998
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0292,
+   "lo": -0.1255,
+   "hi": 0.0671,
+   "p": 0.51801,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.006,
+   "lo": -0.0814,
+   "hi": 0.0933,
+   "p": 0.88525,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0654,
+   "lo": -0.1324,
+   "hi": 0.0016,
+   "p": 0.05609,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.7615
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0697,
+   "lo": -0.1508,
+   "hi": 0.0114,
+   "p": 0.08698,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8941
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0508,
+   "lo": -0.1029,
+   "hi": 0.0013,
+   "p": 0.05725,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.7629
+  },
+  "Precuneus superior": {
+   "mean": 0.002,
+   "lo": -0.0863,
+   "hi": 0.0903,
+   "p": 0.96124,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0204,
+   "lo": -0.0434,
+   "hi": 0.0842,
+   "p": 0.50287,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0301,
+   "lo": -0.0294,
+   "hi": 0.0896,
+   "p": 0.29022,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0243,
+   "lo": -0.0469,
+   "hi": 0.0956,
+   "p": 0.53784,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0416,
+   "lo": -0.1171,
+   "hi": 0.034,
+   "p": 0.26904,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9998
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.032,
+   "lo": -0.1119,
+   "hi": 0.0479,
+   "p": 0.40271,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0014,
+   "lo": -0.0559,
+   "hi": 0.0586,
+   "p": 0.95941,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.0403,
+   "lo": -0.1078,
+   "hi": 0.0271,
+   "p": 0.21759,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9993
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0202,
+   "lo": -0.0815,
+   "hi": 0.0411,
+   "p": 0.48492,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0372,
+   "lo": -0.116,
+   "hi": 0.0416,
+   "p": 0.31989,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0185,
+   "lo": -0.1031,
+   "hi": 0.0661,
+   "p": 0.6485,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0131,
+   "lo": -0.1102,
+   "hi": 0.0841,
+   "p": 0.77496,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.017,
+   "lo": -0.0989,
+   "hi": 0.065,
+   "p": 0.66083,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0343,
+   "lo": -0.045,
+   "hi": 0.1137,
+   "p": 0.36279,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0195,
+   "lo": -0.0541,
+   "hi": 0.0931,
+   "p": 0.58295,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0652,
+   "lo": -0.1318,
+   "hi": 0.0013,
+   "p": 0.05524,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.7551
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.033,
+   "lo": -0.094,
+   "hi": 0.0279,
+   "p": 0.25769,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0092,
+   "lo": -0.0825,
+   "hi": 0.1009,
+   "p": 0.83063,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0102,
+   "lo": -0.1016,
+   "hi": 0.0812,
+   "p": 0.80878,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0218,
+   "lo": -0.1102,
+   "hi": 0.0666,
+   "p": 0.60876,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0415,
+   "lo": -0.1343,
+   "hi": 0.0513,
+   "p": 0.35638,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0426,
+   "lo": -0.1189,
+   "hi": 0.0337,
+   "p": 0.25635,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9998
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0556,
+   "lo": -0.1304,
+   "hi": 0.0192,
+   "p": 0.13306,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9705
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0231,
+   "lo": -0.1072,
+   "hi": 0.0609,
+   "p": 0.55664,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0436,
+   "lo": -0.1058,
+   "hi": 0.0186,
+   "p": 0.15424,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9862
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0361,
+   "lo": -0.1261,
+   "hi": 0.0539,
+   "p": 0.39819,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0632,
+   "lo": -0.1634,
+   "hi": 0.037,
+   "p": 0.20349,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9972
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0153,
+   "lo": -0.0576,
+   "hi": 0.0882,
+   "p": 0.65851,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.0095,
+   "lo": -0.0941,
+   "hi": 0.0751,
+   "p": 0.81427,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.0567,
+   "lo": -0.1373,
+   "hi": 0.0238,
+   "p": 0.15063,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9854
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0491,
+   "lo": -0.153,
+   "hi": 0.0548,
+   "p": 0.33032,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0455,
+   "lo": -0.1121,
+   "hi": 0.0212,
+   "p": 0.16357,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9906
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0346,
+   "lo": -0.1108,
+   "hi": 0.0416,
+   "p": 0.34668,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0372,
+   "lo": -0.1198,
+   "hi": 0.0455,
+   "p": 0.34521,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0536,
+   "lo": -0.1228,
+   "hi": 0.0157,
+   "p": 0.12018,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.957
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0622,
+   "lo": -0.0173,
+   "hi": 0.1418,
+   "p": 0.11505,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9521
+  },
+  "Precuneus anterior": {
+   "mean": -0.0061,
+   "lo": -0.1042,
+   "hi": 0.092,
+   "p": 0.8952,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0079,
+   "lo": -0.0801,
+   "hi": 0.096,
+   "p": 0.84912,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0421,
+   "lo": -0.1265,
+   "hi": 0.0424,
+   "p": 0.30573,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0648,
+   "lo": -0.1432,
+   "hi": 0.0136,
+   "p": 0.09918,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9217
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0272,
+   "lo": -0.0862,
+   "hi": 0.0319,
+   "p": 0.34052,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0128,
+   "lo": -0.1017,
+   "hi": 0.0761,
+   "p": 0.76196,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0054,
+   "lo": -0.0746,
+   "hi": 0.0854,
+   "p": 0.89044,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0105,
+   "lo": -0.07,
+   "hi": 0.049,
+   "p": 0.70618,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0639,
+   "lo": -0.1378,
+   "hi": 0.01,
+   "p": 0.08484,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8889
+  },
+  "Central sulcus": {
+   "mean": -0.0347,
+   "lo": -0.1132,
+   "hi": 0.0438,
+   "p": 0.35254,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0279,
+   "lo": -0.1032,
+   "hi": 0.0474,
+   "p": 0.43323,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  }
+ },
+ "all notch | out minus off | mean of 64 regions": {
+  "mean": -0.0137,
+  "lo": -0.0504,
+  "hi": 0.023,
+  "p": 0.46676,
+  "n": 21,
+  "above": 7
+ },
+ "all notch | out minus off | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0638,
+   "lo": -0.1297,
+   "hi": 0.0022,
+   "p": 0.05774,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.8504
+  },
+  "Fusiform gyrus": {
+   "mean": 0.0014,
+   "lo": -0.0539,
+   "hi": 0.0567,
+   "p": 0.95862,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0024,
+   "lo": -0.0977,
+   "hi": 0.1024,
+   "p": 0.96071,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": -0.0385,
+   "lo": -0.1106,
+   "hi": 0.0337,
+   "p": 0.2765,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": -0.0011,
+   "lo": -0.0702,
+   "hi": 0.0679,
+   "p": 0.9729,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0001,
+   "lo": -0.0746,
+   "hi": 0.0743,
+   "p": 0.99671,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0583,
+   "lo": -0.1321,
+   "hi": 0.0156,
+   "p": 0.11586,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.977
+  },
+  "Planum temporale": {
+   "mean": -0.0402,
+   "lo": -0.1021,
+   "hi": 0.0217,
+   "p": 0.19113,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9981
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0158,
+   "lo": -0.0901,
+   "hi": 0.0585,
+   "p": 0.66845,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0247,
+   "lo": -0.0944,
+   "hi": 0.045,
+   "p": 0.46592,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": 0.0032,
+   "lo": -0.0548,
+   "hi": 0.0613,
+   "p": 0.91347,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0443,
+   "lo": -0.1006,
+   "hi": 0.0121,
+   "p": 0.11769,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9779
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0109,
+   "lo": -0.0833,
+   "hi": 0.0615,
+   "p": 0.7545,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0383,
+   "lo": -0.1059,
+   "hi": 0.0292,
+   "p": 0.25185,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.9998
+  },
+  "ventricles": {
+   "mean": -0.0254,
+   "lo": -0.0889,
+   "hi": 0.038,
+   "p": 0.4163,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": 0.0161,
+   "lo": -0.0449,
+   "hi": 0.0771,
+   "p": 0.58449,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.03,
+   "lo": -0.1076,
+   "hi": 0.0475,
+   "p": 0.42817,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0216,
+   "lo": -0.0538,
+   "hi": 0.0971,
+   "p": 0.55681,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0146,
+   "lo": -0.0382,
+   "hi": 0.0673,
+   "p": 0.57911,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0328,
+   "lo": -0.0216,
+   "hi": 0.0872,
+   "p": 0.22461,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 0.9993
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0176,
+   "lo": -0.0421,
+   "hi": 0.0773,
+   "p": 0.56553,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0184,
+   "lo": -0.0903,
+   "hi": 0.0534,
+   "p": 0.59949,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0368,
+   "lo": -0.0899,
+   "hi": 0.0162,
+   "p": 0.16371,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9958
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0655,
+   "lo": -0.0027,
+   "hi": 0.1336,
+   "p": 0.0562,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 0.8572
+  },
+  "Putamen": {
+   "mean": -0.0677,
+   "lo": -0.1209,
+   "hi": -0.0145,
+   "p": 0.01601,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.4325
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0042,
+   "lo": -0.0667,
+   "hi": 0.075,
+   "p": 0.90843,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": 0.0322,
+   "lo": -0.0468,
+   "hi": 0.1112,
+   "p": 0.41436,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0338,
+   "lo": -0.1096,
+   "hi": 0.0421,
+   "p": 0.36812,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0268,
+   "lo": -0.0661,
+   "hi": 0.1198,
+   "p": 0.56201,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0541,
+   "lo": -0.1073,
+   "hi": -0.0009,
+   "p": 0.04654,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.7915
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0136,
+   "lo": -0.062,
+   "hi": 0.0892,
+   "p": 0.7071,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": -0.0004,
+   "lo": -0.0679,
+   "hi": 0.0672,
+   "p": 0.99103,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0168,
+   "lo": -0.0841,
+   "hi": 0.0504,
+   "p": 0.60498,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0356,
+   "lo": -0.0949,
+   "hi": 0.0237,
+   "p": 0.22771,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 0.9994
+  },
+  "Lingual gyrus anterior": {
+   "mean": -0.0237,
+   "lo": -0.0903,
+   "hi": 0.0429,
+   "p": 0.46394,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0602,
+   "lo": -0.1385,
+   "hi": 0.018,
+   "p": 0.12437,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9828
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0102,
+   "lo": -0.0469,
+   "hi": 0.0674,
+   "p": 0.71176,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0118,
+   "lo": -0.0879,
+   "hi": 0.0644,
+   "p": 0.7519,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0606,
+   "lo": -0.1204,
+   "hi": -0.0008,
+   "p": 0.04594,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.7951
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0361,
+   "lo": -0.1215,
+   "hi": 0.0494,
+   "p": 0.38407,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0092,
+   "lo": -0.0738,
+   "hi": 0.0554,
+   "p": 0.77157,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0442,
+   "lo": -0.0241,
+   "hi": 0.1126,
+   "p": 0.19377,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 0.9983
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0072,
+   "lo": -0.0688,
+   "hi": 0.0545,
+   "p": 0.81357,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0401,
+   "lo": -0.1107,
+   "hi": 0.0305,
+   "p": 0.25815,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 0.9998
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": -0.0273,
+   "lo": -0.0724,
+   "hi": 0.0178,
+   "p": 0.22051,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.9993
+  },
+  "Occipital pole": {
+   "mean": 0.0411,
+   "lo": -0.0495,
+   "hi": 0.1316,
+   "p": 0.35612,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0133,
+   "lo": -0.0536,
+   "hi": 0.0802,
+   "p": 0.6835,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.015,
+   "lo": -0.1115,
+   "hi": 0.0815,
+   "p": 0.74832,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0072,
+   "lo": -0.0771,
+   "hi": 0.0626,
+   "p": 0.8325,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0234,
+   "lo": -0.0739,
+   "hi": 0.027,
+   "p": 0.3441,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0482,
+   "lo": -0.1287,
+   "hi": 0.0322,
+   "p": 0.22621,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9994
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0363,
+   "lo": -0.1011,
+   "hi": 0.0285,
+   "p": 0.2576,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.9999
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": -0.0086,
+   "lo": -0.0812,
+   "hi": 0.064,
+   "p": 0.80723,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": -0.0287,
+   "lo": -0.1004,
+   "hi": 0.0429,
+   "p": 0.43485,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0211,
+   "lo": -0.0442,
+   "hi": 0.0864,
+   "p": 0.51754,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": 0.0582,
+   "lo": -0.0446,
+   "hi": 0.161,
+   "p": 0.25498,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 0.9999
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0313,
+   "lo": -0.0645,
+   "hi": 0.1271,
+   "p": 0.5085,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0009,
+   "lo": -0.0517,
+   "hi": 0.0535,
+   "p": 0.97117,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0341,
+   "lo": -0.1032,
+   "hi": 0.0351,
+   "p": 0.3127,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": -0.013,
+   "lo": -0.0884,
+   "hi": 0.0623,
+   "p": 0.71793,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0319,
+   "lo": -0.0933,
+   "hi": 0.0295,
+   "p": 0.30548,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0845,
+   "lo": -0.1566,
+   "hi": -0.0124,
+   "p": 0.02365,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 0.5716
+  },
+  "Central sulcus": {
+   "mean": -0.026,
+   "lo": -0.0805,
+   "hi": 0.0286,
+   "p": 0.34048,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.062,
+   "lo": -0.1228,
+   "hi": -0.0011,
+   "p": 0.04595,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.79
+  }
+ },
+ "all notch | off minus on | mean of 64 regions": {
+  "mean": 0.0161,
+  "lo": -0.0313,
+  "hi": 0.0636,
+  "p": 0.47937,
+  "n": 15,
+  "above": 9
+ },
+ "all notch | off minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": 0.0803,
+   "lo": -0.0107,
+   "hi": 0.1714,
+   "p": 0.07849,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.8869
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0119,
+   "lo": -0.0736,
+   "hi": 0.0498,
+   "p": 0.68335,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.043,
+   "lo": -0.0191,
+   "hi": 0.105,
+   "p": 0.15863,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9896
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0283,
+   "lo": -0.0521,
+   "hi": 0.1086,
+   "p": 0.45709,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0186,
+   "lo": -0.0654,
+   "hi": 0.1025,
+   "p": 0.63776,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": 0.008,
+   "lo": -0.0626,
+   "hi": 0.0786,
+   "p": 0.8111,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0543,
+   "lo": -0.0121,
+   "hi": 0.1207,
+   "p": 0.1012,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9417
+  },
+  "Planum temporale": {
+   "mean": 0.0351,
+   "lo": -0.0376,
+   "hi": 0.1077,
+   "p": 0.31714,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0231,
+   "lo": -0.0936,
+   "hi": 0.0474,
+   "p": 0.48431,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": 0.003,
+   "lo": -0.0996,
+   "hi": 0.1056,
+   "p": 0.94916,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": -0.0304,
+   "lo": -0.1093,
+   "hi": 0.0484,
+   "p": 0.41602,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": 0.0147,
+   "lo": -0.071,
+   "hi": 0.1005,
+   "p": 0.71753,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.007,
+   "lo": -0.0593,
+   "hi": 0.0453,
+   "p": 0.77576,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0404,
+   "lo": -0.0423,
+   "hi": 0.1231,
+   "p": 0.31677,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "ventricles": {
+   "mean": -0.007,
+   "lo": -0.0645,
+   "hi": 0.0505,
+   "p": 0.79785,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0506,
+   "lo": -0.1263,
+   "hi": 0.025,
+   "p": 0.17175,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9938
+  },
+  "Superior frontal gyrus medial": {
+   "mean": 0.0164,
+   "lo": -0.0746,
+   "hi": 0.1074,
+   "p": 0.69934,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0172,
+   "lo": -0.0568,
+   "hi": 0.0912,
+   "p": 0.62561,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0227,
+   "lo": -0.0589,
+   "hi": 0.1042,
+   "p": 0.55878,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0325,
+   "lo": -0.0297,
+   "hi": 0.0947,
+   "p": 0.30194,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "Cerebellum I-V": {
+   "mean": -0.0255,
+   "lo": -0.0973,
+   "hi": 0.0463,
+   "p": 0.45392,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.0295,
+   "lo": -0.0378,
+   "hi": 0.0969,
+   "p": 0.36102,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": 0.0328,
+   "lo": -0.0428,
+   "hi": 0.1085,
+   "p": 0.36505,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0463,
+   "lo": -0.1165,
+   "hi": 0.0238,
+   "p": 0.17566,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9952
+  },
+  "Putamen": {
+   "mean": 0.0532,
+   "lo": -0.0191,
+   "hi": 0.1255,
+   "p": 0.1369,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9778
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0016,
+   "lo": -0.1001,
+   "hi": 0.1032,
+   "p": 0.97369,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0224,
+   "lo": -0.0865,
+   "hi": 0.0417,
+   "p": 0.4624,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": 0.0453,
+   "lo": -0.0391,
+   "hi": 0.1296,
+   "p": 0.27002,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9999
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0238,
+   "lo": -0.0463,
+   "hi": 0.0939,
+   "p": 0.4837,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.0511,
+   "lo": -0.0454,
+   "hi": 0.1476,
+   "p": 0.27393,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0195,
+   "lo": -0.0349,
+   "hi": 0.074,
+   "p": 0.44904,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0351,
+   "lo": -0.0354,
+   "hi": 0.1056,
+   "p": 0.30695,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9999
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0153,
+   "lo": -0.1144,
+   "hi": 0.0837,
+   "p": 0.73999,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": 0.0317,
+   "lo": -0.0405,
+   "hi": 0.1039,
+   "p": 0.35608,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0248,
+   "lo": -0.0327,
+   "hi": 0.0823,
+   "p": 0.36743,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0614,
+   "lo": -0.0245,
+   "hi": 0.1473,
+   "p": 0.14099,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9838
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0111,
+   "lo": -0.0887,
+   "hi": 0.0666,
+   "p": 0.76263,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": 0.0281,
+   "lo": -0.0618,
+   "hi": 0.118,
+   "p": 0.50983,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": 0.0053,
+   "lo": -0.0651,
+   "hi": 0.0756,
+   "p": 0.87238,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": 0.0266,
+   "lo": -0.0597,
+   "hi": 0.1129,
+   "p": 0.51532,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.037,
+   "lo": -0.0351,
+   "hi": 0.109,
+   "p": 0.28534,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9999
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0327,
+   "lo": -0.103,
+   "hi": 0.0377,
+   "p": 0.34357,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": 0.0005,
+   "lo": -0.0872,
+   "hi": 0.0882,
+   "p": 0.98828,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": 0.0276,
+   "lo": -0.0791,
+   "hi": 0.1342,
+   "p": 0.58301,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.066,
+   "lo": -0.0058,
+   "hi": 0.1379,
+   "p": 0.06879,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.8521
+  },
+  "Occipital pole": {
+   "mean": -0.0117,
+   "lo": -0.0745,
+   "hi": 0.0511,
+   "p": 0.6947,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": -0.0574,
+   "lo": -0.1376,
+   "hi": 0.0228,
+   "p": 0.1474,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9833
+  },
+  "Intraparietal sulcus RH": {
+   "mean": 0.027,
+   "lo": -0.0541,
+   "hi": 0.1081,
+   "p": 0.48151,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0121,
+   "lo": -0.086,
+   "hi": 0.0618,
+   "p": 0.72925,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": 0.0052,
+   "lo": -0.0885,
+   "hi": 0.0989,
+   "p": 0.90527,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0579,
+   "lo": -0.0196,
+   "hi": 0.1354,
+   "p": 0.13208,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.975
+  },
+  "Inferior frontal gyrus": {
+   "mean": 0.018,
+   "lo": -0.0597,
+   "hi": 0.0958,
+   "p": 0.65259,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.05,
+   "lo": -0.0306,
+   "hi": 0.1306,
+   "p": 0.20319,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.998
+  },
+  "Precuneus anterior": {
+   "mean": 0.0485,
+   "lo": -0.0332,
+   "hi": 0.1302,
+   "p": 0.22003,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9989
+  },
+  "Lingual gyrus": {
+   "mean": 0.0292,
+   "lo": -0.0344,
+   "hi": 0.0928,
+   "p": 0.33746,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.064,
+   "lo": -0.1217,
+   "hi": -0.0063,
+   "p": 0.03357,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.6201
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0339,
+   "lo": -0.0954,
+   "hi": 0.0276,
+   "p": 0.25439,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9999
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0125,
+   "lo": -0.0559,
+   "hi": 0.0808,
+   "p": 0.6972,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": 0.0181,
+   "lo": -0.0685,
+   "hi": 0.1048,
+   "p": 0.65771,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0269,
+   "lo": -0.0426,
+   "hi": 0.0964,
+   "p": 0.41858,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": 0.0445,
+   "lo": -0.0348,
+   "hi": 0.1237,
+   "p": 0.24762,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9995
+  },
+  "Superior frontal gyrus": {
+   "mean": 0.0619,
+   "lo": -0.0093,
+   "hi": 0.133,
+   "p": 0.08368,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.8998
+  },
+  "Central sulcus": {
+   "mean": 0.0142,
+   "lo": -0.0759,
+   "hi": 0.1043,
+   "p": 0.73535,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": 0.0654,
+   "lo": 0.005,
+   "hi": 0.1259,
+   "p": 0.03735,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.6562
+  }
+ },
+ "all notch | out | Thalamus": {
+  "mean": 0.0014,
+  "lo": -0.0609,
+  "hi": 0.0636,
+  "p": 0.96364,
+  "n": 21,
+  "above": 10
+ },
+ "all notch | off | Thalamus": {
+  "mean": -0.012,
+  "lo": -0.0666,
+  "hi": 0.0427,
+  "p": 0.65301,
+  "n": 21,
+  "above": 8
+ },
+ "all notch | on | Thalamus": {
+  "mean": 0.0855,
+  "lo": 0.0099,
+  "hi": 0.161,
+  "p": 0.0307,
+  "n": 15,
+  "above": 12
+ },
+ "chk | out | mean of 64 regions": {
+  "mean": 0.0775,
+  "lo": 0.0441,
+  "hi": 0.1109,
+  "p": 0.0002,
+  "n": 21,
+  "above": 18
+ },
+ "chk | off | mean of 64 regions": {
+  "mean": 0.075,
+  "lo": 0.042,
+  "hi": 0.1081,
+  "p": 0.00016,
+  "n": 21,
+  "above": 19
+ },
+ "chk | on | mean of 64 regions": {
+  "mean": 0.095,
+  "lo": 0.0488,
+  "hi": 0.1412,
+  "p": 0.00061,
+  "n": 15,
+  "above": 13
+ },
+ "chk | out minus on | mean of 64 regions": {
+  "mean": -0.0087,
+  "lo": -0.0479,
+  "hi": 0.0305,
+  "p": 0.66193,
+  "n": 15,
+  "above": 9
+ },
+ "chk | out minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0089,
+   "lo": -0.0676,
+   "hi": 0.0498,
+   "p": 0.74695,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.005,
+   "lo": -0.0854,
+   "hi": 0.0753,
+   "p": 0.90131,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0159,
+   "lo": -0.0623,
+   "hi": 0.0305,
+   "p": 0.47363,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0481,
+   "lo": -0.0285,
+   "hi": 0.1247,
+   "p": 0.20117,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9986
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0545,
+   "lo": -0.028,
+   "hi": 0.137,
+   "p": 0.18097,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9974
+  },
+  "Insula antero-superior": {
+   "mean": -0.0527,
+   "lo": -0.1164,
+   "hi": 0.0111,
+   "p": 0.09949,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9567
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0254,
+   "lo": -0.0394,
+   "hi": 0.0902,
+   "p": 0.41064,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": 0.021,
+   "lo": -0.0485,
+   "hi": 0.0906,
+   "p": 0.53772,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0349,
+   "lo": -0.0991,
+   "hi": 0.0292,
+   "p": 0.26031,
+   "n": 15,
+   "above": 3,
+   "p_corrected": 0.9999
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0598,
+   "lo": -0.1382,
+   "hi": 0.0186,
+   "p": 0.12451,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9795
+  },
+  "Transverse sinus": {
+   "mean": -0.0403,
+   "lo": -0.1059,
+   "hi": 0.0254,
+   "p": 0.21222,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9988
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0555,
+   "lo": -0.1374,
+   "hi": 0.0264,
+   "p": 0.16644,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9965
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0129,
+   "lo": -0.0931,
+   "hi": 0.0672,
+   "p": 0.73328,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": 0.0119,
+   "lo": -0.0596,
+   "hi": 0.0834,
+   "p": 0.74097,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0363,
+   "lo": -0.0979,
+   "hi": 0.0252,
+   "p": 0.224,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9993
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0415,
+   "lo": -0.0983,
+   "hi": 0.0154,
+   "p": 0.14508,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9895
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0295,
+   "lo": -0.0852,
+   "hi": 0.0261,
+   "p": 0.27655,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9999
+  },
+  "Precuneus superior": {
+   "mean": 0.0222,
+   "lo": -0.0535,
+   "hi": 0.098,
+   "p": 0.54211,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0274,
+   "lo": -0.0504,
+   "hi": 0.1052,
+   "p": 0.4624,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0517,
+   "lo": -0.0021,
+   "hi": 0.1054,
+   "p": 0.05872,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.8587
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0322,
+   "lo": -0.0313,
+   "hi": 0.0956,
+   "p": 0.28998,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.014,
+   "lo": -0.0724,
+   "hi": 0.1003,
+   "p": 0.74878,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0248,
+   "lo": -0.0875,
+   "hi": 0.0379,
+   "p": 0.41174,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0132,
+   "lo": -0.0282,
+   "hi": 0.0547,
+   "p": 0.50067,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.079,
+   "lo": -0.1386,
+   "hi": -0.0195,
+   "p": 0.01385,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.3881
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0175,
+   "lo": -0.0566,
+   "hi": 0.0916,
+   "p": 0.61646,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0134,
+   "lo": -0.0802,
+   "hi": 0.0534,
+   "p": 0.67401,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0378,
+   "lo": -0.1283,
+   "hi": 0.0526,
+   "p": 0.38074,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0135,
+   "lo": -0.067,
+   "hi": 0.0399,
+   "p": 0.59167,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.0054,
+   "lo": -0.0875,
+   "hi": 0.0983,
+   "p": 0.90167,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0626,
+   "lo": 0.001,
+   "hi": 0.1243,
+   "p": 0.04913,
+   "n": 15,
+   "above": 12,
+   "p_corrected": 0.7963
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.02,
+   "lo": -0.0409,
+   "hi": 0.0809,
+   "p": 0.50037,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0393,
+   "lo": -0.0993,
+   "hi": 0.0207,
+   "p": 0.18268,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9978
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0055,
+   "lo": -0.0768,
+   "hi": 0.0658,
+   "p": 0.87219,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0368,
+   "lo": -0.0394,
+   "hi": 0.1131,
+   "p": 0.32214,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.012,
+   "lo": -0.0986,
+   "hi": 0.0747,
+   "p": 0.77441,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0088,
+   "lo": -0.0869,
+   "hi": 0.1044,
+   "p": 0.84723,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0329,
+   "lo": -0.1167,
+   "hi": 0.0509,
+   "p": 0.43402,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0342,
+   "lo": -0.1053,
+   "hi": 0.0369,
+   "p": 0.33252,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0381,
+   "lo": -0.1206,
+   "hi": 0.0444,
+   "p": 0.34344,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0102,
+   "lo": -0.1023,
+   "hi": 0.082,
+   "p": 0.81421,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0204,
+   "lo": -0.079,
+   "hi": 0.0382,
+   "p": 0.49219,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0158,
+   "lo": -0.0925,
+   "hi": 0.0609,
+   "p": 0.6615,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0554,
+   "lo": -0.1446,
+   "hi": 0.0338,
+   "p": 0.2005,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9987
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0256,
+   "lo": -0.0395,
+   "hi": 0.0907,
+   "p": 0.44965,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.0057,
+   "lo": -0.0499,
+   "hi": 0.0384,
+   "p": 0.78333,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0224,
+   "lo": -0.052,
+   "hi": 0.0968,
+   "p": 0.52789,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0567,
+   "lo": -0.1199,
+   "hi": 0.0065,
+   "p": 0.07117,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9146
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0021,
+   "lo": -0.0641,
+   "hi": 0.06,
+   "p": 0.94495,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0284,
+   "lo": -0.094,
+   "hi": 0.0373,
+   "p": 0.36658,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.051,
+   "lo": -0.1306,
+   "hi": 0.0287,
+   "p": 0.19214,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.9985
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0511,
+   "lo": -0.1166,
+   "hi": 0.0144,
+   "p": 0.11554,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9747
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0671,
+   "lo": 0.0013,
+   "hi": 0.1328,
+   "p": 0.04791,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.7919
+  },
+  "Precuneus anterior": {
+   "mean": 0.0111,
+   "lo": -0.0762,
+   "hi": 0.0984,
+   "p": 0.78802,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": -0.02,
+   "lo": -0.0895,
+   "hi": 0.0495,
+   "p": 0.54834,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0061,
+   "lo": -0.0756,
+   "hi": 0.0634,
+   "p": 0.85242,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0567,
+   "lo": -0.1367,
+   "hi": 0.0233,
+   "p": 0.15173,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9929
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0131,
+   "lo": -0.0725,
+   "hi": 0.0462,
+   "p": 0.63922,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": 0.003,
+   "lo": -0.0655,
+   "hi": 0.0716,
+   "p": 0.92365,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0192,
+   "lo": -0.0534,
+   "hi": 0.0918,
+   "p": 0.58881,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0041,
+   "lo": -0.0527,
+   "hi": 0.0446,
+   "p": 0.86908,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0483,
+   "lo": -0.0968,
+   "hi": 0.0003,
+   "p": 0.04987,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.8211
+  },
+  "Central sulcus": {
+   "mean": 0.003,
+   "lo": -0.0894,
+   "hi": 0.0953,
+   "p": 0.94556,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0114,
+   "lo": -0.0697,
+   "hi": 0.0468,
+   "p": 0.67944,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  }
+ },
+ "chk | out minus off | mean of 64 regions": {
+  "mean": 0.0025,
+  "lo": -0.0261,
+  "hi": 0.031,
+  "p": 0.85866,
+  "n": 21,
+  "above": 12
+ },
+ "chk | out minus off | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0096,
+   "lo": -0.0722,
+   "hi": 0.053,
+   "p": 0.75642,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0003,
+   "lo": -0.0526,
+   "hi": 0.0519,
+   "p": 0.98916,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0312,
+   "lo": -0.0442,
+   "hi": 0.1066,
+   "p": 0.42524,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0132,
+   "lo": -0.0633,
+   "hi": 0.0897,
+   "p": 0.71896,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0263,
+   "lo": -0.0235,
+   "hi": 0.076,
+   "p": 0.28404,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0161,
+   "lo": -0.0914,
+   "hi": 0.0593,
+   "p": 0.65673,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0143,
+   "lo": -0.0583,
+   "hi": 0.0296,
+   "p": 0.50224,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": 0.0221,
+   "lo": -0.0357,
+   "hi": 0.0798,
+   "p": 0.43623,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0068,
+   "lo": -0.0641,
+   "hi": 0.0505,
+   "p": 0.81041,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": 0.0087,
+   "lo": -0.0586,
+   "hi": 0.0761,
+   "p": 0.78701,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": 0.0203,
+   "lo": -0.0569,
+   "hi": 0.0975,
+   "p": 0.59186,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0203,
+   "lo": -0.0772,
+   "hi": 0.0365,
+   "p": 0.46448,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.014,
+   "lo": -0.0666,
+   "hi": 0.0387,
+   "p": 0.58304,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0215,
+   "lo": -0.0847,
+   "hi": 0.0416,
+   "p": 0.49245,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0206,
+   "lo": -0.0884,
+   "hi": 0.0472,
+   "p": 0.53589,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": 0.0038,
+   "lo": -0.0469,
+   "hi": 0.0545,
+   "p": 0.87788,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0036,
+   "lo": -0.0768,
+   "hi": 0.0695,
+   "p": 0.91825,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0071,
+   "lo": -0.0458,
+   "hi": 0.0601,
+   "p": 0.77979,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0264,
+   "lo": -0.0356,
+   "hi": 0.0884,
+   "p": 0.39748,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0427,
+   "lo": -0.0037,
+   "hi": 0.0891,
+   "p": 0.06441,
+   "n": 21,
+   "above": 17,
+   "p_corrected": 0.9283
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0295,
+   "lo": -0.0214,
+   "hi": 0.0803,
+   "p": 0.24025,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.0035,
+   "lo": -0.0753,
+   "hi": 0.0822,
+   "p": 0.92806,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0106,
+   "lo": -0.0574,
+   "hi": 0.0361,
+   "p": 0.64388,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0532,
+   "lo": -0.0144,
+   "hi": 0.1207,
+   "p": 0.1171,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 0.9881
+  },
+  "Putamen": {
+   "mean": -0.073,
+   "lo": -0.1365,
+   "hi": -0.0095,
+   "p": 0.0251,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.6486
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0385,
+   "lo": -0.0224,
+   "hi": 0.0994,
+   "p": 0.20213,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 0.9998
+  },
+  "Superior parietal lobule posterior": {
+   "mean": 0.0345,
+   "lo": -0.0345,
+   "hi": 0.1036,
+   "p": 0.31067,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0376,
+   "lo": -0.1106,
+   "hi": 0.0353,
+   "p": 0.29468,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0451,
+   "lo": -0.0294,
+   "hi": 0.1197,
+   "p": 0.22466,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0096,
+   "lo": -0.0867,
+   "hi": 0.0675,
+   "p": 0.79817,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0368,
+   "lo": -0.0109,
+   "hi": 0.0845,
+   "p": 0.12235,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 0.9915
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0199,
+   "lo": -0.0458,
+   "hi": 0.0857,
+   "p": 0.53595,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": 0.0283,
+   "lo": -0.024,
+   "hi": 0.0806,
+   "p": 0.27402,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0011,
+   "lo": -0.0583,
+   "hi": 0.0561,
+   "p": 0.96818,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0005,
+   "lo": -0.0498,
+   "hi": 0.0508,
+   "p": 0.98284,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0152,
+   "lo": -0.0613,
+   "hi": 0.0918,
+   "p": 0.68113,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0048,
+   "lo": -0.0574,
+   "hi": 0.0671,
+   "p": 0.87292,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0337,
+   "lo": -0.1058,
+   "hi": 0.0384,
+   "p": 0.33731,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0344,
+   "lo": -0.09,
+   "hi": 0.0212,
+   "p": 0.2149,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0546,
+   "lo": -0.1413,
+   "hi": 0.0322,
+   "p": 0.2042,
+   "n": 21,
+   "above": 6,
+   "p_corrected": 0.9999
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.0069,
+   "lo": -0.0562,
+   "hi": 0.0701,
+   "p": 0.82181,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0124,
+   "lo": -0.0359,
+   "hi": 0.0607,
+   "p": 0.59609,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": 0.0077,
+   "lo": -0.0417,
+   "hi": 0.0571,
+   "p": 0.74591,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0153,
+   "lo": -0.0785,
+   "hi": 0.0479,
+   "p": 0.6234,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0009,
+   "lo": -0.0479,
+   "hi": 0.0497,
+   "p": 0.96993,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": 0.0317,
+   "lo": -0.0306,
+   "hi": 0.094,
+   "p": 0.31722,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0305,
+   "lo": -0.03,
+   "hi": 0.0911,
+   "p": 0.31082,
+   "n": 21,
+   "above": 15,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0026,
+   "lo": -0.0827,
+   "hi": 0.0775,
+   "p": 0.94585,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0135,
+   "lo": -0.076,
+   "hi": 0.0489,
+   "p": 0.66064,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0004,
+   "lo": -0.057,
+   "hi": 0.0561,
+   "p": 0.9875,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0075,
+   "lo": -0.087,
+   "hi": 0.102,
+   "p": 0.87024,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0283,
+   "lo": -0.1082,
+   "hi": 0.0515,
+   "p": 0.47381,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": -0.0039,
+   "lo": -0.068,
+   "hi": 0.0603,
+   "p": 0.90546,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": -0.0239,
+   "lo": -0.0713,
+   "hi": 0.0236,
+   "p": 0.3066,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0169,
+   "lo": -0.026,
+   "hi": 0.0599,
+   "p": 0.42114,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": 0.039,
+   "lo": -0.0447,
+   "hi": 0.1226,
+   "p": 0.35143,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0201,
+   "lo": -0.0768,
+   "hi": 0.1169,
+   "p": 0.67325,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.018,
+   "lo": -0.0396,
+   "hi": 0.0756,
+   "p": 0.51728,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0141,
+   "lo": -0.0713,
+   "hi": 0.043,
+   "p": 0.60899,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0017,
+   "lo": -0.0619,
+   "hi": 0.0652,
+   "p": 0.95649,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0125,
+   "lo": -0.0723,
+   "hi": 0.0473,
+   "p": 0.66556,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0556,
+   "lo": -0.122,
+   "hi": 0.0109,
+   "p": 0.09651,
+   "n": 21,
+   "above": 5,
+   "p_corrected": 0.9746
+  },
+  "Central sulcus": {
+   "mean": 0.0293,
+   "lo": -0.0316,
+   "hi": 0.0901,
+   "p": 0.32509,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0246,
+   "lo": -0.0742,
+   "hi": 0.0251,
+   "p": 0.3109,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  }
+ },
+ "chk | off minus on | mean of 64 regions": {
+  "mean": 0.0082,
+  "lo": -0.0288,
+  "hi": 0.0452,
+  "p": 0.64178,
+  "n": 15,
+  "above": 6
+ },
+ "chk | off minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": 0.0295,
+   "lo": -0.0309,
+   "hi": 0.0899,
+   "p": 0.31091,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0077,
+   "lo": -0.0783,
+   "hi": 0.0628,
+   "p": 0.81891,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0063,
+   "lo": -0.0322,
+   "hi": 0.0448,
+   "p": 0.73077,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": -0.016,
+   "lo": -0.0763,
+   "hi": 0.0444,
+   "p": 0.57751,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0261,
+   "lo": -0.0437,
+   "hi": 0.096,
+   "p": 0.42957,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0141,
+   "lo": -0.0875,
+   "hi": 0.0594,
+   "p": 0.68597,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0332,
+   "lo": -0.0261,
+   "hi": 0.0925,
+   "p": 0.25592,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 0.9999
+  },
+  "Planum temporale": {
+   "mean": 0.0049,
+   "lo": -0.0683,
+   "hi": 0.0782,
+   "p": 0.88843,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0017,
+   "lo": -0.0416,
+   "hi": 0.0383,
+   "p": 0.92877,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0143,
+   "lo": -0.0966,
+   "hi": 0.0679,
+   "p": 0.71014,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": 0.002,
+   "lo": -0.0654,
+   "hi": 0.0694,
+   "p": 0.94995,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0042,
+   "lo": -0.0771,
+   "hi": 0.0687,
+   "p": 0.90283,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": 0.0111,
+   "lo": -0.0511,
+   "hi": 0.0732,
+   "p": 0.70215,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0132,
+   "lo": -0.0858,
+   "hi": 0.0595,
+   "p": 0.73297,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": 0.0078,
+   "lo": -0.06,
+   "hi": 0.0755,
+   "p": 0.8067,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0094,
+   "lo": -0.0632,
+   "hi": 0.0444,
+   "p": 0.71283,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": 0.0007,
+   "lo": -0.0803,
+   "hi": 0.0816,
+   "p": 0.98651,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0405,
+   "lo": -0.0285,
+   "hi": 0.1095,
+   "p": 0.22382,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9998
+  },
+  "Planum polare": {
+   "mean": -0.0135,
+   "lo": -0.0992,
+   "hi": 0.0722,
+   "p": 0.73657,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0273,
+   "lo": -0.035,
+   "hi": 0.0897,
+   "p": 0.36127,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": -0.0337,
+   "lo": -0.0921,
+   "hi": 0.0246,
+   "p": 0.2373,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9999
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.034,
+   "lo": -0.0379,
+   "hi": 0.1059,
+   "p": 0.32269,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.001,
+   "lo": -0.054,
+   "hi": 0.052,
+   "p": 0.966,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0169,
+   "lo": -0.0582,
+   "hi": 0.0244,
+   "p": 0.39301,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": 0.0167,
+   "lo": -0.0596,
+   "hi": 0.093,
+   "p": 0.64124,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0163,
+   "lo": -0.1201,
+   "hi": 0.0876,
+   "p": 0.7381,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0002,
+   "lo": -0.0406,
+   "hi": 0.0402,
+   "p": 0.99194,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": 0.0285,
+   "lo": -0.0564,
+   "hi": 0.1134,
+   "p": 0.48254,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0035,
+   "lo": -0.0416,
+   "hi": 0.0487,
+   "p": 0.86835,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.0098,
+   "lo": -0.0838,
+   "hi": 0.1035,
+   "p": 0.82446,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0133,
+   "lo": -0.0358,
+   "hi": 0.0625,
+   "p": 0.56439,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0296,
+   "lo": -0.0323,
+   "hi": 0.0915,
+   "p": 0.33942,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.0277,
+   "lo": -0.1084,
+   "hi": 0.053,
+   "p": 0.46741,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": 0.0183,
+   "lo": -0.0581,
+   "hi": 0.0946,
+   "p": 0.60883,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0289,
+   "lo": -0.0186,
+   "hi": 0.0763,
+   "p": 0.21002,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9996
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0157,
+   "lo": -0.0572,
+   "hi": 0.0885,
+   "p": 0.65271,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0148,
+   "lo": -0.0933,
+   "hi": 0.0637,
+   "p": 0.69055,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": 0.0383,
+   "lo": -0.0322,
+   "hi": 0.1089,
+   "p": 0.26556,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0134,
+   "lo": -0.0959,
+   "hi": 0.0691,
+   "p": 0.73395,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": 0.02,
+   "lo": -0.0387,
+   "hi": 0.0788,
+   "p": 0.48242,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.0165,
+   "lo": -0.065,
+   "hi": 0.098,
+   "p": 0.66595,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.013,
+   "lo": -0.0465,
+   "hi": 0.0725,
+   "p": 0.64716,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0028,
+   "lo": -0.0863,
+   "hi": 0.0807,
+   "p": 0.94385,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": 0.0087,
+   "lo": -0.0825,
+   "hi": 0.0998,
+   "p": 0.83789,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0116,
+   "lo": -0.0549,
+   "hi": 0.0782,
+   "p": 0.71527,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": 0.0041,
+   "lo": -0.0372,
+   "hi": 0.0454,
+   "p": 0.83429,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0027,
+   "lo": -0.0817,
+   "hi": 0.0871,
+   "p": 0.94464,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.006,
+   "lo": -0.0721,
+   "hi": 0.0601,
+   "p": 0.84888,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": 0.0262,
+   "lo": -0.0382,
+   "hi": 0.0907,
+   "p": 0.4057,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0072,
+   "lo": -0.0876,
+   "hi": 0.0732,
+   "p": 0.84955,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0165,
+   "lo": -0.0321,
+   "hi": 0.0651,
+   "p": 0.50488,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": 0.0069,
+   "lo": -0.0613,
+   "hi": 0.0751,
+   "p": 0.83081,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0274,
+   "lo": -0.0439,
+   "hi": 0.0987,
+   "p": 0.43054,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": 0.05,
+   "lo": -0.0095,
+   "hi": 0.1096,
+   "p": 0.09222,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9524
+  },
+  "Lingual gyrus": {
+   "mean": 0.0,
+   "lo": -0.0582,
+   "hi": 0.0583,
+   "p": 0.99988,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.007,
+   "lo": -0.0695,
+   "hi": 0.0556,
+   "p": 0.81366,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0019,
+   "lo": -0.0632,
+   "hi": 0.067,
+   "p": 0.95148,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0025,
+   "lo": -0.0664,
+   "hi": 0.0715,
+   "p": 0.93829,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0031,
+   "lo": -0.0783,
+   "hi": 0.0722,
+   "p": 0.93628,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0156,
+   "lo": -0.0357,
+   "hi": 0.067,
+   "p": 0.51825,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": 0.0412,
+   "lo": -0.0188,
+   "hi": 0.1012,
+   "p": 0.17157,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9955
+  },
+  "Superior frontal gyrus": {
+   "mean": 0.0518,
+   "lo": -0.0097,
+   "hi": 0.1133,
+   "p": 0.09326,
+   "n": 15,
+   "above": 11,
+   "p_corrected": 0.9514
+  },
+  "Central sulcus": {
+   "mean": 0.0011,
+   "lo": -0.0876,
+   "hi": 0.0897,
+   "p": 0.98248,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": 0.026,
+   "lo": -0.0565,
+   "hi": 0.1085,
+   "p": 0.49438,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  }
+ },
+ "chk | out | Thalamus": {
+  "mean": 0.0342,
+  "lo": -0.0198,
+  "hi": 0.0881,
+  "p": 0.19871,
+  "n": 21,
+  "above": 14
+ },
+ "chk | off | Thalamus": {
+  "mean": 0.0036,
+  "lo": -0.059,
+  "hi": 0.0662,
+  "p": 0.90473,
+  "n": 21,
+  "above": 12
+ },
+ "chk | on | Thalamus": {
+  "mean": 0.032,
+  "lo": -0.0271,
+  "hi": 0.0911,
+  "p": 0.26117,
+  "n": 15,
+  "above": 9
+ },
+ "chk notch | out | mean of 64 regions": {
+  "mean": 0.0594,
+  "lo": 0.0265,
+  "hi": 0.0924,
+  "p": 0.00171,
+  "n": 21,
+  "above": 17
+ },
+ "chk notch | off | mean of 64 regions": {
+  "mean": 0.0626,
+  "lo": 0.0306,
+  "hi": 0.0946,
+  "p": 0.0006,
+  "n": 21,
+  "above": 16
+ },
+ "chk notch | on | mean of 64 regions": {
+  "mean": 0.0833,
+  "lo": 0.0381,
+  "hi": 0.1286,
+  "p": 0.00153,
+  "n": 15,
+  "above": 13
+ },
+ "chk notch | out minus on | mean of 64 regions": {
+  "mean": -0.0153,
+  "lo": -0.0549,
+  "hi": 0.0244,
+  "p": 0.45557,
+  "n": 15,
+  "above": 8
+ },
+ "chk notch | out minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.0218,
+   "lo": -0.0822,
+   "hi": 0.0386,
+   "p": 0.45026,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0051,
+   "lo": -0.0866,
+   "hi": 0.0763,
+   "p": 0.89697,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0544,
+   "lo": -0.1171,
+   "hi": 0.0082,
+   "p": 0.08423,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.9391
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0347,
+   "lo": -0.0383,
+   "hi": 0.1077,
+   "p": 0.323,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0403,
+   "lo": -0.0469,
+   "hi": 0.1274,
+   "p": 0.34241,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0572,
+   "lo": -0.1262,
+   "hi": 0.0117,
+   "p": 0.09692,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9619
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0103,
+   "lo": -0.0571,
+   "hi": 0.0776,
+   "p": 0.74359,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": 0.0146,
+   "lo": -0.055,
+   "hi": 0.0841,
+   "p": 0.67035,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0413,
+   "lo": -0.1098,
+   "hi": 0.0272,
+   "p": 0.21606,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.9992
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0616,
+   "lo": -0.1398,
+   "hi": 0.0166,
+   "p": 0.11346,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9781
+  },
+  "Transverse sinus": {
+   "mean": -0.0394,
+   "lo": -0.107,
+   "hi": 0.0283,
+   "p": 0.23578,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9996
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.056,
+   "lo": -0.1374,
+   "hi": 0.0255,
+   "p": 0.16101,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9953
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.02,
+   "lo": -0.1037,
+   "hi": 0.0637,
+   "p": 0.61438,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0037,
+   "lo": -0.0777,
+   "hi": 0.0702,
+   "p": 0.92511,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0508,
+   "lo": -0.1201,
+   "hi": 0.0186,
+   "p": 0.13812,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9903
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0523,
+   "lo": -0.109,
+   "hi": 0.0044,
+   "p": 0.06403,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.8989
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0299,
+   "lo": -0.086,
+   "hi": 0.0262,
+   "p": 0.27191,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.017,
+   "lo": -0.0671,
+   "hi": 0.1011,
+   "p": 0.67389,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.022,
+   "lo": -0.0589,
+   "hi": 0.1029,
+   "p": 0.56592,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0332,
+   "lo": -0.0247,
+   "hi": 0.0911,
+   "p": 0.23706,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9998
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0344,
+   "lo": -0.0296,
+   "hi": 0.0983,
+   "p": 0.26459,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0012,
+   "lo": -0.0979,
+   "hi": 0.0954,
+   "p": 0.98065,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0232,
+   "lo": -0.0872,
+   "hi": 0.0408,
+   "p": 0.44727,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0018,
+   "lo": -0.0511,
+   "hi": 0.0476,
+   "p": 0.93933,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.0742,
+   "lo": -0.1353,
+   "hi": -0.0132,
+   "p": 0.02124,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.5368
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0175,
+   "lo": -0.0604,
+   "hi": 0.0955,
+   "p": 0.63361,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0175,
+   "lo": -0.0872,
+   "hi": 0.0521,
+   "p": 0.59949,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0321,
+   "lo": -0.1218,
+   "hi": 0.0576,
+   "p": 0.44946,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": -0.0434,
+   "lo": -0.1045,
+   "hi": 0.0176,
+   "p": 0.14703,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.9929
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0022,
+   "lo": -0.0944,
+   "hi": 0.09,
+   "p": 0.96045,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0498,
+   "lo": -0.0229,
+   "hi": 0.1224,
+   "p": 0.1626,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9953
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0036,
+   "lo": -0.0648,
+   "hi": 0.072,
+   "p": 0.91199,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.036,
+   "lo": -0.0977,
+   "hi": 0.0257,
+   "p": 0.23462,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9996
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0047,
+   "lo": -0.0764,
+   "hi": 0.067,
+   "p": 0.88831,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0137,
+   "lo": -0.0741,
+   "hi": 0.1014,
+   "p": 0.7464,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": -0.0231,
+   "lo": -0.1104,
+   "hi": 0.0641,
+   "p": 0.5755,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.007,
+   "lo": -0.0967,
+   "hi": 0.1107,
+   "p": 0.88782,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0344,
+   "lo": -0.1204,
+   "hi": 0.0516,
+   "p": 0.42596,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0367,
+   "lo": -0.109,
+   "hi": 0.0355,
+   "p": 0.30469,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0443,
+   "lo": -0.1314,
+   "hi": 0.0427,
+   "p": 0.29614,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": -0.0062,
+   "lo": -0.0998,
+   "hi": 0.0874,
+   "p": 0.88751,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": -0.0237,
+   "lo": -0.0797,
+   "hi": 0.0323,
+   "p": 0.40009,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.0172,
+   "lo": -0.1,
+   "hi": 0.0657,
+   "p": 0.66296,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0529,
+   "lo": -0.1444,
+   "hi": 0.0386,
+   "p": 0.23047,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9996
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0248,
+   "lo": -0.0413,
+   "hi": 0.091,
+   "p": 0.47705,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.0175,
+   "lo": -0.0792,
+   "hi": 0.0441,
+   "p": 0.55225,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0236,
+   "lo": -0.053,
+   "hi": 0.1002,
+   "p": 0.5213,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0648,
+   "lo": -0.136,
+   "hi": 0.0063,
+   "p": 0.06787,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.9087
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0109,
+   "lo": -0.0735,
+   "hi": 0.0518,
+   "p": 0.71973,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0281,
+   "lo": -0.0945,
+   "hi": 0.0384,
+   "p": 0.37817,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": -0.0525,
+   "lo": -0.1347,
+   "hi": 0.0296,
+   "p": 0.19299,
+   "n": 15,
+   "above": 3,
+   "p_corrected": 0.9984
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0599,
+   "lo": -0.1311,
+   "hi": 0.0112,
+   "p": 0.09302,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 0.954
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0553,
+   "lo": -0.0139,
+   "hi": 0.1245,
+   "p": 0.10883,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9735
+  },
+  "Precuneus anterior": {
+   "mean": 0.0037,
+   "lo": -0.0921,
+   "hi": 0.0995,
+   "p": 0.93396,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": -0.0336,
+   "lo": -0.1023,
+   "hi": 0.0351,
+   "p": 0.31818,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0056,
+   "lo": -0.0749,
+   "hi": 0.0637,
+   "p": 0.86481,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0528,
+   "lo": -0.1351,
+   "hi": 0.0295,
+   "p": 0.19055,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 0.9984
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": -0.0151,
+   "lo": -0.0753,
+   "hi": 0.045,
+   "p": 0.60052,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0098,
+   "lo": -0.0743,
+   "hi": 0.0547,
+   "p": 0.74432,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.0127,
+   "lo": -0.0687,
+   "hi": 0.094,
+   "p": 0.7511,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0065,
+   "lo": -0.0556,
+   "hi": 0.0426,
+   "p": 0.78467,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0538,
+   "lo": -0.1056,
+   "hi": -0.0021,
+   "p": 0.04352,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 0.7694
+  },
+  "Central sulcus": {
+   "mean": 0.0015,
+   "lo": -0.0931,
+   "hi": 0.0962,
+   "p": 0.97235,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.0165,
+   "lo": -0.0737,
+   "hi": 0.0408,
+   "p": 0.5437,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  }
+ },
+ "chk notch | out minus off | mean of 64 regions": {
+  "mean": -0.0032,
+  "lo": -0.0339,
+  "hi": 0.0275,
+  "p": 0.83179,
+  "n": 21,
+  "above": 11
+ },
+ "chk notch | out minus off | regions": {
+  "Superior frontal sulcus": {
+   "mean": -0.02,
+   "lo": -0.0849,
+   "hi": 0.0449,
+   "p": 0.53579,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0007,
+   "lo": -0.054,
+   "hi": 0.0526,
+   "p": 0.97871,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": -0.0134,
+   "lo": -0.1006,
+   "hi": 0.0737,
+   "p": 0.7569,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": 0.0056,
+   "lo": -0.0741,
+   "hi": 0.0852,
+   "p": 0.88384,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0142,
+   "lo": -0.0459,
+   "hi": 0.0743,
+   "p": 0.62466,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0177,
+   "lo": -0.0988,
+   "hi": 0.0634,
+   "p": 0.64958,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": -0.0287,
+   "lo": -0.0773,
+   "hi": 0.0198,
+   "p": 0.22994,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": 0.0188,
+   "lo": -0.0388,
+   "hi": 0.0763,
+   "p": 0.50187,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0129,
+   "lo": -0.0701,
+   "hi": 0.0442,
+   "p": 0.64734,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": 0.0095,
+   "lo": -0.0593,
+   "hi": 0.0784,
+   "p": 0.77381,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": 0.018,
+   "lo": -0.0594,
+   "hi": 0.0954,
+   "p": 0.63597,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.019,
+   "lo": -0.0754,
+   "hi": 0.0374,
+   "p": 0.48855,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": -0.0239,
+   "lo": -0.0794,
+   "hi": 0.0316,
+   "p": 0.37614,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.03,
+   "lo": -0.0951,
+   "hi": 0.0351,
+   "p": 0.35255,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": -0.0259,
+   "lo": -0.097,
+   "hi": 0.0452,
+   "p": 0.46118,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0124,
+   "lo": -0.0657,
+   "hi": 0.041,
+   "p": 0.63519,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0092,
+   "lo": -0.083,
+   "hi": 0.0646,
+   "p": 0.79706,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.0081,
+   "lo": -0.0497,
+   "hi": 0.066,
+   "p": 0.77069,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": 0.0232,
+   "lo": -0.0412,
+   "hi": 0.0876,
+   "p": 0.47059,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.03,
+   "lo": -0.0208,
+   "hi": 0.0809,
+   "p": 0.23541,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": 0.0331,
+   "lo": -0.0173,
+   "hi": 0.0834,
+   "p": 0.18504,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 0.9998
+  },
+  "Superior fornix and isthmus": {
+   "mean": -0.0038,
+   "lo": -0.0876,
+   "hi": 0.08,
+   "p": 0.92708,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": -0.0144,
+   "lo": -0.065,
+   "hi": 0.0361,
+   "p": 0.55983,
+   "n": 21,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": 0.0338,
+   "lo": -0.0484,
+   "hi": 0.1159,
+   "p": 0.40856,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": -0.0689,
+   "lo": -0.132,
+   "hi": -0.0058,
+   "p": 0.03285,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 0.7259
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": 0.0379,
+   "lo": -0.0281,
+   "hi": 0.1038,
+   "p": 0.24612,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": 0.0326,
+   "lo": -0.0366,
+   "hi": 0.1019,
+   "p": 0.33756,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": -0.0291,
+   "lo": -0.0998,
+   "hi": 0.0416,
+   "p": 0.40169,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0063,
+   "lo": -0.0814,
+   "hi": 0.094,
+   "p": 0.88579,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": -0.0112,
+   "lo": -0.087,
+   "hi": 0.0645,
+   "p": 0.76196,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.024,
+   "lo": -0.0341,
+   "hi": 0.082,
+   "p": 0.39615,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0112,
+   "lo": -0.0562,
+   "hi": 0.0786,
+   "p": 0.73503,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": 0.0287,
+   "lo": -0.0243,
+   "hi": 0.0817,
+   "p": 0.27601,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": -0.0012,
+   "lo": -0.0601,
+   "hi": 0.0577,
+   "p": 0.96699,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": -0.0148,
+   "lo": -0.0684,
+   "hi": 0.0388,
+   "p": 0.57732,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0036,
+   "lo": -0.0793,
+   "hi": 0.0866,
+   "p": 0.92724,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": 0.0056,
+   "lo": -0.0616,
+   "hi": 0.0727,
+   "p": 0.86386,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": -0.0335,
+   "lo": -0.1043,
+   "hi": 0.0373,
+   "p": 0.33199,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0323,
+   "lo": -0.0901,
+   "hi": 0.0256,
+   "p": 0.25905,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": -0.0597,
+   "lo": -0.1501,
+   "hi": 0.0307,
+   "p": 0.1834,
+   "n": 21,
+   "above": 4,
+   "p_corrected": 0.9998
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.011,
+   "lo": -0.0509,
+   "hi": 0.0729,
+   "p": 0.71511,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0041,
+   "lo": -0.0458,
+   "hi": 0.0539,
+   "p": 0.8654,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": 0.0103,
+   "lo": -0.0421,
+   "hi": 0.0627,
+   "p": 0.68363,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": -0.0124,
+   "lo": -0.0755,
+   "hi": 0.0506,
+   "p": 0.6887,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0021,
+   "lo": -0.0465,
+   "hi": 0.0507,
+   "p": 0.92919,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": -0.002,
+   "lo": -0.0761,
+   "hi": 0.0721,
+   "p": 0.956,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0302,
+   "lo": -0.0307,
+   "hi": 0.0912,
+   "p": 0.3204,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.007,
+   "lo": -0.0932,
+   "hi": 0.0792,
+   "p": 0.86671,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": -0.0154,
+   "lo": -0.0796,
+   "hi": 0.0487,
+   "p": 0.62558,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": 0.0005,
+   "lo": -0.0558,
+   "hi": 0.0568,
+   "p": 0.98499,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0056,
+   "lo": -0.0912,
+   "hi": 0.1024,
+   "p": 0.90599,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": -0.0269,
+   "lo": -0.1029,
+   "hi": 0.049,
+   "p": 0.47894,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": -0.0145,
+   "lo": -0.0871,
+   "hi": 0.058,
+   "p": 0.68869,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": -0.0266,
+   "lo": -0.0813,
+   "hi": 0.0281,
+   "p": 0.32253,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus": {
+   "mean": 0.0018,
+   "lo": -0.0384,
+   "hi": 0.0419,
+   "p": 0.92801,
+   "n": 21,
+   "above": 12,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": 0.0372,
+   "lo": -0.0492,
+   "hi": 0.1237,
+   "p": 0.38878,
+   "n": 21,
+   "above": 11,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": 0.0205,
+   "lo": -0.0755,
+   "hi": 0.1165,
+   "p": 0.6628,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0175,
+   "lo": -0.0481,
+   "hi": 0.0831,
+   "p": 0.5843,
+   "n": 21,
+   "above": 14,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0178,
+   "lo": -0.0758,
+   "hi": 0.0403,
+   "p": 0.52979,
+   "n": 21,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": -0.0103,
+   "lo": -0.079,
+   "hi": 0.0585,
+   "p": 0.75555,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": -0.0193,
+   "lo": -0.078,
+   "hi": 0.0393,
+   "p": 0.49963,
+   "n": 21,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus": {
+   "mean": -0.0577,
+   "lo": -0.1273,
+   "hi": 0.0119,
+   "p": 0.09978,
+   "n": 21,
+   "above": 5,
+   "p_corrected": 0.9743
+  },
+  "Central sulcus": {
+   "mean": 0.031,
+   "lo": -0.0264,
+   "hi": 0.0883,
+   "p": 0.27171,
+   "n": 21,
+   "above": 13,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": -0.026,
+   "lo": -0.0803,
+   "hi": 0.0282,
+   "p": 0.32504,
+   "n": 21,
+   "above": 9,
+   "p_corrected": 1.0
+  }
+ },
+ "chk notch | off minus on | mean of 64 regions": {
+  "mean": 0.0067,
+  "lo": -0.0303,
+  "hi": 0.0438,
+  "p": 0.7019,
+  "n": 15,
+  "above": 6
+ },
+ "chk notch | off minus on | regions": {
+  "Superior frontal sulcus": {
+   "mean": 0.0282,
+   "lo": -0.0342,
+   "hi": 0.0906,
+   "p": 0.34589,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus": {
+   "mean": -0.0122,
+   "lo": -0.0816,
+   "hi": 0.0573,
+   "p": 0.71155,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Calcarine cortex posterior": {
+   "mean": 0.0177,
+   "lo": -0.0283,
+   "hi": 0.0637,
+   "p": 0.42853,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cingulate cortex posterior": {
+   "mean": -0.0195,
+   "lo": -0.0795,
+   "hi": 0.0405,
+   "p": 0.49707,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus superior": {
+   "mean": 0.0215,
+   "lo": -0.0596,
+   "hi": 0.1027,
+   "p": 0.57104,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Insula antero-superior": {
+   "mean": -0.0165,
+   "lo": -0.0922,
+   "hi": 0.0592,
+   "p": 0.64362,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior temporal sulcus with angular gyrus": {
+   "mean": 0.0341,
+   "lo": -0.0286,
+   "hi": 0.0967,
+   "p": 0.28015,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Planum temporale": {
+   "mean": 0.0036,
+   "lo": -0.0701,
+   "hi": 0.0772,
+   "p": 0.91998,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Cerebellum Crus II": {
+   "mean": -0.0017,
+   "lo": -0.0442,
+   "hi": 0.0407,
+   "p": 0.93115,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parts of Postcentral and Precentral gyri": {
+   "mean": -0.0174,
+   "lo": -0.0978,
+   "hi": 0.0631,
+   "p": 0.6463,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Transverse sinus": {
+   "mean": 0.0014,
+   "lo": -0.0672,
+   "hi": 0.07,
+   "p": 0.96387,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral gyrus RH": {
+   "mean": -0.0052,
+   "lo": -0.0793,
+   "hi": 0.0688,
+   "p": 0.8808,
+   "n": 15,
+   "above": 4,
+   "p_corrected": 1.0
+  },
+  "Superior occipital gyrus": {
+   "mean": 0.0083,
+   "lo": -0.0564,
+   "hi": 0.0729,
+   "p": 0.78796,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-posterior": {
+   "mean": -0.0198,
+   "lo": -0.0996,
+   "hi": 0.0601,
+   "p": 0.62189,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "ventricles": {
+   "mean": 0.0035,
+   "lo": -0.0646,
+   "hi": 0.0716,
+   "p": 0.90845,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Fusiform gyrus posterior": {
+   "mean": -0.0103,
+   "lo": -0.0727,
+   "hi": 0.0522,
+   "p": 0.73511,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Superior frontal gyrus medial": {
+   "mean": -0.0023,
+   "lo": -0.0812,
+   "hi": 0.0765,
+   "p": 0.94843,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precuneus superior": {
+   "mean": 0.036,
+   "lo": -0.0401,
+   "hi": 0.1121,
+   "p": 0.32465,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Planum polare": {
+   "mean": -0.0149,
+   "lo": -0.1031,
+   "hi": 0.0732,
+   "p": 0.7168,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus middle": {
+   "mean": 0.0278,
+   "lo": -0.0428,
+   "hi": 0.0983,
+   "p": 0.40692,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Cerebellum I-V": {
+   "mean": -0.0336,
+   "lo": -0.0912,
+   "hi": 0.024,
+   "p": 0.23383,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 0.9998
+  },
+  "Superior fornix and isthmus": {
+   "mean": 0.0305,
+   "lo": -0.0482,
+   "hi": 0.1091,
+   "p": 0.41571,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Anterior Cingulate Cortex": {
+   "mean": 0.0041,
+   "lo": -0.0507,
+   "hi": 0.0589,
+   "p": 0.87177,
+   "n": 15,
+   "above": 5,
+   "p_corrected": 1.0
+  },
+  "Descending occipital gyrus": {
+   "mean": -0.0215,
+   "lo": -0.0695,
+   "hi": 0.0266,
+   "p": 0.34973,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Putamen": {
+   "mean": 0.0163,
+   "lo": -0.0604,
+   "hi": 0.093,
+   "p": 0.65118,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Cingulate gyrus mid-anterior": {
+   "mean": -0.0195,
+   "lo": -0.1263,
+   "hi": 0.0873,
+   "p": 0.69537,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule posterior": {
+   "mean": -0.0059,
+   "lo": -0.0506,
+   "hi": 0.0388,
+   "p": 0.7868,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule": {
+   "mean": 0.0248,
+   "lo": -0.059,
+   "hi": 0.1085,
+   "p": 0.53656,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Inferior occipital gyrus": {
+   "mean": 0.0178,
+   "lo": -0.0354,
+   "hi": 0.071,
+   "p": 0.50385,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior rostral gyrus": {
+   "mean": 0.0114,
+   "lo": -0.0802,
+   "hi": 0.103,
+   "p": 0.79028,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Calcarine sulcus anterior": {
+   "mean": 0.0114,
+   "lo": -0.0426,
+   "hi": 0.0653,
+   "p": 0.65527,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus": {
+   "mean": 0.0253,
+   "lo": -0.0439,
+   "hi": 0.0945,
+   "p": 0.46198,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule anterior": {
+   "mean": -0.029,
+   "lo": -0.11,
+   "hi": 0.052,
+   "p": 0.44843,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus medial": {
+   "mean": 0.018,
+   "lo": -0.0586,
+   "hi": 0.0946,
+   "p": 0.61658,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Lingual gyrus anterior": {
+   "mean": 0.0211,
+   "lo": -0.0322,
+   "hi": 0.0745,
+   "p": 0.40472,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus superior": {
+   "mean": 0.0166,
+   "lo": -0.0594,
+   "hi": 0.0925,
+   "p": 0.64777,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Supramarginal gyrus": {
+   "mean": -0.0174,
+   "lo": -0.0996,
+   "hi": 0.0648,
+   "p": 0.65521,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus LH": {
+   "mean": 0.0346,
+   "lo": -0.0352,
+   "hi": 0.1045,
+   "p": 0.30865,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Dorsomedial prefrontal cortex antero-superior": {
+   "mean": -0.0136,
+   "lo": -0.0935,
+   "hi": 0.0663,
+   "p": 0.72095,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Precentral gyrus superior": {
+   "mean": 0.0161,
+   "lo": -0.0419,
+   "hi": 0.0741,
+   "p": 0.56085,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus inferior": {
+   "mean": 0.0165,
+   "lo": -0.0627,
+   "hi": 0.0957,
+   "p": 0.65814,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Lateral occipital cortex": {
+   "mean": 0.0139,
+   "lo": -0.0525,
+   "hi": 0.0802,
+   "p": 0.66235,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Callosomarginal sulcus": {
+   "mean": -0.008,
+   "lo": -0.0953,
+   "hi": 0.0793,
+   "p": 0.84631,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Paracentral lobule superior": {
+   "mean": 0.0048,
+   "lo": -0.0865,
+   "hi": 0.0961,
+   "p": 0.90936,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Heschl\u2019s gyrus": {
+   "mean": 0.0111,
+   "lo": -0.0554,
+   "hi": 0.0775,
+   "p": 0.72821,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Occipital pole": {
+   "mean": 0.0211,
+   "lo": -0.0268,
+   "hi": 0.069,
+   "p": 0.35907,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Thalamus": {
+   "mean": 0.0008,
+   "lo": -0.0818,
+   "hi": 0.0834,
+   "p": 0.98236,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Intraparietal sulcus RH": {
+   "mean": -0.0068,
+   "lo": -0.0731,
+   "hi": 0.0595,
+   "p": 0.82568,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal sulcus": {
+   "mean": 0.0213,
+   "lo": -0.0447,
+   "hi": 0.0873,
+   "p": 0.51227,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Postcentral gyrus LH": {
+   "mean": -0.0098,
+   "lo": -0.0893,
+   "hi": 0.0697,
+   "p": 0.79163,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus": {
+   "mean": 0.0166,
+   "lo": -0.0304,
+   "hi": 0.0636,
+   "p": 0.50305,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 1.0
+  },
+  "Inferior frontal gyrus": {
+   "mean": 0.0006,
+   "lo": -0.0701,
+   "hi": 0.0712,
+   "p": 0.98645,
+   "n": 15,
+   "above": 6,
+   "p_corrected": 1.0
+  },
+  "Parieto-occipital sulcus anterior": {
+   "mean": 0.0164,
+   "lo": -0.0679,
+   "hi": 0.1006,
+   "p": 0.67999,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 1.0
+  },
+  "Precuneus anterior": {
+   "mean": 0.0443,
+   "lo": -0.0213,
+   "hi": 0.1098,
+   "p": 0.16901,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9965
+  },
+  "Lingual gyrus": {
+   "mean": -0.0027,
+   "lo": -0.063,
+   "hi": 0.0576,
+   "p": 0.92792,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Superior occipital sulcus": {
+   "mean": -0.0115,
+   "lo": -0.0752,
+   "hi": 0.0522,
+   "p": 0.703,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Superior parietal lobule": {
+   "mean": -0.0018,
+   "lo": -0.0649,
+   "hi": 0.0613,
+   "p": 0.95245,
+   "n": 15,
+   "above": 7,
+   "p_corrected": 1.0
+  },
+  "Middle frontal gyrus anterior": {
+   "mean": 0.0005,
+   "lo": -0.0705,
+   "hi": 0.0716,
+   "p": 0.98724,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Angular gyrus inferior": {
+   "mean": -0.0058,
+   "lo": -0.0835,
+   "hi": 0.0719,
+   "p": 0.88293,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Cuneus": {
+   "mean": 0.02,
+   "lo": -0.0378,
+   "hi": 0.0779,
+   "p": 0.46313,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Middle temporal gyrus": {
+   "mean": 0.0431,
+   "lo": -0.02,
+   "hi": 0.1062,
+   "p": 0.17554,
+   "n": 15,
+   "above": 9,
+   "p_corrected": 0.9961
+  },
+  "Superior frontal gyrus": {
+   "mean": 0.0519,
+   "lo": -0.0129,
+   "hi": 0.1168,
+   "p": 0.10742,
+   "n": 15,
+   "above": 10,
+   "p_corrected": 0.9704
+  },
+  "Central sulcus": {
+   "mean": -0.0014,
+   "lo": -0.089,
+   "hi": 0.0862,
+   "p": 0.97205,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  },
+  "Caudate": {
+   "mean": 0.0263,
+   "lo": -0.0562,
+   "hi": 0.1087,
+   "p": 0.50134,
+   "n": 15,
+   "above": 8,
+   "p_corrected": 1.0
+  }
+ },
+ "chk notch | out | Thalamus": {
+  "mean": 0.0391,
+  "lo": -0.0164,
+  "hi": 0.0945,
+  "p": 0.15537,
+  "n": 21,
+  "above": 14
+ },
+ "chk notch | off | Thalamus": {
+  "mean": 0.0088,
+  "lo": -0.0533,
+  "hi": 0.0709,
+  "p": 0.76925,
+  "n": 21,
+  "above": 12
+ },
+ "chk notch | on | Thalamus": {
+  "mean": 0.0393,
+  "lo": -0.0216,
+  "hi": 0.1002,
+  "p": 0.18671,
+  "n": 15,
+  "above": 9
+ },
+ "real fMRI, day against day | mean of 64 regions": {
+  "mean": 0.0973,
+  "lo": 0.0586,
+  "hi": 0.136,
+  "p": 0.00031,
+  "n": 15,
+  "above": 14
+ }
+}

@@ -1,0 +1,1134 @@
+{
+ "cuneus": {
+  "plain out": {
+   "as it is": {
+    "mean": 0.1107,
+    "lo": 0.0232,
+    "hi": 0.1982,
+    "p": 0.0162,
+    "n": 21,
+    "above": 14
+   },
+   "straight line out": {
+    "mean": 0.1118,
+    "lo": 0.0232,
+    "hi": 0.2003,
+    "p": 0.01647,
+    "n": 21,
+    "above": 14
+   },
+   "cubic out": {
+    "mean": 0.1133,
+    "lo": 0.0236,
+    "hi": 0.203,
+    "p": 0.01634,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1145,
+    "lo": 0.0439,
+    "hi": 0.1851,
+    "p": 0.00363,
+    "n": 21,
+    "above": 13
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.1594,
+    "lo": 0.0849,
+    "hi": 0.2339,
+    "p": 0.0003,
+    "n": 21,
+    "above": 18
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0902,
+    "lo": 0.0064,
+    "hi": 0.1739,
+    "p": 0.03764,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0883,
+    "lo": -0.1536,
+    "hi": -0.023,
+    "p": 0.01141,
+    "n": 21,
+    "above": 6
+   },
+   "repeating part: its r": {
+    "mean": 0.2609,
+    "lo": 0.0933,
+    "hi": 0.4286,
+    "p": 0.00519,
+    "n": 21,
+    "above": 13
+   },
+   "rest: its r": {
+    "mean": -0.0138,
+    "lo": -0.0851,
+    "hi": 0.0576,
+    "p": 0.68893,
+    "n": 21,
+    "above": 9
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.1192,
+    "lo": 0.0497,
+    "hi": 0.1887,
+    "p": 0.00236,
+    "n": 21,
+    "above": 13
+   },
+   "share of r from the rest": {
+    "mean": -0.0081,
+    "lo": -0.0501,
+    "hi": 0.034,
+    "p": 0.6924,
+    "n": 21,
+    "above": 9
+   }
+  },
+  "plain off": {
+   "as it is": {
+    "mean": 0.1186,
+    "lo": 0.0447,
+    "hi": 0.1926,
+    "p": 0.0035,
+    "n": 21,
+    "above": 16
+   },
+   "straight line out": {
+    "mean": 0.119,
+    "lo": 0.0444,
+    "hi": 0.1936,
+    "p": 0.00362,
+    "n": 21,
+    "above": 16
+   },
+   "cubic out": {
+    "mean": 0.1236,
+    "lo": 0.0465,
+    "hi": 0.2008,
+    "p": 0.00359,
+    "n": 21,
+    "above": 15
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1273,
+    "lo": 0.0484,
+    "hi": 0.2062,
+    "p": 0.00306,
+    "n": 21,
+    "above": 16
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.1138,
+    "lo": 0.0549,
+    "hi": 0.1728,
+    "p": 0.00044,
+    "n": 21,
+    "above": 18
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0895,
+    "lo": 0.0028,
+    "hi": 0.1763,
+    "p": 0.04318,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0797,
+    "lo": -0.1459,
+    "hi": -0.0136,
+    "p": 0.02042,
+    "n": 21,
+    "above": 7
+   },
+   "repeating part: its r": {
+    "mean": 0.2656,
+    "lo": 0.115,
+    "hi": 0.4162,
+    "p": 0.00189,
+    "n": 21,
+    "above": 18
+   },
+   "rest: its r": {
+    "mean": 0.0065,
+    "lo": -0.0578,
+    "hi": 0.0708,
+    "p": 0.83404,
+    "n": 21,
+    "above": 10
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.1156,
+    "lo": 0.0501,
+    "hi": 0.1811,
+    "p": 0.00103,
+    "n": 21,
+    "above": 18
+   },
+   "share of r from the rest": {
+    "mean": 0.0033,
+    "lo": -0.0375,
+    "hi": 0.044,
+    "p": 0.86722,
+    "n": 21,
+    "above": 10
+   }
+  },
+  "plain on": {
+   "as it is": {
+    "mean": 0.1162,
+    "lo": 0.0221,
+    "hi": 0.2102,
+    "p": 0.01495,
+    "n": 15,
+    "above": 11
+   },
+   "straight line out": {
+    "mean": 0.1176,
+    "lo": 0.0245,
+    "hi": 0.2107,
+    "p": 0.01306,
+    "n": 15,
+    "above": 11
+   },
+   "cubic out": {
+    "mean": 0.1181,
+    "lo": 0.0255,
+    "hi": 0.2106,
+    "p": 0.01196,
+    "n": 15,
+    "above": 11
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1291,
+    "lo": 0.0499,
+    "hi": 0.2083,
+    "p": 0.00397,
+    "n": 15,
+    "above": 12
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.124,
+    "lo": 0.0457,
+    "hi": 0.2024,
+    "p": 0.00165,
+    "n": 15,
+    "above": 14
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.1111,
+    "lo": 0.0317,
+    "hi": 0.1905,
+    "p": 0.00909,
+    "n": 15,
+    "above": 13
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0744,
+    "lo": -0.1454,
+    "hi": -0.0034,
+    "p": 0.03857,
+    "n": 15,
+    "above": 3
+   },
+   "repeating part: its r": {
+    "mean": 0.2957,
+    "lo": 0.133,
+    "hi": 0.4584,
+    "p": 0.00256,
+    "n": 15,
+    "above": 12
+   },
+   "rest: its r": {
+    "mean": 0.0039,
+    "lo": -0.0628,
+    "hi": 0.0705,
+    "p": 0.90253,
+    "n": 15,
+    "above": 8
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.12,
+    "lo": 0.0465,
+    "hi": 0.1936,
+    "p": 0.00232,
+    "n": 15,
+    "above": 12
+   },
+   "share of r from the rest": {
+    "mean": -0.002,
+    "lo": -0.0436,
+    "hi": 0.0397,
+    "p": 0.91913,
+    "n": 15,
+    "above": 8
+   }
+  },
+  "notch out": {
+   "as it is": {
+    "mean": 0.1153,
+    "lo": 0.0258,
+    "hi": 0.2048,
+    "p": 0.01465,
+    "n": 21,
+    "above": 14
+   },
+   "straight line out": {
+    "mean": 0.1163,
+    "lo": 0.0257,
+    "hi": 0.207,
+    "p": 0.01496,
+    "n": 21,
+    "above": 14
+   },
+   "cubic out": {
+    "mean": 0.1183,
+    "lo": 0.0265,
+    "hi": 0.2102,
+    "p": 0.01461,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1201,
+    "lo": 0.0466,
+    "hi": 0.1936,
+    "p": 0.0034,
+    "n": 21,
+    "above": 13
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.1642,
+    "lo": 0.0862,
+    "hi": 0.2423,
+    "p": 0.00032,
+    "n": 21,
+    "above": 18
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0992,
+    "lo": 0.0129,
+    "hi": 0.1854,
+    "p": 0.02807,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0935,
+    "lo": -0.1626,
+    "hi": -0.0244,
+    "p": 0.01145,
+    "n": 21,
+    "above": 5
+   },
+   "repeating part: its r": {
+    "mean": 0.2675,
+    "lo": 0.0983,
+    "hi": 0.4367,
+    "p": 0.0047,
+    "n": 21,
+    "above": 13
+   },
+   "rest: its r": {
+    "mean": -0.0146,
+    "lo": -0.0858,
+    "hi": 0.0566,
+    "p": 0.67018,
+    "n": 21,
+    "above": 9
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.1244,
+    "lo": 0.0521,
+    "hi": 0.1966,
+    "p": 0.00228,
+    "n": 21,
+    "above": 13
+   },
+   "share of r from the rest": {
+    "mean": -0.0087,
+    "lo": -0.0502,
+    "hi": 0.0328,
+    "p": 0.66369,
+    "n": 21,
+    "above": 9
+   }
+  },
+  "notch off": {
+   "as it is": {
+    "mean": 0.1252,
+    "lo": 0.0483,
+    "hi": 0.2021,
+    "p": 0.00322,
+    "n": 21,
+    "above": 16
+   },
+   "straight line out": {
+    "mean": 0.1255,
+    "lo": 0.0478,
+    "hi": 0.2033,
+    "p": 0.00336,
+    "n": 21,
+    "above": 16
+   },
+   "cubic out": {
+    "mean": 0.1304,
+    "lo": 0.0501,
+    "hi": 0.2107,
+    "p": 0.00327,
+    "n": 21,
+    "above": 16
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.134,
+    "lo": 0.0529,
+    "hi": 0.215,
+    "p": 0.00257,
+    "n": 21,
+    "above": 16
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.1187,
+    "lo": 0.0567,
+    "hi": 0.1806,
+    "p": 0.00054,
+    "n": 21,
+    "above": 18
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0958,
+    "lo": 0.008,
+    "hi": 0.1836,
+    "p": 0.03272,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0865,
+    "lo": -0.1558,
+    "hi": -0.0173,
+    "p": 0.01672,
+    "n": 21,
+    "above": 7
+   },
+   "repeating part: its r": {
+    "mean": 0.2744,
+    "lo": 0.1205,
+    "hi": 0.4283,
+    "p": 0.00175,
+    "n": 21,
+    "above": 16
+   },
+   "rest: its r": {
+    "mean": 0.0086,
+    "lo": -0.0544,
+    "hi": 0.0715,
+    "p": 0.7772,
+    "n": 21,
+    "above": 10
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.1209,
+    "lo": 0.0526,
+    "hi": 0.1892,
+    "p": 0.00106,
+    "n": 21,
+    "above": 16
+   },
+   "share of r from the rest": {
+    "mean": 0.0046,
+    "lo": -0.0354,
+    "hi": 0.0445,
+    "p": 0.81177,
+    "n": 21,
+    "above": 10
+   }
+  },
+  "notch on": {
+   "as it is": {
+    "mean": 0.1185,
+    "lo": 0.0198,
+    "hi": 0.2172,
+    "p": 0.01929,
+    "n": 15,
+    "above": 11
+   },
+   "straight line out": {
+    "mean": 0.1197,
+    "lo": 0.0219,
+    "hi": 0.2176,
+    "p": 0.01727,
+    "n": 15,
+    "above": 11
+   },
+   "cubic out": {
+    "mean": 0.1205,
+    "lo": 0.0232,
+    "hi": 0.2177,
+    "p": 0.01587,
+    "n": 15,
+    "above": 11
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1363,
+    "lo": 0.0541,
+    "hi": 0.2184,
+    "p": 0.00354,
+    "n": 15,
+    "above": 12
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.1278,
+    "lo": 0.0449,
+    "hi": 0.2107,
+    "p": 0.00195,
+    "n": 15,
+    "above": 14
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.1152,
+    "lo": 0.0354,
+    "hi": 0.195,
+    "p": 0.00745,
+    "n": 15,
+    "above": 13
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0784,
+    "lo": -0.1556,
+    "hi": -0.0012,
+    "p": 0.04553,
+    "n": 15,
+    "above": 3
+   },
+   "repeating part: its r": {
+    "mean": 0.2968,
+    "lo": 0.1264,
+    "hi": 0.4671,
+    "p": 0.00366,
+    "n": 15,
+    "above": 12
+   },
+   "rest: its r": {
+    "mean": 0.0013,
+    "lo": -0.0648,
+    "hi": 0.0674,
+    "p": 0.96747,
+    "n": 15,
+    "above": 8
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.1238,
+    "lo": 0.0457,
+    "hi": 0.2019,
+    "p": 0.00336,
+    "n": 15,
+    "above": 12
+   },
+   "share of r from the rest": {
+    "mean": -0.0031,
+    "lo": -0.0442,
+    "hi": 0.038,
+    "p": 0.87268,
+    "n": 15,
+    "above": 8
+   }
+  }
+ },
+ "four regions": {
+  "plain out": {
+   "as it is": {
+    "mean": 0.0157,
+    "lo": -0.0593,
+    "hi": 0.0907,
+    "p": 0.66666,
+    "n": 21,
+    "above": 10
+   },
+   "straight line out": {
+    "mean": 0.0194,
+    "lo": -0.0579,
+    "hi": 0.0966,
+    "p": 0.60614,
+    "n": 21,
+    "above": 10
+   },
+   "cubic out": {
+    "mean": 0.0161,
+    "lo": -0.0628,
+    "hi": 0.0949,
+    "p": 0.67459,
+    "n": 21,
+    "above": 11
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.0013,
+    "lo": -0.0667,
+    "hi": 0.0693,
+    "p": 0.96804,
+    "n": 21,
+    "above": 9
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": -0.0167,
+    "lo": -0.0938,
+    "hi": 0.0605,
+    "p": 0.65365,
+    "n": 21,
+    "above": 9
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": -0.0399,
+    "lo": -0.108,
+    "hi": 0.0283,
+    "p": 0.23559,
+    "n": 21,
+    "above": 10
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0237,
+    "lo": -0.0957,
+    "hi": 0.0482,
+    "p": 0.49408,
+    "n": 21,
+    "above": 9
+   },
+   "repeating part: its r": {
+    "mean": -0.0002,
+    "lo": -0.1695,
+    "hi": 0.1691,
+    "p": 0.99798,
+    "n": 21,
+    "above": 11
+   },
+   "rest: its r": {
+    "mean": 0.0381,
+    "lo": -0.0179,
+    "hi": 0.094,
+    "p": 0.17185,
+    "n": 21,
+    "above": 12
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": -0.0057,
+    "lo": -0.0749,
+    "hi": 0.0636,
+    "p": 0.86455,
+    "n": 21,
+    "above": 11
+   },
+   "share of r from the rest": {
+    "mean": 0.0188,
+    "lo": -0.0116,
+    "hi": 0.0492,
+    "p": 0.21318,
+    "n": 21,
+    "above": 12
+   }
+  },
+  "plain off": {
+   "as it is": {
+    "mean": 0.0079,
+    "lo": -0.0604,
+    "hi": 0.0762,
+    "p": 0.81021,
+    "n": 21,
+    "above": 11
+   },
+   "straight line out": {
+    "mean": 0.0123,
+    "lo": -0.0563,
+    "hi": 0.0808,
+    "p": 0.71157,
+    "n": 21,
+    "above": 11
+   },
+   "cubic out": {
+    "mean": 0.0055,
+    "lo": -0.0649,
+    "hi": 0.0758,
+    "p": 0.87163,
+    "n": 21,
+    "above": 10
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.0431,
+    "lo": -0.0179,
+    "hi": 0.1041,
+    "p": 0.15618,
+    "n": 21,
+    "above": 15
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.0306,
+    "lo": -0.0426,
+    "hi": 0.1037,
+    "p": 0.39065,
+    "n": 21,
+    "above": 12
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0226,
+    "lo": -0.0598,
+    "hi": 0.1051,
+    "p": 0.6028,
+    "n": 21,
+    "above": 11
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0349,
+    "lo": -0.1056,
+    "hi": 0.0358,
+    "p": 0.3156,
+    "n": 21,
+    "above": 9
+   },
+   "repeating part: its r": {
+    "mean": 0.094,
+    "lo": -0.0575,
+    "hi": 0.2454,
+    "p": 0.21045,
+    "n": 21,
+    "above": 12
+   },
+   "rest: its r": {
+    "mean": -0.0527,
+    "lo": -0.0895,
+    "hi": -0.0158,
+    "p": 0.00883,
+    "n": 21,
+    "above": 5
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.0385,
+    "lo": -0.0217,
+    "hi": 0.0986,
+    "p": 0.19934,
+    "n": 21,
+    "above": 12
+   },
+   "share of r from the rest": {
+    "mean": -0.0318,
+    "lo": -0.0559,
+    "hi": -0.0078,
+    "p": 0.01328,
+    "n": 21,
+    "above": 5
+   }
+  },
+  "plain on": {
+   "as it is": {
+    "mean": 0.032,
+    "lo": -0.0604,
+    "hi": 0.1244,
+    "p": 0.46332,
+    "n": 15,
+    "above": 8
+   },
+   "straight line out": {
+    "mean": 0.0353,
+    "lo": -0.0601,
+    "hi": 0.1306,
+    "p": 0.4339,
+    "n": 15,
+    "above": 8
+   },
+   "cubic out": {
+    "mean": 0.0374,
+    "lo": -0.0613,
+    "hi": 0.1362,
+    "p": 0.42426,
+    "n": 15,
+    "above": 7
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.0034,
+    "lo": -0.0885,
+    "hi": 0.0954,
+    "p": 0.93365,
+    "n": 15,
+    "above": 8
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.0158,
+    "lo": -0.0992,
+    "hi": 0.1307,
+    "p": 0.7688,
+    "n": 15,
+    "above": 7
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.016,
+    "lo": -0.0898,
+    "hi": 0.1218,
+    "p": 0.74548,
+    "n": 15,
+    "above": 9
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": 0.0137,
+    "lo": -0.0856,
+    "hi": 0.1131,
+    "p": 0.76782,
+    "n": 15,
+    "above": 7
+   },
+   "repeating part: its r": {
+    "mean": 0.0574,
+    "lo": -0.1714,
+    "hi": 0.2863,
+    "p": 0.59235,
+    "n": 15,
+    "above": 7
+   },
+   "rest: its r": {
+    "mean": 0.0172,
+    "lo": -0.0397,
+    "hi": 0.0742,
+    "p": 0.52167,
+    "n": 15,
+    "above": 6
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.0189,
+    "lo": -0.0772,
+    "hi": 0.115,
+    "p": 0.67505,
+    "n": 15,
+    "above": 8
+   },
+   "share of r from the rest": {
+    "mean": 0.0124,
+    "lo": -0.0224,
+    "hi": 0.0473,
+    "p": 0.45386,
+    "n": 15,
+    "above": 6
+   }
+  },
+  "notch out": {
+   "as it is": {
+    "mean": 0.1116,
+    "lo": 0.0336,
+    "hi": 0.1896,
+    "p": 0.00777,
+    "n": 21,
+    "above": 15
+   },
+   "straight line out": {
+    "mean": 0.1193,
+    "lo": 0.0386,
+    "hi": 0.1999,
+    "p": 0.00622,
+    "n": 21,
+    "above": 15
+   },
+   "cubic out": {
+    "mean": 0.1174,
+    "lo": 0.0361,
+    "hi": 0.1988,
+    "p": 0.00729,
+    "n": 21,
+    "above": 15
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1049,
+    "lo": 0.0336,
+    "hi": 0.1763,
+    "p": 0.00602,
+    "n": 21,
+    "above": 15
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.0876,
+    "lo": 0.0075,
+    "hi": 0.1677,
+    "p": 0.03482,
+    "n": 21,
+    "above": 15
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0602,
+    "lo": -0.0128,
+    "hi": 0.1332,
+    "p": 0.10139,
+    "n": 21,
+    "above": 14
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.1202,
+    "lo": -0.1942,
+    "hi": -0.0463,
+    "p": 0.00347,
+    "n": 21,
+    "above": 7
+   },
+   "repeating part: its r": {
+    "mean": 0.2059,
+    "lo": 0.0487,
+    "hi": 0.363,
+    "p": 0.01474,
+    "n": 21,
+    "above": 15
+   },
+   "rest: its r": {
+    "mean": 0.0277,
+    "lo": -0.0302,
+    "hi": 0.0857,
+    "p": 0.33258,
+    "n": 21,
+    "above": 11
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.095,
+    "lo": 0.0236,
+    "hi": 0.1665,
+    "p": 0.01268,
+    "n": 21,
+    "above": 15
+   },
+   "share of r from the rest": {
+    "mean": 0.0125,
+    "lo": -0.0193,
+    "hi": 0.0442,
+    "p": 0.42422,
+    "n": 21,
+    "above": 11
+   }
+  },
+  "notch off": {
+   "as it is": {
+    "mean": 0.0799,
+    "lo": 0.0055,
+    "hi": 0.1543,
+    "p": 0.03716,
+    "n": 21,
+    "above": 12
+   },
+   "straight line out": {
+    "mean": 0.0864,
+    "lo": 0.0111,
+    "hi": 0.1616,
+    "p": 0.02711,
+    "n": 21,
+    "above": 12
+   },
+   "cubic out": {
+    "mean": 0.081,
+    "lo": 0.0047,
+    "hi": 0.1574,
+    "p": 0.03905,
+    "n": 21,
+    "above": 12
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.1186,
+    "lo": 0.0525,
+    "hi": 0.1848,
+    "p": 0.00129,
+    "n": 21,
+    "above": 18
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.1013,
+    "lo": 0.0242,
+    "hi": 0.1784,
+    "p": 0.01377,
+    "n": 21,
+    "above": 17
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0907,
+    "lo": 0.0039,
+    "hi": 0.1775,
+    "p": 0.0362,
+    "n": 21,
+    "above": 13
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.1026,
+    "lo": -0.1738,
+    "hi": -0.0315,
+    "p": 0.00662,
+    "n": 21,
+    "above": 6
+   },
+   "repeating part: its r": {
+    "mean": 0.2593,
+    "lo": 0.1258,
+    "hi": 0.3928,
+    "p": 0.00074,
+    "n": 21,
+    "above": 16
+   },
+   "rest: its r": {
+    "mean": -0.0542,
+    "lo": -0.0904,
+    "hi": -0.0181,
+    "p": 0.00621,
+    "n": 21,
+    "above": 4
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.1106,
+    "lo": 0.0457,
+    "hi": 0.1754,
+    "p": 0.00145,
+    "n": 21,
+    "above": 15
+   },
+   "share of r from the rest": {
+    "mean": -0.0327,
+    "lo": -0.0565,
+    "hi": -0.0088,
+    "p": 0.01071,
+    "n": 21,
+    "above": 4
+   }
+  },
+  "notch on": {
+   "as it is": {
+    "mean": 0.101,
+    "lo": 0.0027,
+    "hi": 0.1992,
+    "p": 0.04602,
+    "n": 15,
+    "above": 9
+   },
+   "straight line out": {
+    "mean": 0.1069,
+    "lo": 0.0057,
+    "hi": 0.2081,
+    "p": 0.04114,
+    "n": 15,
+    "above": 9
+   },
+   "cubic out": {
+    "mean": 0.1096,
+    "lo": 0.0049,
+    "hi": 0.2143,
+    "p": 0.0423,
+    "n": 15,
+    "above": 9
+   },
+   "prediction moved by 1 cycle(s), both directions": {
+    "mean": 0.074,
+    "lo": -0.0233,
+    "hi": 0.1713,
+    "p": 0.12549,
+    "n": 15,
+    "above": 10
+   },
+   "prediction moved by 2 cycle(s), both directions": {
+    "mean": 0.0851,
+    "lo": -0.0354,
+    "hi": 0.2055,
+    "p": 0.15137,
+    "n": 15,
+    "above": 8
+   },
+   "prediction moved by 3 cycle(s), both directions": {
+    "mean": 0.0774,
+    "lo": -0.0302,
+    "hi": 0.1849,
+    "p": 0.14447,
+    "n": 15,
+    "above": 9
+   },
+   "prediction moved by half a cycle, both directions": {
+    "mean": -0.0505,
+    "lo": -0.1554,
+    "hi": 0.0543,
+    "p": 0.31323,
+    "n": 15,
+    "above": 6
+   },
+   "repeating part: its r": {
+    "mean": 0.2043,
+    "lo": -0.0226,
+    "hi": 0.4313,
+    "p": 0.07568,
+    "n": 15,
+    "above": 8
+   },
+   "rest: its r": {
+    "mean": 0.0154,
+    "lo": -0.0399,
+    "hi": 0.0706,
+    "p": 0.55463,
+    "n": 15,
+    "above": 7
+   },
+   "share of r from the repeating part (sum with next = r)": {
+    "mean": 0.0882,
+    "lo": -0.0122,
+    "hi": 0.1886,
+    "p": 0.08081,
+    "n": 15,
+    "above": 9
+   },
+   "share of r from the rest": {
+    "mean": 0.0114,
+    "lo": -0.0222,
+    "hi": 0.045,
+    "p": 0.47504,
+    "n": 15,
+    "above": 8
+   }
+  }
+ },
+ "plain group maps, out against on": {
+  "model": 0.973,
+  "broken_link_median": 0.821,
+  "broken_link_5_to_95": [
+   0.639,
+   0.911
+  ]
+ },
+ "plain group maps, out against off": {
+  "model": 0.984,
+  "broken_link_median": 0.833,
+  "broken_link_5_to_95": [
+   0.658,
+   0.916
+  ]
+ },
+ "plain group maps, off against on": {
+  "model": 0.98,
+  "broken_link_median": 0.903,
+  "broken_link_5_to_95": [
+   0.799,
+   0.953
+  ]
+ },
+ "notch group maps, out against on": {
+  "model": 0.976,
+  "broken_link_median": 0.759,
+  "broken_link_5_to_95": [
+   0.542,
+   0.883
+  ]
+ },
+ "notch group maps, out against off": {
+  "model": 0.984,
+  "broken_link_median": 0.798,
+  "broken_link_5_to_95": [
+   0.593,
+   0.897
+  ]
+ },
+ "notch group maps, off against on": {
+  "model": 0.99,
+  "broken_link_median": 0.869,
+  "broken_link_5_to_95": [
+   0.732,
+   0.936
+  ]
+ }
+}

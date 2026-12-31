@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Until the paper on this version is published, please cite the preprint of the first version."
+title: "CABLE: predicting fMRI from EEG and heart rate in new people"
+type: software
+authors:
+  - {family-names: Venkat, given-names: Guhan, affiliation: Presonance}
+  - {family-names: Bharadwaj, given-names: Tejas, affiliation: Presonance}
+  - {family-names: Parsana, given-names: Unnat, affiliation: Presonance}
+  - {family-names: Sarda, given-names: Ashay, affiliation: Presonance}
+  - {family-names: Shringi, given-names: Vihaan, affiliation: Presonance}
+  - {family-names: Kim, given-names: Raigne Yongbin, affiliation: Presonance}
+repository-code: "https://github.com/guhan-venkat/CABLE"
+preferred-citation:
+  type: article
+  title: "CABLE: ridge regression on subject-aligned EEG outperforms two neural-network EEG-to-fMRI models in unseen subjects"
+  authors:
+    - {family-names: Venkat, given-names: Guhan, affiliation: Presonance}
+    - {family-names: Bharadwaj, given-names: Tejas, affiliation: Presonance}
+    - {family-names: Parsana, given-names: Unnat, affiliation: Presonance}
+    - {family-names: Sarda, given-names: Ashay, affiliation: Presonance}
+    - {family-names: Shringi, given-names: Vihaan, affiliation: Presonance}
+    - {family-names: Kim, given-names: Raigne Yongbin, affiliation: Presonance}
+  journal: bioRxiv
+  year: 2026
+  doi: 10.64898/2026.12.21.775936

@@ -1,0 +1,61 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{Accuracy before and after signals of the body had been regressed out of the measured and of the predicted time courses, scan by scan. In NATVIEW 21 participants had scans that were long enough, so its first rows differ from table~\ref{tab:main}. Best network: the one with the highest mean in the same block and column (in the second and fourth block: as measured). The last block does not rank the models for regional signals, because all had been trained on signals that contain the global signal (table~\ref{tab:regions} does). The linear model of the body signals is trained on all signals listed in section~\ref{sec:body}; at the new sites, whose training data hold other signals, there is none. In the development data its muscle and eye channels also carry some EEG. $^\dagger$Not prespecified; nor was the difference from the best network in the first and the fourth block.}
+\label{tab:body}
+\fontsize{8}{9.2}\selectfont
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & Penn State & NATVIEW & Oddball & Development & UCL, & Oddball, \\
+ & & & & & new site & new site \\
+\emph{Participants} & 32 & 21 & 17 & 22 & 16 & 17 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Signals as measured}} \\
+\quad \textbf{CABLE} & \textbf{0.40} & \textbf{0.35} & \textbf{0.21} & \textbf{0.44} & \textbf{0.21} & \textbf{0.19} \\
+\quad Single linear model & 0.38 & 0.34 & 0.21 & 0.42 & 0.21 & 0.18 \\
+\quad SIREN & 0.36 & 0.32 & 0.16 & 0.39 & 0.17 & 0.15 \\
+\quad MEL network & 0.34 & 0.32 & 0.17 & 0.39 & 0.16 & 0.15 \\
+\quad SPaRCNet & 0.33 & 0.30 & 0.16 & 0.38 & 0.14 & 0.15 \\
+\quad UnEBOLT & 0.32 & 0.31 & 0.16 & 0.33 & 0.15 & 0.15 \\
+\quad CABLE minus best network & 0.036 & 0.030 & 0.047 & 0.053 & 0.041 & 0.033 \\
+\quad\quad 95\% interval & 0.025 to 0.048 & 0.002 to 0.057 & 0.034 to 0.061 & 0.028 to 0.077 & 0.004 to 0.077 & 0.017 to 0.050 \\
+\quad Body signals alone$^\dagger$ & 0.36 & 0.44 & 0.26 & 0.42 & -- & -- \\
+\addlinespace\multicolumn{7}{@{}l}{\emph{Body signals of another participant regressed out}} \\
+\quad \textbf{CABLE} & \textbf{0.40} & \textbf{0.34} & \textbf{0.22} & \textbf{0.45} & \textbf{0.21} & \textbf{0.19} \\
+\quad Single linear model & 0.39 & 0.33 & 0.21 & 0.42 & 0.21 & 0.18 \\
+\quad SIREN & 0.36 & 0.31 & 0.16 & 0.39 & 0.16 & 0.16 \\
+\quad MEL network & 0.34 & 0.31 & 0.16 & 0.39 & 0.16 & 0.14 \\
+\quad SPaRCNet & 0.33 & 0.27 & 0.16 & 0.38 & 0.15 & 0.15 \\
+\quad UnEBOLT & 0.32 & 0.30 & 0.16 & 0.33 & 0.16 & 0.15 \\
+\quad CABLE minus best network & 0.040 & 0.035 & 0.052 & 0.052 & 0.048 & 0.030 \\
+\quad\quad 95\% interval & 0.027 to 0.054 & 0.003 to 0.067 & 0.037 to 0.066 & 0.024 to 0.080 & 0.007 to 0.089 & 0.013 to 0.047 \\
+\addlinespace\multicolumn{7}{@{}l}{\emph{Body signals regressed out}} \\
+\quad \textbf{CABLE} & \textbf{0.27} & \textbf{0.12} & \textbf{0.14} & \textbf{0.23} & \textbf{0.14} & \textbf{0.12} \\
+\quad Single linear model & 0.26 & 0.12 & 0.13 & 0.21 & 0.14 & 0.12 \\
+\quad SIREN & 0.20 & 0.08 & 0.07 & 0.14 & 0.09 & 0.07 \\
+\quad MEL network & 0.20 & 0.09 & 0.09 & 0.15 & 0.08 & 0.07 \\
+\quad SPaRCNet & 0.16 & 0.05 & 0.07 & 0.13 & 0.07 & 0.06 \\
+\quad UnEBOLT & 0.17 & 0.09 & 0.07 & 0.07 & 0.07 & 0.07 \\
+\quad CABLE minus best network & 0.067 & 0.030 & 0.044 & 0.081 & 0.053 & 0.046 \\
+\quad\quad 95\% interval & 0.055 to 0.079 & 0.008 to 0.051 & 0.026 to 0.062 & 0.047 to 0.115 & 0.012 to 0.094 & 0.033 to 0.059 \\
+\addlinespace\multicolumn{7}{@{}l}{\emph{Body signals removed from the prediction only}} \\
+\quad \textbf{CABLE} & \textbf{0.20} & \textbf{0.07} & \textbf{0.09} & \textbf{0.14} & \textbf{0.11} & \textbf{0.08} \\
+\quad Single linear model & 0.19 & 0.07 & 0.09 & 0.13 & 0.11 & 0.08 \\
+\quad SIREN & 0.15 & 0.05 & 0.05 & 0.08 & 0.07 & 0.05 \\
+\quad MEL network & 0.15 & 0.05 & 0.06 & 0.09 & 0.06 & 0.05 \\
+\quad SPaRCNet & 0.12 & 0.03 & 0.05 & 0.08 & 0.06 & 0.04 \\
+\quad UnEBOLT & 0.13 & 0.05 & 0.05 & 0.04 & 0.06 & 0.05 \\
+\quad CABLE minus best network & 0.049 & 0.022 & 0.031 & 0.047 & 0.042 & 0.033 \\
+\quad\quad 95\% interval & 0.041 to 0.057 & 0.006 to 0.038 & 0.019 to 0.042 & 0.028 to 0.066 & 0.009 to 0.076 & 0.023 to 0.044 \\
+\addlinespace\multicolumn{7}{@{}l}{\emph{Body signals and global signal regressed out (six regions)}} \\
+\quad \textbf{CABLE} & \textbf{0.12} & \textbf{0.10} & \textbf{0.08} & \textbf{0.12} & \textbf{0.04} & \textbf{0.06} \\
+\quad Single linear model & 0.11 & 0.10 & 0.08 & 0.11 & 0.04 & 0.06 \\
+\quad SIREN & 0.06 & 0.07 & 0.03 & 0.04 & 0.03 & 0.04 \\
+\quad MEL network & 0.08 & 0.06 & 0.05 & 0.07 & 0.03 & 0.04 \\
+\quad SPaRCNet & 0.03 & 0.04 & 0.03 & 0.03 & 0.00 & 0.04 \\
+\quad UnEBOLT & 0.06 & 0.06 & 0.03 & 0.04 & 0.03 & 0.04 \\
+\quad CABLE minus best network & 0.042 & 0.032 & 0.036 & 0.051 & 0.014 & 0.021 \\
+\quad\quad 95\% interval & 0.030 to 0.053 & 0.015 to 0.049 & 0.025 to 0.047 & 0.028 to 0.075 & $-$0.016 to 0.045 & 0.007 to 0.035 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,118 @@
+{
+ "rest": {
+  "cuneus": {
+   "mean": 0.0098,
+   "lo": -0.0566,
+   "hi": 0.0762,
+   "p": 0.75592,
+   "n": 18,
+   "above": 9
+  },
+  "four regions": {
+   "mean": -0.0245,
+   "lo": -0.1076,
+   "hi": 0.0587,
+   "p": 0.54095,
+   "n": 18,
+   "above": 7
+  },
+  "four regions, prediction with the stimulus course": {
+   "mean": 0.0125,
+   "lo": -0.0746,
+   "hi": 0.0996,
+   "p": 0.76514,
+   "n": 18,
+   "above": 8
+  },
+  "cuneus, flicker EEG recorded outside, the same people": {
+   "mean": 0.1257,
+   "lo": 0.0277,
+   "hi": 0.2237,
+   "p": 0.01603,
+   "n": 18,
+   "above": 12
+  },
+  "cuneus, flicker EEG recorded outside minus resting EEG": {
+   "mean": 0.1159,
+   "lo": -0.0024,
+   "hi": 0.2342,
+   "p": 0.05479,
+   "n": 18,
+   "above": 13
+  },
+  "four regions, flicker EEG recorded outside, the same people": {
+   "mean": 0.0218,
+   "lo": -0.0658,
+   "hi": 0.1094,
+   "p": 0.60229,
+   "n": 18,
+   "above": 9
+  },
+  "four regions, flicker EEG recorded outside minus resting EEG": {
+   "mean": 0.0463,
+   "lo": -0.0835,
+   "hi": 0.176,
+   "p": 0.45821,
+   "n": 18,
+   "above": 9
+  }
+ },
+ "chk": {
+  "cuneus": {
+   "mean": -0.0273,
+   "lo": -0.0823,
+   "hi": 0.0277,
+   "p": 0.30547,
+   "n": 18,
+   "above": 7
+  },
+  "four regions": {
+   "mean": 0.0479,
+   "lo": -0.0287,
+   "hi": 0.1245,
+   "p": 0.20291,
+   "n": 18,
+   "above": 11
+  },
+  "four regions, prediction with the stimulus course": {
+   "mean": 0.0504,
+   "lo": -0.0382,
+   "hi": 0.1389,
+   "p": 0.24672,
+   "n": 18,
+   "above": 14
+  },
+  "cuneus, flicker EEG recorded outside, the same people": {
+   "mean": 0.1621,
+   "lo": 0.0538,
+   "hi": 0.2703,
+   "p": 0.00677,
+   "n": 18,
+   "above": 13
+  },
+  "cuneus, flicker EEG recorded outside minus resting EEG": {
+   "mean": 0.1894,
+   "lo": 0.0596,
+   "hi": 0.3191,
+   "p": 0.00734,
+   "n": 18,
+   "above": 13
+  },
+  "four regions, flicker EEG recorded outside, the same people": {
+   "mean": 0.4455,
+   "lo": 0.3703,
+   "hi": 0.5207,
+   "p": 1e-05,
+   "n": 18,
+   "above": 18
+  },
+  "four regions, flicker EEG recorded outside minus resting EEG": {
+   "mean": 0.3976,
+   "lo": 0.286,
+   "hi": 0.5092,
+   "p": 1e-05,
+   "n": 18,
+   "above": 18
+  }
+ }
+}

@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\caption{The twelve linear models of CABLE. ``Band'': whitened with one matrix per band; ``common'': whitened with one matrix from all frequencies, the mean over segments of 8~s; ``none'': not whitened; --: this kind of feature is not used. Last row: width of the bands. Model 1 is the single linear model. In model 5 the matrices are shrunk by $10^{-2}$ instead of $10^{-3}$.}
+\label{tab:members}
+\fontsize{8.5}{10.5}\selectfont
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+Model & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\
+\midrule
+Power & band & band & common & band & band & common & band & common & none & none & none & -- \\
+Covariances & band & common & band & band & -- & common & -- & common & none & none & -- & none \\
+Window (s) & 2 & 2 & 2 & 4 & 2 & 2 & 4 & 4 & 2 & 4 & 2 & 2 \\
+Bands of power (Hz) & 2 & 2 & 2 & 2 & 2 & 2 & 1 & 2 & 2 & 2 & 2 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

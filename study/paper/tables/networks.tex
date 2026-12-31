@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\caption{The models. Settings: number of combinations compared on the 17 development participants. The last column gives $r$ over the seven signals in the five development participants who are the test participants of the split released with UnEBOLT, each predicted by a model trained without this participant. Weights: numbers fitted to the fMRI; the loadings of the principal components are fitted to the EEG.}
+\label{tab:networks}
+\fontsize{8.5}{10.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.75cm}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{3.2cm}>{\raggedright\arraybackslash}p{1.45cm}>{\raggedright\arraybackslash}p{1.2cm}@{}}
+\toprule
+Model (weights) & Input & Structure & Training & Settings & $r$, five \\
+\midrule
+CABLE (12 $\times$ 11,200) & aligned spectra and covariances, 24~s & mean of 12 linear models; alertness term & closed form; $g$, $\lambda$ chosen within the training participants & about 300 & 0.57 \\
+\addlinespace
+Single linear model (5,600, and 121,000 loadings) & first feature set of CABLE & linear, constant weights & as CABLE & as CABLE & 0.56 \\
+\addlinespace
+MEL ridge (7,280) & Morlet energies, 16~s; reference of the recording; high-pass$^\ast$ & linear & closed form; penalty chosen on the validation participants & penalty only & 0.50 \\
+\addlinespace
+MEL network (268,295) & as MEL ridge & one hidden layer of 256 units, GELU, dropout 0.2 & learning rate $10^{-3}$, weight decay $10^{-4}$, batches of 256, patience 20; mean of 5 trainings & fixed beforehand & 0.51 \\
+\addlinespace
+SIREN (439,175) & EEG, 24~s at 100~Hz; average reference; high-pass$^\ast$; divided by the running amplitude of the channel & two sine layers of 256 units, linear layer to 64, four convolutions (64 to 256 channels) & learning rate $3\times10^{-4}$, weight decay 2, dropout 0.3, batches of 64, patience 5; mean of 3 trainings & 33 & 0.52 \\
+\addlinespace
+SPaRCNet (1,294,615) & as SIREN & densely connected convolutional network, code of its reimplementation in BIOT \citep{yang2023biot} & learning rate $10^{-3}$, weight decay 2, dropout 0.5, batches of 64, patience 5; mean of 3 trainings & 29 & 0.50 \\
+\addlinespace
+UnEBOLT (8,076,933) & EEG, 16~s at 200~Hz; reference of the recording; high-pass$^\ast$; divided by 100~\textmu V & transformer that starts from the released weights of LaBraM, with a second branch for spectra; one output per region & as published: 20 epochs, lowest validation loss; one training & as published & 0.46 \\
+\addlinespace
+NeuroBOLT (7 $\times$ 7,906,985) & EEG, 16~s at 200~Hz, as published & predecessor of UnEBOLT, also built on LaBraM with a branch for spectra; one network per signal & as in the released code: 20 epochs (30 in the paper); one training & as published & 0.45 \\
+\bottomrule
+\multicolumn{6}{@{}l}{$^\ast$At 0.5~Hz, forwards and backwards, as in the code of UnEBOLT.}
+\end{tabular}
+\end{table}

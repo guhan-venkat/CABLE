@@ -1,0 +1,32 @@
+% made by make_tables.py from the result files
+\begin{table}[!htbp]
+\caption{EEG, heart rate and surrounding fMRI in one model ($r$ in participants who took no part in the training). Upper block: only EEG and heartbeats from before a volume were used, except in its last row, where the output waited for a further 6.4~s of both. Lower blocks: volumes were hidden, 20 in a row or in patterns taken from the head movement of other participants (mean of three patterns), and estimated from what was left, in NATVIEW with the single linear model; $r$ was computed over the hidden volumes of a scan. All models here were trained on the validation participants as well, so the values for EEG alone lie up to 0.014 above those of table~\ref{tab:main} (at UCL 0.04, because two data sets were used for training). fMRI: the measured volumes around the missing ones. UCL: trained on the development and Penn State data. The development data and the resting runs of the Penn State data had served to choose the heart-rate input.}
+\label{tab:sources}
+\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Penn State} & & & & \\
+\cmidrule(lr){2-3}
+ & rest & sleep & NAT- & Odd- & Develop- & UCL, \\
+ & & & VIEW & ball & ment & new site \\
+\emph{Participants} & 32 & 28 & 22 & 17 & 22 & 16 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Held-out participant, no fMRI}} \\
+\quad EEG & 0.40 & 0.39 & 0.34 & 0.22 & 0.46 & 0.25 \\
+\quad heart rate & 0.32 & 0.32 & 0.33 & 0.23 & 0.33 & 0.26 \\
+\quad EEG and heart rate & 0.45 & 0.43 & 0.39 & 0.29 & 0.49 & 0.32 \\
+\quad the same, output 6.4~s later & 0.49 &  & 0.43 & 0.34 & 0.52 & 0.34 \\
+\addlinespace\multicolumn{7}{@{}l}{\emph{Every second stretch of 20 volumes (40 to 43~s) missing}} \\
+\quad fMRI alone & 0.31 &  & 0.28 & 0.32 & 0.34 & 0.26 \\
+\quad fMRI and EEG & 0.49 &  & 0.41 & 0.38 & 0.59 & 0.36 \\
+\quad fMRI and heart rate & 0.48 &  & 0.45 & 0.41 & 0.53 & 0.38 \\
+\quad fMRI, EEG and heart rate & 0.55 &  & 0.48 & 0.44 & 0.63 & 0.42 \\
+\addlinespace\multicolumn{7}{@{}l}{\emph{Volumes missing where participants had moved}} \\
+\quad fMRI alone & 0.50 &  & 0.48 & 0.49 & 0.55 & 0.41 \\
+\quad fMRI and EEG & 0.59 &  & 0.55 & 0.51 & 0.69 & 0.48 \\
+\quad fMRI and heart rate & 0.60 &  & 0.57 & 0.55 & 0.66 & 0.50 \\
+\quad fMRI, EEG and heart rate & 0.64 &  & 0.60 & 0.56 & 0.73 & 0.53 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,157 @@
+{
+ "runs": [
+  "sub32-scan01",
+  "sub35-scan01",
+  "sub36-scan01",
+  "sub37-scan01",
+  "sub38-scan01",
+  "sub39-scan01",
+  "sub40-scan01",
+  "sub42-scan01",
+  "sub43-scan01",
+  "sub44-scan01",
+  "sub45-scan01",
+  "sub46-scan01",
+  "sub47-scan01",
+  "sub48-scan01",
+  "sub49-scan01",
+  "sub50-scan01"
+ ],
+ "excluded": {},
+ "folds": [
+  {
+   "name": "ucl_00",
+   "test_people": [
+    "sub32",
+    "sub35",
+    "sub49"
+   ],
+   "val_people": [
+    "sub42",
+    "sub43",
+    "sub47"
+   ],
+   "test": [
+    "sub32-scan01",
+    "sub35-scan01",
+    "sub49-scan01"
+   ],
+   "val": [
+    "sub42-scan01",
+    "sub43-scan01",
+    "sub47-scan01"
+   ]
+  },
+  {
+   "name": "ucl_01",
+   "test_people": [
+    "sub38",
+    "sub40",
+    "sub43"
+   ],
+   "val_people": [
+    "sub32",
+    "sub48",
+    "sub49"
+   ],
+   "test": [
+    "sub38-scan01",
+    "sub40-scan01",
+    "sub43-scan01"
+   ],
+   "val": [
+    "sub32-scan01",
+    "sub48-scan01",
+    "sub49-scan01"
+   ]
+  },
+  {
+   "name": "ucl_02",
+   "test_people": [
+    "sub36",
+    "sub42",
+    "sub44"
+   ],
+   "val_people": [
+    "sub38",
+    "sub39",
+    "sub49"
+   ],
+   "test": [
+    "sub36-scan01",
+    "sub42-scan01",
+    "sub44-scan01"
+   ],
+   "val": [
+    "sub38-scan01",
+    "sub39-scan01",
+    "sub49-scan01"
+   ]
+  },
+  {
+   "name": "ucl_03",
+   "test_people": [
+    "sub37",
+    "sub47",
+    "sub50"
+   ],
+   "val_people": [
+    "sub32",
+    "sub40",
+    "sub44"
+   ],
+   "test": [
+    "sub37-scan01",
+    "sub47-scan01",
+    "sub50-scan01"
+   ],
+   "val": [
+    "sub32-scan01",
+    "sub40-scan01",
+    "sub44-scan01"
+   ]
+  },
+  {
+   "name": "ucl_04",
+   "test_people": [
+    "sub45",
+    "sub46"
+   ],
+   "val_people": [
+    "sub39",
+    "sub47",
+    "sub50"
+   ],
+   "test": [
+    "sub45-scan01",
+    "sub46-scan01"
+   ],
+   "val": [
+    "sub39-scan01",
+    "sub47-scan01",
+    "sub50-scan01"
+   ]
+  },
+  {
+   "name": "ucl_05",
+   "test_people": [
+    "sub39",
+    "sub48"
+   ],
+   "val_people": [
+    "sub37",
+    "sub47",
+    "sub50"
+   ],
+   "test": [
+    "sub39-scan01",
+    "sub48-scan01"
+   ],
+   "val": [
+    "sub37-scan01",
+    "sub47-scan01",
+    "sub50-scan01"
+   ]
+  }
+ ]
+}

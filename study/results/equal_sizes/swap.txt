@@ -1,0 +1,95 @@
+
+mean r
+  fine_est         C3 0.3575 (32) C1a 0.3965 (22)
+  fine_mlp         C3 0.3517 (32) C1a 0.3853 (22)
+  fine_ridge       C3 0.3561 (32) C1a 0.3978 (22)
+  fine_sgd         C3 0.3582 (32) C1a 0.3927 (22)
+  maps_est         C3 0.3848 (32) C1a 0.4243 (22)
+  maps_mlp         C3 0.3781 (32) C1a 0.4206 (22)
+  maps_ridge       C3 0.3840 (32) C1a 0.4211 (22)
+  maps_sgd         C3 0.3817 (32) C1a 0.4218 (22)
+  morlet_est       C3 0.3369 (32) C1a 0.3748 (22)
+  morlet_mlp       C3 0.3425 (32) C1a 0.3876 (22)
+  morlet_ridge     C3 0.3358 (32) C1a 0.3722 (22)
+  morlet_sgd       C3 0.3364 (32) C1a 0.3703 (22)
+  siren            C3 0.3603 (32) C1a 0.3877 (22)
+  siren_ea         C3 0.3511 (32) C1a 0.3593 (22)
+  siren_m01        C3 0.3780 (32) C1a 0.4301 (22)
+  sparcnet         C3 0.3314 (32) C1a 0.3771 (22)
+  sparcnet_ea      C3 0.3219 (32) C1a 0.3449 (22)
+  sparcnet_m01     C3 0.3572 (32) C1a 0.4143 (22)
+
+== C3 + C1a
+  D1 networks on the maps minus networks on the EEG (mean of two)            +0.0291 [+0.0182, +0.0400]  p 0.00001  39/54
+     siren                                                                   +0.0278 [+0.0167, +0.0388]  p 0.00001  42/54
+     sparcnet                                                                +0.0305 [+0.0173, +0.0437]  p 0.00006  40/54
+  D2 maps minus Morlet energies (mean of linear and one-layer)               +0.0415 [+0.0296, +0.0534]  p 0.00001  43/54
+     est                                                                     +0.0485 [+0.0367, +0.0603]  p 0.00001  45/54
+     ridge                                                                   +0.0485 [+0.0375, +0.0594]  p 0.00001  46/54
+     sgd                                                                     +0.0478 [+0.0360, +0.0597]  p 0.00001  46/54
+     mlp                                                                     +0.0345 [+0.0209, +0.0482]  p 0.00001  43/54
+  D3 on the maps: linear minus the mean of three networks (equal if inside .02) +0.0091 [+0.0049, +0.0134]  p 0.00008  41/54
+     linear minus maps_mlp                                                   +0.0054 [+0.0009, +0.0100]  p 0.02032  33/54
+     linear minus siren_m01                                                  +0.0016 [-0.0050, +0.0083]  p 0.62354  33/54
+     linear minus sparcnet_m01                                               +0.0204 [+0.0134, +0.0273]  p 0.00001  44/54
+     linear minus maps_ridge                                                 +0.0018 [-0.0003, +0.0038]  p 0.09154  37/54
+     linear minus maps_sgd                                                   +0.0028 [-0.0012, +0.0069]  p 0.16539  35/54
+  alignment alone: maps minus unaligned (mean of linear and one-layer)       +0.0287 [+0.0196, +0.0379]  p 0.00001  42/54
+     est                                                                     +0.0275 [+0.0183, +0.0366]  p 0.00001  43/54
+     ridge                                                                   +0.0260 [+0.0170, +0.0350]  p 0.00002  43/54
+     sgd                                                                     +0.0257 [+0.0171, +0.0343]  p 0.00001  42/54
+     mlp                                                                     +0.0300 [+0.0204, +0.0395]  p 0.00001  40/54
+     unaligned fine spectra minus Morlet, est                                +0.0210 [+0.0109, +0.0312]  p 0.00009  38/54
+     unaligned fine spectra minus Morlet, mlp                                +0.0045 [-0.0077, +0.0167]  p 0.46055  31/54
+  aligned EEG minus EEG, siren                                               -0.0170 [-0.0255, -0.0086]  p 0.00017  15/54
+  aligned EEG minus EEG, sparcnet                                            -0.0187 [-0.0301, -0.0074]  p 0.00160  15/54
+
+== C3
+  D1 networks on the maps minus networks on the EEG (mean of two)            +0.0218 [+0.0085, +0.0350]  p 0.00249  20/32
+     siren                                                                   +0.0176 [+0.0041, +0.0312]  p 0.01277  23/32
+     sparcnet                                                                +0.0259 [+0.0090, +0.0427]  p 0.00404  23/32
+  D2 maps minus Morlet energies (mean of linear and one-layer)               +0.0417 [+0.0278, +0.0557]  p 0.00001  27/32
+     est                                                                     +0.0478 [+0.0351, +0.0606]  p 0.00001  29/32
+     ridge                                                                   +0.0482 [+0.0354, +0.0609]  p 0.00001  29/32
+     sgd                                                                     +0.0453 [+0.0311, +0.0595]  p 0.00002  28/32
+     mlp                                                                     +0.0356 [+0.0193, +0.0519]  p 0.00013  26/32
+  D3 on the maps: linear minus the mean of three networks (equal if inside .02) +0.0137 [+0.0097, +0.0176]  p 0.00001  29/32
+     linear minus maps_mlp                                                   +0.0067 [+0.0013, +0.0121]  p 0.01572  20/32
+     linear minus siren_m01                                                  +0.0068 [+0.0003, +0.0133]  p 0.04156  22/32
+     linear minus sparcnet_m01                                               +0.0275 [+0.0197, +0.0354]  p 0.00001  31/32
+     linear minus maps_ridge                                                 +0.0008 [-0.0006, +0.0021]  p 0.25607  23/32
+     linear minus maps_sgd                                                   +0.0031 [-0.0005, +0.0067]  p 0.09035  21/32
+  alignment alone: maps minus unaligned (mean of linear and one-layer)       +0.0268 [+0.0155, +0.0381]  p 0.00007  25/32
+     est                                                                     +0.0273 [+0.0162, +0.0384]  p 0.00001  26/32
+     ridge                                                                   +0.0279 [+0.0159, +0.0399]  p 0.00002  26/32
+     sgd                                                                     +0.0234 [+0.0123, +0.0346]  p 0.00010  25/32
+     mlp                                                                     +0.0263 [+0.0145, +0.0382]  p 0.00005  24/32
+     unaligned fine spectra minus Morlet, est                                +0.0206 [+0.0092, +0.0320]  p 0.00102  23/32
+     unaligned fine spectra minus Morlet, mlp                                +0.0092 [-0.0035, +0.0220]  p 0.14895  20/32
+  aligned EEG minus EEG, siren                                               -0.0093 [-0.0202, +0.0016]  p 0.09345  12/32
+  aligned EEG minus EEG, sparcnet                                            -0.0095 [-0.0215, +0.0026]  p 0.11976  11/32
+
+== C1a
+  D1 networks on the maps minus networks on the EEG (mean of two)            +0.0398 [+0.0209, +0.0588]  p 0.00015  19/22
+     siren                                                                   +0.0425 [+0.0244, +0.0606]  p 0.00005  19/22
+     sparcnet                                                                +0.0372 [+0.0144, +0.0600]  p 0.00241  17/22
+  D2 maps minus Morlet energies (mean of linear and one-layer)               +0.0412 [+0.0186, +0.0639]  p 0.00137  16/22
+     est                                                                     +0.0494 [+0.0257, +0.0732]  p 0.00019  16/22
+     ridge                                                                   +0.0489 [+0.0280, +0.0698]  p 0.00005  17/22
+     sgd                                                                     +0.0515 [+0.0296, +0.0734]  p 0.00011  18/22
+     mlp                                                                     +0.0330 [+0.0076, +0.0585]  p 0.01225  17/22
+  D3 on the maps: linear minus the mean of three networks (equal if inside .02) +0.0026 [-0.0059, +0.0110]  p 0.52955  12/22
+     linear minus maps_mlp                                                   +0.0037 [-0.0049, +0.0122]  p 0.38039  13/22
+     linear minus siren_m01                                                  -0.0059 [-0.0193, +0.0076]  p 0.36915  11/22
+     linear minus sparcnet_m01                                               +0.0099 [-0.0022, +0.0221]  p 0.10527  13/22
+     linear minus maps_ridge                                                 +0.0032 [-0.0016, +0.0080]  p 0.18571  14/22
+     linear minus maps_sgd                                                   +0.0025 [-0.0064, +0.0113]  p 0.57411  14/22
+  alignment alone: maps minus unaligned (mean of linear and one-layer)       +0.0315 [+0.0150, +0.0480]  p 0.00052  17/22
+     est                                                                     +0.0277 [+0.0110, +0.0445]  p 0.00192  17/22
+     ridge                                                                   +0.0233 [+0.0085, +0.0380]  p 0.00383  17/22
+     sgd                                                                     +0.0291 [+0.0146, +0.0436]  p 0.00035  17/22
+     mlp                                                                     +0.0353 [+0.0184, +0.0522]  p 0.00021  16/22
+     unaligned fine spectra minus Morlet, est                                +0.0217 [+0.0018, +0.0416]  p 0.02940  15/22
+     unaligned fine spectra minus Morlet, mlp                                -0.0023 [-0.0270, +0.0224]  p 0.84895  11/22
+  aligned EEG minus EEG, siren                                               -0.0284 [-0.0412, -0.0156]  p 0.00011  3/22
+  aligned EEG minus EEG, sparcnet                                            -0.0323 [-0.0538, -0.0107]  p 0.00629  4/22
