@@ -18,6 +18,13 @@ def flat(x, name=""):
         yield name, x
 
 
+def same(a, b):
+    """equal to six decimals. Two entries are empty (nan) in both files: the scans of the oddball data are too short for a score after minute 5"""
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)):
+        return abs(a - b) < 2e-6 or (a != a and b != b)
+    return a == b
+
+
 def test_numbers():
     new = RESULTS / "numbers_recomputed.json"
     try:
@@ -26,5 +33,5 @@ def test_numbers():
     finally:
         new.unlink(missing_ok=True)
     assert a.keys() == b.keys() and len(a) > 1000
-    wrong = [k for k in a if a[k] != b[k] and not (isinstance(a[k], (int, float)) and isinstance(b[k], (int, float)) and abs(a[k] - b[k]) < 2e-6)]
+    wrong = [k for k in a if not same(a[k], b[k])]
     assert not wrong, wrong[:20]
