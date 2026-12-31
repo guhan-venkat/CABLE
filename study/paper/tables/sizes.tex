@@ -1,6 +1,6 @@
 % made by make_tables.py from the result files
 \begin{table}[!htbp]
-\caption{Fully connected networks of different size. $r$ in the 54 held-out participants of the development and Penn State data and in the 136 participants of six data sets, each of which was left out of the training in turn. Difference: network minus linear model on the same features, with its 95\% interval. The network without a hidden layer is a linear model trained like the others. Weights: for the aligned features (800 inputs); with Morlet energies (1{,}040 inputs) there are more.}
+\caption{Fully connected networks of different size. $r$ in the 54 held-out participants of the development and Penn State data and in the 136 participants of six data sets, each predicted by models trained on other data sets (section~\ref{sec:sites}). Difference: network minus linear model on the same features, with its 95\% interval. The network without a hidden layer is a linear model trained like the others. Weights: for the aligned features (800 inputs); with Morlet energies (1{,}040 inputs) there are more.}
 \label{tab:sizes}
 \fontsize{9}{11}\selectfont
 \setlength{\tabcolsep}{2.8pt}
@@ -28,9 +28,9 @@ no hidden layer & 5{,}607 & 0.399 & $-$0.002 ($-$0.005 to 0.002) & 0.284 & $-$0.
 4 layers of 1{,}024 & 3{,}976{,}199 & 0.398 & $-$0.003 ($-$0.006 to 0.001) & 0.291 & 0.005 (0.003 to 0.008) & 0.364 \\
 4 layers of 2{,}048 & 14{,}243{,}847 & 0.397 & $-$0.003 ($-$0.007 to 0.0004) & 0.291 & 0.005 (0.003 to 0.008) & 0.359 \\
 \midrule
-\multicolumn{7}{@{}l}{\emph{SIREN on the EEG itself, 49 participants of the Penn State and oddball data, one training; difference from the published width}} \\
+\multicolumn{7}{@{}l}{\emph{SIREN on the EEG itself, 49 participants of the Penn State and oddball data, one training; difference from the usual width}} \\
 a quarter of the width & 32{,}231 & 0.256 & $-$0.023 ($-$0.034 to $-$0.013) & & & \\
-published width & 439{,}175 & 0.279 &  & & & \\
+usual width & 439{,}175 & 0.279 &  & & & \\
 four times the width & 6{,}721{,}031 & 0.291 & 0.011 (0.003 to 0.020) & & & \\
 \bottomrule
 \end{tabular}

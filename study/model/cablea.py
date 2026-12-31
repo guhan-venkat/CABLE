@@ -28,7 +28,7 @@ if os.environ.get("GRIDSET"): GRID = [dict(g=float(x.split(":")[0]), lam=float(x
 HEART = os.environ.get("HEART")                                               # folder of the same run without the heart: heart rate and its spread become a second input (heart.py) with a prior strength h of their own; without it nothing below changes
 NOEEG = bool(os.environ.get("NOEEG"))                                         # control: the EEG columns are set to zero, heart rate is the only input (with HEART; the strength h is picked again)
 def grid(sp):
-    """the settings tried in one split; with the heart, g and lam stay as picked without it and only h is picked"""
+    """the settings tried in one split; with the heart: the pair (g, lam) picked without it and the best pair with g = 0, each with the four values of h"""
     if not HEART: return GRID
     z = np.load(Path(HEART) / f"{sp}.npz"); a, b = [json.loads(str(z[k])) for k in ("picked", "picked_nostate")]; return [dict(s, h=h) for s in ([a] if a == b else [a, b]) for h in (3., 10., 30., 100.)]
 POST = [6, 7, 8, 9, 14, 15, 19, 20, 21]; HELD = {"sub07", "sub11", "sub16", "sub18", "sub21"}

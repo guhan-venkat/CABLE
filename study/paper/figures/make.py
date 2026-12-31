@@ -56,7 +56,7 @@ def overview():
     e = sosfiltfilt(butter(2, [5, 20], "bandpass", fs=1 / D["step"], output="sos"), e); ax.plot(te, .5 * e / np.percentile(np.abs(e), 99.7) - 4.55, color=ORANGE, lw=.45); ax.text(-24.6, -4.55, "ECG", ha="right", va="center", fontsize=7.5 * K)
     ax.vlines(D["beats"], -5.5, -5.2, color=ORANGE, lw=1.1); ax.text(-24.6, -5.35, "beats", ha="right", va="center", fontsize=7.5 * K)
     ax.add_patch(Rectangle((0, -5.7), 2.1, 6.4, fc=BLUE, alpha=.18, lw=0)); ax.text(1.2, -2.5, "one fMRI volume", rotation=90, ha="center", va="center", fontsize=7 * K)
-    ax.set_xlim(-24, 2.2); ax.set_ylim(-5.8, .8); ax.set_yticks([]); ax.spines["left"].set_visible(False); ax.set_xticks([-24, -16, -8, 0]); ax.set_xlabel("time to the volume (s)"); title(ax, "Recordings"); tag(ax, "a", -.1, 1.02)
+    ax.set_xlim(-24, 2.2); ax.set_ylim(-5.8, .8); ax.set_yticks([]); ax.spines["left"].set_visible(False); ax.set_xticks([-24, -16, -8, 0]); ax.set_xlabel("time relative to the volume (s)"); title(ax, "Recordings"); tag(ax, "a", -.1, 1.02)
     m = top[1].subgridspec(2, 2, hspace=.1, wspace=.1)
     for i, q in enumerate(A["recordings"]):
         for j, w in enumerate(("before", "after")):
@@ -70,7 +70,7 @@ def overview():
     im = ax.imshow(G, origin="lower", aspect="auto", cmap=DIV, vmin=-3, vmax=3, extent=(-24, 0, 1, 45), interpolation="nearest"); ax.set_yticks([10, 20, 30, 40]); ax.set_ylabel("frequency (Hz)"); ax.set_xticks([]); title(ax, "Features"); tag(ax, "c", -.26, 1.03)
     for q in ax.spines.values(): q.set_visible(False)
     cx = ax.inset_axes([1.03, .06, .045, .88]); cb = f.colorbar(im, cax=cx); cb.outline.set_visible(False); cb.set_ticks([-3, 0, 3], labels=["\u22123", "0", "3"]); cx.tick_params(length=1.5, labelsize=7 * K, pad=1.5); cx.set_title("SD", fontsize=7 * K, pad=3)
-    ax = f.add_subplot(m[1]); ax.plot(-24 + .8 * np.arange(1, 31), D["heart_rate"], color=ORANGE, lw=1.6); ax.set_xlim(-24, 0); ax.set_xticks([-24, -16, -8, 0]); ax.set_xlabel("time to the volume (s)"); ax.set_ylabel("beats\n/min"); ax.yaxis.set_major_locator(mpl.ticker.MaxNLocator(3, integer=True))
+    ax = f.add_subplot(m[1]); ax.plot(-24 + .8 * np.arange(1, 31), D["heart_rate"], color=ORANGE, lw=1.6); ax.set_xlim(-24, 0); ax.set_xticks([-24, -16, -8, 0]); ax.set_xlabel("time relative to the volume (s)"); ax.set_ylabel("beats\n/min"); ax.yaxis.set_major_locator(mpl.ticker.MaxNLocator(3, integer=True))
     ax = f.add_subplot(g[1]); Y, P, r, r2 = np.array(D["measured"]), np.array(D["predicted_eeg"]), D["r_eeg"], D["r"]; x = (np.arange(len(Y)) + 12) * D["tr"] / 60; weak = int(np.argmin(r))
     for i, (j, n) in enumerate(((6, "global signal"), (0, "cuneus"), (weak, SIG[weak]))):
         o = -5.2 * i; ax.plot(x, Y[:, j] + o, color=INK, lw=.8, label="measured" if i == 0 else None); ax.plot(x, P[:, j] * 1.0 + o, color=BLUE, lw=1.8, label="predicted from the EEG" if i == 0 else None); ax.text(-.012, o, f"{n}\nr = {num(r[j])} ({num(r2[j])})", transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=7.8 * K)
@@ -101,12 +101,15 @@ def grid(ax, axis="x"): (ax.xaxis if axis == "x" else ax.yaxis).grid(True, color
 def ticks(ax, v, d=1, axis="x"): (ax.set_xticks if axis == "x" else ax.set_yticks)(v, [num(x, d) if x else "0" for x in v])
 def mark(c, m="o", face=None, ms=5.5): return plt.Line2D([], [], color="white" if face is None else c, marker=m, mfc=face or c, mec=c if face else "white", mew=1.2 if face else .6, ms=ms, lw=0)
 def forest(ax, R, refs, colour, xlim, tk, d=1, first=True, size=20):
-    """R: {name: one difference per person}"""
+    """R: {name: one difference per person}; size=None: a short upright line for the mean, so that a narrow interval stays visible"""
     for y, (k, _) in enumerate(refs):
         v = R.get(k)
         if v is None: ax.text(.03 * (xlim[1] - xlim[0]), -y, "not run", fontsize=7 * K, color=SOFT, va="center"); continue
-        bar(ax, v.mean(), -y, colour(k), ci(v), size=size)
-    zero(ax); rows(ax, [b for _, b in refs] if first else [""] * len(refs), [-y for y in range(len(refs))]); ax.set_ylim(-len(refs) + .45, .55); ax.set_xlim(xlim); ticks(ax, tk, d); grid(ax)
+        if size: bar(ax, v.mean(), -y, colour(k), ci(v), size=size); continue
+        ax.plot([v.mean() - ci(v), v.mean() + ci(v)], [-y, -y], color=colour(k), lw=1.6, solid_capstyle="butt", zorder=3); ax.plot([v.mean()] * 2, [-y - .3, -y + .3], color=colour(k), lw=2.2, solid_capstyle="butt", zorder=4)
+    if size: zero(ax)
+    else: ax.axvline(0, color=INK, lw=.8, zorder=1)
+    rows(ax, [b for _, b in refs] if first else [""] * len(refs), [-y for y in range(len(refs))]); ax.set_ylim(-len(refs) + .45, .55); ax.set_xlim(xlim); ticks(ax, tk, d); grid(ax)
 
 
 # accuracy in held-out participants
@@ -117,12 +120,13 @@ def newpeople():
     ax = f.add_subplot(up[0]); ys = [0, -1, -2, -3, -4.7, -5.7]; tests = [(k, f"{SHORT[k]} ({len(T[k]['cable'])})") for k in FOUR + SITES]
     for y, (k, _) in zip(ys, tests):
         v = {a: np.mean(b) for a, b in T[k].items()}; nets = [v[a] for a in ("siren", "mel", "sparcnet", "unebolt", "neurobolt") if a in v]; ax.plot([0, .5], [y, y], color=GRID, lw=.8, zorder=0)
-        ax.scatter(nets, [y + .13] * len(nets), s=22, color=GREY, edgecolor="white", lw=.7, zorder=3); ax.scatter(v["curve"], y - .17, s=26, color=ORANGE, marker="D", edgecolor="white", lw=.7, zorder=4); ax.scatter(v["cable"], y, s=44, color=BLUE, edgecolor="white", lw=.9, zorder=5)
+        ax.scatter(nets, [y + .13] * len(nets), s=20, color="none", edgecolor=GREY, lw=1.1, zorder=3); ax.scatter(v["curve"], y - .17, s=26, color=ORANGE, marker="D", edgecolor="white", lw=.7, zorder=4); ax.scatter(v["cable"], y, s=44, color=BLUE, edgecolor="white", lw=.9, zorder=5)
     rows(ax, [n for _, n in tests], ys); ax.set_ylim(-6.3, .6); ax.set_xlim(.08, .47); ticks(ax, [.1, .2, .3, .4]); ax.set_xlabel("r"); title(ax, "Mean accuracy"); tag(ax, "a", x=-.62)
-    ax.text(.083, -3.85, "new sites", ha="left", va="center", fontsize=7.5 * K, color=SOFT); ax.legend([mark(BLUE, ms=6.5), mark(GREY), mark(ORANGE, "D", ms=5)], ["CABLE", "networks", "heart rate"], loc="upper left", bbox_to_anchor=(-.74, -.245), ncol=3, handletextpad=0, columnspacing=.6, borderpad=0)
-    refs = [("one", "Single linear model")] + NETS + [("ensemble", "Network ensemble"), ("ridge", "MEL ridge"), ("loud", "Mean EEG power"), ("curve", "Heart-rate baseline")]
+    ax.text(.083, -3.85, "new sites", ha="left", va="center", fontsize=7.5 * K, color=SOFT); ax.legend([mark(BLUE, ms=6.5), mark(GREY, face="none", ms=5), mark(ORANGE, "D", ms=5)], ["CABLE", "networks", "heart rate"], loc="upper left", bbox_to_anchor=(-.74, -.245), ncol=3, handletextpad=0, columnspacing=.6, borderpad=0)
+    for t in FOUR + SITES: T[t]["best"] = max((T[t][k] for k in ("siren", "mel", "sparcnet", "unebolt", "neurobolt") if k in T[t]), key=np.mean)      # the network with the highest mean in the data set or at the site
+    refs = [("best", "Best network"), ("one", "Single linear model")] + NETS + [("ensemble", "Network ensemble"), ("ridge", "MEL ridge"), ("loud", "Mean EEG power"), ("curve", "Heart-rate baseline")]
     for c, (tt, name) in enumerate(((FOUR, "Four sets (93)"), (SITES, "New sites (33)"))):
-        ax = f.add_subplot(up[c + 1]); forest(ax, {k: stack(T, tt, "cable") - v for k, _ in refs if (v := stack(T, tt, k)) is not None}, refs, lambda k: ORANGE if k == "curve" else BLUE, (-.105, .135), [-.1, 0, .1], first=False, size=17); title(ax, name)
+        ax = f.add_subplot(up[c + 1]); forest(ax, {k: stack(T, tt, "cable") - v for k, _ in refs if (v := stack(T, tt, k)) is not None}, refs, lambda k: ORANGE if k == "curve" else BLUE, *(((-.012, .12), [0, .05, .1], 2) if c == 0 else ((-.112, .112), [-.1, 0, .1], 1)), first=False, size=None); title(ax, name)
         if c == 0: tag(ax, "b", x=-.04); ax.set_xlabel("CABLE minus the other model\n(difference in r)", x=1.05)
         if c == 1: ax.yaxis.tick_right(); ax.set_yticks([-y for y in range(len(refs))], [b for _, b in refs]); ax.tick_params(axis="y", length=0, labelcolor=INK)
     lo = g[1].subgridspec(1, 2, wspace=.42); ax = f.add_subplot(lo[0]); m = [-.06, .75]; ax.plot(m, m, color=SOFT, lw=.7, zorder=1)
@@ -157,7 +161,7 @@ def features():
         q = [N[f"grid/{c}-best network/four sets"] for c in cells]; xs = np.arange(3) + dx; ax.plot(xs, [v["mean"] for v in q], color=BLUE, lw=1, zorder=2)
         for x, v in zip(xs, q): bar(ax, v["mean"], x, BLUE, lo=v["low"], hi=v["high"], size=24, face=None if face == BLUE else "white", vertical=True, lw=1.4)
     ax.set_xticks(range(3), ["none", "training\nset", "own\npast"]); ax.tick_params(axis="x", length=0, labelcolor=INK); ax.set_xlim(-.45, 2.45); ax.set_ylim(-.004, .06); ticks(ax, [0, .02, .04], 2, "y"); grid(ax, "y"); ax.set_xlabel("whitening matrices from"); ax.set_ylabel("r minus best network", labelpad=2); title(ax, "Alignment"); tag(ax, "c", x=-.3)
-    ax.legend([mark(BLUE, face="white"), mark(BLUE, ms=6)], ["scaled by the training set", "scaled by the own past"], loc="upper left", bbox_to_anchor=(-.02, 1.03), handletextpad=0, borderpad=0, labelspacing=.2, fontsize=7 * K)
+    ax.legend([mark(BLUE, face="white"), mark(BLUE, ms=6)], ["scaled by the training set", "scaled by its own past"], loc="upper left", bbox_to_anchor=(-.02, 1.03), handletextpad=0, borderpad=0, labelspacing=.2, fontsize=7 * K)
     ax = f.add_subplot(g[2, 1]); at, lab = [], []; a = A["base"]                                                    # (d) one ingredient removed
     for y, (n, k) in enumerate((("spectra", "nospec"), ("whitening", "noalign"), ("EEG older than 8 s", "lag8"), ("alertness term", "nostate"), ("22 narrow bands", "bands5"), ("covariances", "nocov"), ("EEG older than 16 s", "lag16"))): d = np.array([A[k][u] - a[u] for u in a]); bar(ax, d.mean(), -y, BLUE, ci(d), size=22); at.append(-y); lab.append(n)
     zero(ax); rows(ax, lab, at); ax.set_xlim(-.062, .008); ax.set_ylim(-6.6, .6); ticks(ax, [-.06, -.03, 0], 2); grid(ax); ax.set_xlabel("change in r (54 participants)"); title(ax, "Ingredients removed"); tag(ax, "d", x=-.62)
@@ -223,16 +227,16 @@ def heart():
         if c == 2: ax.set_xlabel("difference in r from the heart-rate baseline (orange line)", x=1.05)
     ax.legend([mark(GREY, ms=6), mark(GREY, face="white")], ["trained on one data set", "on two"], loc="upper right", bbox_to_anchor=(1.04, -.36), ncol=2, handletextpad=0, columnspacing=.8, borderpad=0)
     lo = g[1].subgridspec(1, 3, wspace=.62, width_ratios=[1.3, .95, 1]); ax = f.add_subplot(lo[0]); x = 0; tk = []
-    for name, key, cv in (("UCL (16)", "heart/score_ucl", "ucl"), ("Oddball (17)", "heart_ds000116", "ds000116")):                              # (b) CABLE without and with heart rate, per person
+    for name, key, cv in (("UCL", "heart/score_ucl", "ucl"), ("Oddball", "heart_ds000116", "ds000116")):                              # (b) CABLE without and with heart rate, per person
         z = next(iter(load(key).values()))["people"]; v = np.array(list(z.values())); a, b = v[:, 0], v[:, 1]; up_ = int((b > a).sum())
         for p, q in zip(a, b): ax.plot([x, x + 1], [p, q], color=BLUE if q > p else GREY, lw=.7, alpha=.35, zorder=2)
         ax.plot([x, x + 1], [a.mean(), b.mean()], color=INK, lw=1.6, zorder=4); ax.scatter(x, a.mean(), s=36, color="white", edgecolor=BLUE, lw=1.4, zorder=5); ax.scatter(x + 1, b.mean(), s=36, color=BLUE, edgecolor="white", lw=1, zorder=5)
-        ax.text(x - .2, a.mean(), num(a.mean()), ha="right", va="center", fontsize=7.5 * K); ax.text(x + 1.2, b.mean(), num(b.mean()), ha="left", va="center", fontsize=7.5 * K, fontweight="bold"); ax.text(x + .5, .6, f"{up_} of {len(a)}", ha="center", fontsize=7.5 * K); tk.append((x + .5, name)); x += 3.3
-    ax.set_xticks([a for a, _ in tk], [b for _, b in tk]); ax.tick_params(axis="x", length=0, labelcolor=INK); ax.set_xlim(-1.35, x - .9); ax.set_ylim(-.02, .66); ticks(ax, [0, .2, .4, .6], 1, "y"); ax.set_ylabel("r of CABLE"); title(ax, "Second input"); tag(ax, "b", x=-.2)
+        ax.text(x - .38, a.mean(), num(a.mean()), ha="right", va="center", fontsize=7.5 * K); ax.text(x + 1.32, b.mean(), num(b.mean()), ha="left", va="center", fontsize=7.5 * K, fontweight="bold"); ax.text(x + .5, .6, f"{up_} of {len(a)}", ha="center", fontsize=7.5 * K); tk.append((x + .5, name)); x += 4.1
+    ax.set_xticks([a for a, _ in tk], [b for _, b in tk]); ax.tick_params(axis="x", length=0, labelcolor=INK); ax.set_xlim(-2.1, x - .9); ax.set_ylim(-.02, .66); ticks(ax, [0, .2, .4, .6], 1, "y"); ax.set_ylabel("r of CABLE"); title(ax, "Second input"); tag(ax, "b", x=-.2)
     ax.legend([mark(BLUE, face="white"), mark(BLUE, ms=6)], ["EEG", "EEG and heart rate"], loc="upper left", bbox_to_anchor=(-.2, -.17), ncol=2, handletextpad=0, columnspacing=.6, borderpad=0)
-    ax = f.add_subplot(lo[1]); S = load("heart/shift"); s, m, l, h = [np.array(S[k]) for k in ("seconds", "gain", "low", "high")]; q = s >= 0          # (c) moved in time
+    ax = f.add_subplot(lo[1]); S = load("heart/shift"); s, m, l, h = [np.array(S[k]) for k in ("seconds", "gain", "low", "high")]; q = s >= 0          # (c) delayed heartbeats
     zero(ax, vertical=False); ax.fill_between(s[q], l[q], h[q], color=BLUE, alpha=.15, lw=0); ax.plot(s[q], m[q], color=BLUE, lw=1.8, marker="o", ms=4.6, mec="white", zorder=3); o = S["other_person"][0]; ax.axhline(o, color=ORANGE, lw=1.3, ls=(0, (4, 2)), zorder=1); ax.text(62, o - .002, "another person", ha="right", va="top", fontsize=7 * K, linespacing=.95)
-    ax.set_xlabel("heartbeats moved by (s)"); ax.set_ylabel("gain in r", labelpad=1); ax.set_ylim(-.017, .083); ticks(ax, [0, .04, .08], 2, "y"); ax.set_xticks([0, 20, 40, 60]); title(ax, "Timing"); tag(ax, "c", x=-.36)
+    ax.set_xlabel("delay of the heartbeats (s)"); ax.set_ylabel("gain in r", labelpad=1); ax.set_ylim(-.017, .083); ticks(ax, [0, .04, .08], 2, "y"); ax.set_xticks([0, 20, 40, 60]); title(ax, "Timing"); tag(ax, "c", x=-.36)
     ax = f.add_subplot(lo[2]); M7 = [("cable", "CABLE"), ("siren", "SIREN"), ("mel2", "MEL network"), ("sparcnet", "SPaRCNet"), ("unebolt", "UnEBOLT"), ("mel2ridge", "MEL ridge")]                                   # (d) every model with heart rate
     for y, (k, _) in enumerate(M7): a, b = (np.concatenate([W[t][k][i] for t in FOUR]) for i in (0, 1)); col = BLUE if k == "cable" else GREY; ax.plot([a.mean(), b.mean()], [-y, -y], color=col, lw=1.8, zorder=2); ax.scatter(a.mean(), -y, s=32, color="white", edgecolor=col, lw=1.3, zorder=3); ax.scatter(b.mean(), -y, s=36, color=col, edgecolor="white", lw=.9, zorder=4)
     ax.axvline(np.mean(np.concatenate([T[t]["heart"] for t in FOUR])), color=ORANGE, lw=1.3, ls=(0, (4, 2)), zorder=1); rows(ax, [n for _, n in M7], [-y for y in range(len(M7))]); ax.set_ylim(-len(M7) + .4, .6); ax.set_xlim(.27, .425); ticks(ax, [.3, .4]); ax.set_xlabel("r (93 participants)"); title(ax, "Every model"); tag(ax, "d", x=-.78)

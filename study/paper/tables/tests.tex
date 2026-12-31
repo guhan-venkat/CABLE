@@ -3,7 +3,7 @@
 \fontsize{8}{9.4}\selectfont
 \setlength{\tabcolsep}{2.6pt}
 \begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.7cm}c>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.75cm}lc@{}}
-\caption{The tests behind the other claims of this paper, laid out like table~\ref{tab:claims}. Intervals are uncorrected. $^\ast$Prespecified in part: for some of the participants only, for an earlier version of a model, or with some of the scores known.}
+\caption{The tests behind the other claims of this paper, laid out like table~\ref{tab:claims}. Intervals are uncorrected. ``First runs'' and ``final runs'': before and after the second round of tuning (section~\ref{sec:features}). $^\ast$Prespecified in part: for some of the participants only, for an earlier version of a model, or with some of the scores known.}
 \label{tab:tests}\\
 \toprule
 Test & Partici- & Seen before & Expected difference & Difference found & Above \\
@@ -18,53 +18,56 @@ Test & Partici- & Seen before & Expected difference & Difference found & Above \
 \endhead
 \bottomrule
 \endfoot
-\multicolumn{6}{@{}l}{\emph{Accuracy (section~\ref{sec:lead})}} \\
-CABLE minus MEL network: NATVIEW & 22 & single linear models & 0.05 (0.01 to 0.08) & 0.032 (0.014 to 0.051) & 18 \\
+\multicolumn{6}{@{}l}{\emph{Accuracy (section~\ref{sec:lead})}} \\*
+CABLE minus MEL network: NATVIEW & 22 & earlier versions on signals of the cortex in the film runs; the single linear model on all runs & 0.05 (0.01 to 0.08) & 0.032 (0.014 to 0.051) & 18 \\
 \quad oddball data & 17 & an earlier version & 0.03 (0 to 0.07) & 0.047 (0.034 to 0.061) & 17 \\
 \quad UCL, new site & 16 & CABLE's own accuracy & 0.05 (0 to 0.10) & 0.050 (0.015 to 0.086) & 12 \\
 \quad oddball data, new site & 17 & scores within the set; 0.18 for an earlier version trained on the development data & 0.04 (0 to 0.08) & 0.039 (0.021 to 0.057) & 15 \\
-CABLE minus SIREN, SPaRCNet and UnEBOLT, each data set & 93 & as in the rows above; 17 served to design CABLE & Penn State, development: ahead of UnEBOLT, others within 0.03$^\ast$; NATVIEW 0.05 (0 to 0.09); oddball data 0.03 to 0.08 & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{interval above zero in 11 of 12; SIREN in NATVIEW 0.020 ($-$0.004 to 0.045)} \\
+CABLE minus SIREN, SPaRCNet and UnEBOLT, each data set & 93 & as in the rows above; CABLE was designed on 17 & Penn State, development: ahead of UnEBOLT, others within 0.03$^\ast$; NATVIEW 0.05 (0 to 0.09); oddball data 0.03 to 0.08 & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{interval above zero in 11 of 12; SIREN in NATVIEW 0.020 ($-$0.004 to 0.045). An earlier version of CABLE, Penn State data: 0.026 (0.013 to 0.039), 0.055, 0.065} \\
 CABLE minus the best network of each set & 93 & the scores above & not prespecified & 0.039 (0.029 to 0.048) & 77 \\
 \quad regional signals, three networks trained on them & 93 & aligned features only & 0.022 (0.008 to 0.035) & 0.042 (0.034 to 0.050) & 83 \\
 CABLE in 64 regions, folds of BOLDFlow ($r$) & 22 & scores in other folds & 0.42 (0.40 to 0.44) & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{0.45} \\
-\addlinespace\multicolumn{6}{@{}l}{\emph{Features and model (section~\ref{sec:features})}} \\
+\addlinespace\multicolumn{6}{@{}l}{\emph{Features and model (section~\ref{sec:features})}} \\*
 Aligned features minus own input, first runs, SIREN and SPaRCNet & 54 & own input in all, the exchange in 17 & 0.03 (0.01 to 0.05)$^\ast$ & 0.015 (0.002 to 0.027) & 35 \\
 \quad final runs, three networks & 93 & the final runs of 54 of them & 0.027 (0.018 to 0.036)$^\ast$ & 0.028 (0.019 to 0.036) & 69 \\
 Linear model minus three networks, same features, first runs & 54 & the exchange in 17 of them & 0 ($-$0.02 to 0.02) & 0.019 (0.013 to 0.024) & 45 \\
 \quad final runs & 93 & the final runs of 54 of them & 0.009 (0.005 to 0.014)$^\ast$ & 0.009 (0.005 to 0.012) & 68 \\
 Effect of features minus effect of model, three data sets & 71 & two of the three sets & 0.014 (0.003 to 0.025)$^\ast$ & 0.014 (0.003 to 0.026) & 41 \\
-Aligned features minus Morlet, two models & 54 & the exchange in 17; close versions of three models & 0.045 (0.03 to 0.06)$^\ast$ & 0.042 (0.030 to 0.053) & 43 \\
-\quad linear model only, NATVIEW and oddball data & 39 & three of the four models & 0.030 (0.010 to 0.050)$^\ast$ & 0.029 (0.017 to 0.040) & 31 \\
-Regional signals: linear model minus SIREN, aligned features & 54 & training on all signals & 0.02 (0.005 to 0.035) & $-$0.019 ($-$0.028 to $-$0.011) & 12 \\
-$r$ for ten times as many weights: twelve networks & 54 & networks of one size & 0 ($-$0.004 to 0.003) & $-$0.0005 ($-$0.0019 to 0.0010) & 24 \\
-\quad SIREN on the EEG, three widths & 49 & the published width & 0.004 ($-$0.004 to 0.012) & 0.015 (0.010 to 0.020) & 41 \\
+Aligned features minus Morlet energies, two models & 54 & the exchange in 17; close versions of three of the four combinations of model and input & 0.045 (0.03 to 0.06)$^\ast$ & 0.042 (0.030 to 0.053) & 43 \\
+\quad linear model only, NATVIEW and oddball data & 39 & the linear model on the aligned features; MEL ridge and MEL network on the Morlet energies & 0.030 (0.010 to 0.050)$^\ast$ & 0.029 (0.017 to 0.040) & 31 \\
+Regional signals: linear model minus SIREN, aligned features & 54 & the same models trained on the signals as measured & 0.02 (0.005 to 0.035) & $-$0.019 ($-$0.028 to $-$0.011) & 12 \\
+Change in $r$ with ten times as many weights: twelve networks & 54 & networks of one size & 0 ($-$0.004 to 0.003) & $-$0.0005 ($-$0.0019 to 0.0010) & 24 \\
+\quad SIREN on the EEG, three widths & 49 & the usual width & 0.004 ($-$0.004 to 0.012) & 0.015 (0.010 to 0.020) & 41 \\
 Whitening, own past minus training set's matrices & 93 & part of figure~\ref{fig:features}(c) & 0.009 (0.004 to 0.014)$^\ast$ & 0.013 (0.009 to 0.017) & 71 \\
-\quad other recordings minus training set's & 49 & the other whitenings & 0.010 (0.003 to 0.017) & 0.001 ($-$0.006 to 0.008) & 26 \\
-\quad other recordings minus one stranger's & 49 & the other whitenings & 0.022 (0.012 to 0.032) & 0.012 (0.005 to 0.020) & 36 \\
+\quad other recordings minus training set's & 49 & the other kinds of whitening & 0.010 (0.003 to 0.017) & 0.001 ($-$0.006 to 0.008) & 26 \\
+\quad other recordings minus one other participant's & 49 & the other kinds of whitening & 0.022 (0.012 to 0.032) & 0.012 (0.005 to 0.020) & 36 \\
 Left-out sets, aligned features: linear model minus MEL network & 119 & the same comparison in earlier runs (99 participants, other cleaning) & 0.02 (0 to 0.05) & $-$0.002 ($-$0.004 to 0.001) & 57 \\
-\addlinespace\multicolumn{6}{@{}l}{\emph{Signals of the body (section~\ref{sec:shared})}} \\
-$r$ left with heart rate and movement held constant: Penn State, oddball data & 32, 17 & the design participants; for the oddball data the Penn State result & at least 80\% (Penn State) & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{75\%, 72\%} \\
-$r$ left in volumes without movement, same sets & 32, 17 & as above & at least 90\% (Penn State) & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{95\%, 86\%} \\
-$r$ lost when they are removed from the prediction only: Penn State, NATVIEW, oddball, development data & 92 & the loss when removed from both sides & between $r$ as measured and $r$ with both sides regressed & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{49\%, 80\%, 56\%, 69\%} \\
+\addlinespace\multicolumn{6}{@{}l}{\emph{Signals of the body (section~\ref{sec:shared})}} \\*
+$r$ left with the prediction from heart rate and movement held constant (an earlier, weaker control than in table~\ref{tab:body}): Penn State, oddball data & 32, 17 & the design participants; for the oddball data the Penn State result & at least 80\% (Penn State) & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{75\%, 72\%} \\
+$r$ left in volumes with little movement, same sets & 23, 17 & as above & at least 90\% (Penn State) & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{95\%, 86\%} \\
+$r$ lost when the body signals are removed from the prediction only: Penn State, NATVIEW, oddball, development data & 92 & the loss when removed from both time courses & a smaller loss than when removed from both time courses & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{49\%, 80\%, 56\%, 69\%} \\
 CABLE minus best network, body signals out & 92 & a coarser regression & 0.045 (0.035 to 0.055) & 0.059 (0.048 to 0.071) & 80 \\
-\quad models trained without them, single linear model & 71 & the same models as measured & 0.045 (0.025 to 0.060) & 0.067 (0.051 to 0.083) & 61 \\
+\quad single linear model minus best network, both trained on fMRI without them & 71 & the same models trained on the signals as measured & 0.045 (0.025 to 0.060) & 0.067 (0.051 to 0.083) & 61 \\
 \quad body signals removed from the prediction only & 92 & the results above & not prespecified & 0.039 (0.032 to 0.046) & 79 \\
+Best delay without the body signals: Penn State, NATVIEW, development data & 75 & the delays for the signals as measured & 4 to 10~s in every set & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{5.3~s, 4.5~s, 5.3~s} \\
+\quad cuneus, global signal also removed & 75 & as above & 5 to 10~s & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{3.7~s in each} \\
+\quad $r$ at the time of the volume, as a share of the best & 75 & as above & at most 60\% & \multicolumn{2}{@{\hspace{3pt}}>{\raggedright\arraybackslash}p{4.4cm}@{}}{70\%, 33\%, 65\%} \\
 EEG added to all body signals: CABLE & 71 & all scores & not prespecified & 0.072 (0.058 to 0.085) & 65 \\
 \quad single linear model, NATVIEW & 22 & all scores & not prespecified & 0.022 (0.012 to 0.031) & 19 \\
-\addlinespace\multicolumn{6}{@{}l}{\emph{Heart rate (section~\ref{sec:hr})}} \\
-Mean of four networks minus the baseline & 93 & all scores & not prespecified & 0.007 ($-$0.018 to 0.033) & 49 \\
-CABLE minus the baseline: four data sets & 93 & all scores & not prespecified & 0.063 (0.035 to 0.091) & 60 \\
+\addlinespace\multicolumn{6}{@{}l}{\emph{Heart rate and missing volumes (sections~\ref{sec:hr} and~\ref{sec:gaps})}} \\*
+Mean of four networks minus the heart-rate baseline & 93 & all scores & not prespecified & 0.007 ($-$0.018 to 0.033) & 49 \\
+CABLE minus the heart-rate baseline: four data sets & 93 & all scores & not prespecified & 0.063 (0.035 to 0.091) & 60 \\
 \quad two new sites, one training set & 33 & all scores & not prespecified & $-$0.055 ($-$0.091 to $-$0.019) & 10 \\
 Heart rate added to the EEG & 43 & heart rate in 27 of them & 0.025 (0.005 to 0.05) & 0.063 (0.048 to 0.079) & 42 \\
-\quad oddball data & 17 & the EEG alone & 0.02 (0 to 0.04) & 0.068 (0.040 to 0.095) & 15 \\
-Missing volumes: both added, NATVIEW & 22 & scores without fMRI & 0.13 (0.08 to 0.20) & 0.206 (0.180 to 0.232) & 22 \\
+\quad oddball data & 17 & scores with the EEG alone & 0.02 (0 to 0.04) & 0.068 (0.040 to 0.095) & 15 \\
+Missing volumes: EEG and heart rate added to fMRI, NATVIEW & 22 & scores without fMRI & 0.13 (0.08 to 0.20) & 0.206 (0.180 to 0.232) & 22 \\
 \quad oddball data & 17 & scores without fMRI & 0.20 (0.10 to 0.28) & 0.121 (0.097 to 0.145) & 17 \\
 \quad heart rate added, first version of the rule, UCL & 16 & the same gaps without heart rate & 0.015 (0 to 0.03) & $-$0.011 ($-$0.037 to 0.014) & 6 \\
-\addlinespace\multicolumn{6}{@{}l}{\emph{The start of a scan (section~\ref{sec:limits})}} \\
+\addlinespace\multicolumn{6}{@{}l}{\emph{The start of a scan (section~\ref{sec:limits} and \ref{app:further})}} \\*
 Fixed minus running averages & 92 & the design participants & 0.008 (0 to 0.016) & $-$0.001 ($-$0.004 to 0.002) & 41 \\
 \quad first 3 min & 92 & the design participants & 0.03 (0.01 to 0.06) & 0.008 ($-$0.001 to 0.017) & 50 \\
-\addlinespace\multicolumn{6}{@{}l}{\emph{EEG from outside the scanner (section~\ref{sec:limits})}} \\
-Checkerboard, $r$ in the cuneus & 21 & the EEG alone & 0.25 (0 to 0.5) & 0.11 (0.02 to 0.20) & 14 \\
-\quad $r$, mean over the seven signals & 21 & the EEG alone & 0.10 & 0.01 ($-$0.04 to 0.06) & 10 \\
+\addlinespace\multicolumn{6}{@{}l}{\emph{EEG from outside the scanner (section~\ref{sec:limits})}} \\*
+Checkerboard, $r$ in the cuneus & 21 & the response to the checkerboard in the EEG and in the fMRI, each alone; earlier versions on the film runs; a simpler linear model on runs of every kind & 0.25 (0 to 0.5) & 0.11 (0.02 to 0.20) & 14 \\
+\quad $r$, mean over the seven signals & 21 & as above & 0.10 & 0.01 ($-$0.04 to 0.06) & 10 \\
 \end{longtable}
 \endgroup

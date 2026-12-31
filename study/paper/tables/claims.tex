@@ -1,6 +1,6 @@
 % made by make_claims.py from the result files
 \begin{table}[tbp]
-\caption{The five primary tests, all in the Penn State data. Differences are means in $r$ with 95\% intervals; ``above'' is the number of participants with a difference above zero. ``Seen before'': what we knew of these participants when the test was written down (an earlier version: its scores). ``Expected difference'': value and range written into the log before the scores were computed. $p$: sign-flip test, corrected by Holm's method over the five tests.}
+\caption{The five primary tests, all in the Penn State data. Differences are mean differences in $r$ with 95\% intervals; ``above'' is the number of participants with a difference above zero. ``Seen before'': what we knew of these participants when the test was written down; ``an earlier version'' means the scores of an earlier version of CABLE. ``Expected difference'': value and range written into the log before the scores were computed. ``The rule'' sets how far the weights are adapted to a participant's own fMRI; its first version was replaced later (\ref{app:own}). $p$: sign-flip test, corrected by Holm's method over the five tests.}
 \label{tab:claims}
 \fontsize{8.5}{10.2}\selectfont
 \setlength{\tabcolsep}{2.7pt}
@@ -11,7 +11,7 @@ Test & Partici- & Seen before & Expected difference & Difference found & Above \
 \midrule
 CABLE minus MEL network, rest ($p<0.001$) & 32 & an earlier version & 0.03 (0 to 0.07) & 0.058 (0.045 to 0.071) & 30 \\
 Alertness term, rest ($p=0.12$) & 32 & an earlier version & 0.010 (0 to 0.02) & 0.0058 ($-$0.0003 to 0.0119) & 18 \\
-Alertness term, falling asleep ($p=0.002$) & 28 & their resting runs & 0.02 (0 to 0.05) & 0.011 (0.005 to 0.017) & 21 \\
+Alertness term, sleep runs ($p=0.002$) & 28 & their resting runs & 0.02 (0 to 0.05) & 0.011 (0.005 to 0.017) & 21 \\
 Another run of the participant added, first version of the rule ($p=0.92$) & 25 & an earlier version & 0.05 (0.02 to 0.09) & 0.001 ($-$0.013 to 0.014) & 10 \\
 Missing volumes: EEG added to fMRI, first version of the rule ($p<0.001$) & 32 & an earlier version & 0.18 (0.10 to 0.26) & 0.176 (0.150 to 0.201) & 32 \\
 \bottomrule

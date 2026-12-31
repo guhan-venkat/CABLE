@@ -23972,5 +23972,39 @@
 "up": 14,
 "n": 17,
 "p": 0.00247
+},
+"means over 93: CABLE, single linear model, best network of each set, heart-rate baseline": [
+0.3601,
+0.3479,
+0.3215,
+0.2972
+],
+"means over both new sites, trained on the NeuroBOLT data: CABLE, best network": [
+0.1956,
+0.1589
+],
+"single linear model at the new sites, trained on the NeuroBOLT data": {
+"ucl": 0.2065,
+"ds000116": 0.1772
+},
+"means over 64 regions/93": {
+"CABLE": 0.3463,
+"UnEBOLT": 0.2527
+},
+"64 regions, CABLE-UnEBOLT/93": {
+"mean": 0.0935126,
+"low": 0.083635,
+"high": 0.1033903,
+"up": 91,
+"n": 93,
+"p": 1e-05
+},
+"left-out sets linear-SIREN on the maps/natview": {
+"mean": -0.0132537,
+"low": -0.0235464,
+"high": -0.002961,
+"up": 6,
+"n": 22,
+"p": 0.0115
 }
 }

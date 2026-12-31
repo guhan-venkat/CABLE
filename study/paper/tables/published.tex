@@ -1,36 +1,45 @@
-\begin{table}[tb]
-\caption{Published values for held-out participants of the same public data, beside ours. ``Our run'' is the same network trained by us. A range gives three trainings. CABLE had been designed on 17 of the 22 development participants, and about five versions of it had been scored on the other five, those of the split released with UnEBOLT. Networks marked + were trained first, and their frozen output was passed to the generator of NVCode. Except for UnEBOLT on its own split (section~\ref{sec:lead}) the publications give no values for single scans, so no intervals can be given. Functional connectivity: correlation between the pairwise correlations of the regions in the predicted and in the measured scan. $^\ddagger$Our run left out each participant in turn instead of using these folds. $^\S$One draw; mean of 200 draws. $^\ast$Test scans inferred from the tables of the publication.}
+\begin{table}[tbp]
+\caption{Published values for held-out participants of the same public data, beside ours. ``Our run'' is the same model trained by us; ranges are over three trainings. MEL network, second value: an ensemble of such networks, from the same preprint. Baseline without EEG: the mean connectivity of the training participants in place of a prediction. CABLE had been designed on 17 of the 22 development participants, and about five versions of it had been evaluated on the other five, the test participants of the split released with UnEBOLT. In these five participants CABLE reached 0.57 for the seven signals, against 0.41 in the other 17. Networks marked + were first trained and then frozen, and their features were passed to the generator of NVCode; our runs of these two networks used no generator. Except for UnEBOLT on its own split (section~\ref{sec:lead}) the publications give no values for single scans, so no intervals can be given. Functional connectivity: correlation between the pairwise correlations of the regions in the predicted and in the measured scan. $^\ddagger$Our run left out each participant in turn instead of using these folds. $^\S$First value: one draw from the generative model; second value: mean of 200 draws. $^\ast$Test scans inferred from the tables of the publication.}
 \label{tab:published}
 \fontsize{9}{11}\selectfont
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.6cm}lccc@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.4cm}>{\centering\arraybackslash}p{3.4cm}>{\centering\arraybackslash}p{2.2cm}>{\centering\arraybackslash}p{1.6cm}@{}}
 \toprule
-Test, and what is known to differ & Model & Published & Our run & CABLE \\
+Test, and what is known to differ & Published & Our run & CABLE \\
 \midrule
-\multicolumn{5}{@{}l}{\emph{Seven signals, mean $r$}} \\
-Development data, each participant left out; part of the scan that is scored not stated \citep{liu2026mel} & MEL network & 0.49; ensemble 0.50 & 0.39 & 0.44 \\
- & MEL ridge & 0.44 & 0.37 & 0.44 \\
-Development data, six test scans, participants not named; our values are for the five participants of the split released with UnEBOLT, in whom CABLE reached 0.57 against 0.41 in the other 17 \citep{li2024neurobolt} & NeuroBOLT & 0.47 & 0.45 & 0.57 \\
- & SIREN & 0.42 & 0.52 & 0.57 \\
-Development data, folds not stated \citep{sun2026nvcode} & NVCode & 0.51 & -- & 0.44 \\
- & SPaRCNet+ & 0.46 & 0.38 & 0.44 \\
- & SIREN+ & 0.44 & 0.39 & 0.44 \\
-Penn State data, 20 scans, folds not stated \citep{sun2026nvcode} & NVCode & 0.46 & -- & 0.40 \\
- & SIREN+ & 0.45 & 0.36 & 0.40 \\
- & SPaRCNet+ & 0.43 & 0.33 & 0.40 \\
+\multicolumn{4}{@{}l}{\emph{Seven signals, mean $r$}} \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, each participant left out in turn; which part of the scan was scored is not stated \citep{liu2026mel}} \\
+\quad MEL network & 0.49; ensemble 0.50 & 0.39 & 0.44 \\
+\quad MEL ridge & 0.44 & 0.37 & 0.44 \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, six test scans, participants not named; our values are for the five test participants of the split released with UnEBOLT \citep{li2024neurobolt}} \\
+\quad NeuroBOLT & 0.47 & 0.45 & 0.57 \\
+\quad SIREN & 0.42 & 0.52 & 0.57 \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, folds not stated \citep{sun2026nvcode}} \\
+\quad NVCode & 0.51 & -- & 0.44 \\
+\quad SPaRCNet+ & 0.46 & 0.38 & 0.44 \\
+\quad SIREN+ & 0.44 & 0.39 & 0.44 \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Penn State data, 20 scans, folds not stated \citep{sun2026nvcode}} \\
+\quad NVCode & 0.46 & -- & 0.40 \\
+\quad SIREN+ & 0.45 & 0.36 & 0.40 \\
+\quad SPaRCNet+ & 0.43 & 0.33 & 0.40 \\
 \addlinespace
-\multicolumn{5}{@{}l}{\emph{64 regions, mean $r$}} \\
-Development data, split released with UnEBOLT: same six test scans \citep{li2026unebolt,zheng2026dynamic,kim2026marble} & UnEBOLT & 0.42 & 0.39--0.41 & 0.52 \\
- & DSTP$^\ast$ & 0.47 & -- & 0.52 \\
- & MARBLE$^\ast$ & 0.43 & -- & 0.52 \\
-Development data, five folds of BOLDFlow: same participants in every fold \citep{protani2026boldflow} & BOLDFlow & 0.33; 0.34$^\S$ & -- & 0.45 \\
- & UnEBOLT & 0.31 & 0.30$^\ddagger$ & 0.45 \\
- & NeuroBOLT & 0.28 & -- & 0.45 \\
+\multicolumn{4}{@{}l}{\emph{64 regions, mean $r$}} \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, split released with UnEBOLT: same six test scans \citep{li2026unebolt,zheng2026dynamic,kim2026marble}} \\
+\quad UnEBOLT & 0.42 & 0.39--0.41 & 0.52 \\
+\quad DSTP$^\ast$ & 0.47 & -- & 0.52 \\
+\quad MARBLE$^\ast$ & 0.43 & -- & 0.52 \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, the five folds of BOLDFlow, each with the same participants as in the publication \citep{protani2026boldflow}} \\
+\quad BOLDFlow & 0.33; 0.34$^\S$ & -- & 0.45 \\
+\quad UnEBOLT & 0.31 & 0.30$^\ddagger$ & 0.45 \\
+\quad NeuroBOLT & 0.28 & -- & 0.45 \\
 \addlinespace
-\multicolumn{4}{@{}l}{\emph{Functional connectivity, $r$}} & \\
-Development data, five folds of BOLDFlow, 55 regions; mean of the training participants 0.69 & BOLDFlow & 0.58; 0.47$^\S$ & -- & 0.58 \\
-Development data, split released with UnEBOLT, 64 regions; mean of the training participants 0.59 & UnEBOLT & 0.55 & 0.45--0.53 & 0.58 \\
- & DSTP$^\ast$ & 0.56 & -- & 0.58 \\
+\multicolumn{4}{@{}l}{\emph{Functional connectivity, $r$}} \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, five folds of BOLDFlow, 55 regions; baseline without EEG 0.69} \\
+\quad BOLDFlow & 0.58; 0.47$^\S$ & -- & 0.58 \\
+\multicolumn{4}{@{}>{\raggedright\arraybackslash}p{15.4cm}@{}}{Development data, split released with UnEBOLT, 64 regions; baseline without EEG 0.59} \\
+\quad UnEBOLT & 0.55 & 0.45--0.53 & 0.58 \\
+\quad DSTP$^\ast$ & 0.56 & -- & 0.58 \\
+\quad MARBLE$^\ast$ & 0.46 & -- & 0.58 \\
 \bottomrule
 \end{tabular}
 \end{table}

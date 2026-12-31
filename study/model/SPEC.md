@@ -84,7 +84,7 @@ Two numbers on the 0.8 s grid, from the times of the heartbeats up to that momen
 A beat counts from 0.2 s after its mark; intervals outside 0.4 to 1.8 s are dropped; with fewer than four intervals in 12 s the last values stay.
 Both become the distance from the recording's own mean so far in units of its running SD (which starts from the training people's value with a weight of 75 rows), clipped at +-3,
 and go through the lags of section 3 (0.8 to 24 s before the volume, 20 smooth functions): 40 columns H. The design is X = [G, sqrt(g) a G, sqrt(h) H].
-h is one of 3, 10, 30, 100, picked as in section 5 while g and lam stay as they were picked without the heart; one h for all members and signals.
+h is one of 3, 10, 30, 100, picked as in section 5; one h for all members and signals. For g and lam only two pairs are offered at this step, the pair picked without the heart and the best pair with g = 0 (one pair where the two are the same), each with the four values of h; the best of these up to eight combinations is taken (`grid` in `cablea.py`).
 
 ## 6. When some of the person's own fMRI is known
 theta = w + d for the new person has prior N(w_hat, v (L^-1 + rho I)) for the weights of the EEG inputs. The weights of the heart inputs stay close to w_hat: for them the term rho I is left out.

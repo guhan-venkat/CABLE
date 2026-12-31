@@ -31,6 +31,17 @@ def ok(a,b,c,da,db,dc,s=1):
 HAND={('-0.011','-0.037','0.014'):'PROTOCOL.md, entry 29 (gaps of 20 volumes, UCL, 16 people)',
       ('0.008','-0.001','0.017'):'PROTOCOL.md, entry 108 (first three minutes, 92 people)',
       ('0.044','0.022','0.066'):'experiments/bridge009/results/confirm_summary.json, C3, ours_native minus mel_mlp_native per person, t interval',
+      ('0.031','-0.051','0.114'):'results/questions/stages_ds003768.json, sleep, asleep minus W',
+      ('0.166','0.115','0.217'):'results/questions/moved_natview.json, gaps of 20 volumes, .2 to .5 mm, EEG over the fMRI alone, people who have still volumes too',
+      ('0.192','0.153','0.231'):'results/questions/moved_ds003768.json, the same',
+      ('0.116','0.058','0.174'):'results/questions/moved_ds000116.json, the same',
+      ('0.63','0.32','0.84'):"results/questions/stages_ds003768.json, rest, share of the regions' variance in the global signal",
+      ('0.63','0.33','0.82'):'results/questions/stages_ds003768.json, sleep, the same (.6349)',
+      ('-0.009','-0.052','0.033'):'outside/REVIEW.md and outside/review/logs/r09.log, outside, CABLE minus eye signals only',
+      ('-0.005','-0.044','0.033'):'outside/REPORT.md and outside/results/regions_chk.json, plain out minus on, four regions, 15 people',
+      ('0.006','-0.078','0.090'):'outside/results/results.json, differences, out_minus_on, cuneus, 15 people',
+      ('0.0047','0.0022','0.0072'):'results/scrambled_natview.json, cable, t interval over 22 people',
+      ('0.0045','0.0026','0.0063'):'results/scrambled_ds000116.json, cable, t interval over 17 people',
       ('0.018','-0.006','0.042'):'experiments/bridge009/results/c4_summary.json, the same difference'}                  # traced by hand
 hand=[]
 bad=[]; n=0

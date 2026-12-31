@@ -4,11 +4,11 @@
 "main / all"
 ],
 [
-"Beats found from past samples only: our detector",
+"Beats found from the past only: our detector, on the last 60~s",
 "gain, beats: own finder on the last 60 s before each moment / pooled"
 ],
 [
-"\\quad a detector running strictly forwards",
+"\\quad a second detector, which tracks beats forward in time",
 "gain, beats: online (strictly forward) / pooled"
 ],
 [
@@ -50,7 +50,7 @@ null,
 "still volumes (FD < .2 mm): gain / pooled"
 ],
 [
-"Head movement regressed out of both sides",
+"Head movement regressed out of both time courses",
 "movement regressed out of both sides: gain / pooled"
 ],
 [

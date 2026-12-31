@@ -1,5 +1,5 @@
 \begin{table}[!htbp]
-\caption{Scores of earlier versions of CABLE from October 2026. Upper block: the data sets of the main comparison, as reported in our preprint \citep{venkat2026cable}, the Penn State and oddball data before we found the errors in our preprocessing. Lower block: nine data sets that take no part in the main comparison. The versions, the preprocessing and the scoring differ from those of this paper, so the values cannot be compared with table~\ref{tab:main}. Trained within the Penn State and oddball sets, CABLE and the MEL models received the channels of the set and NeuroBOLT 26 channels, some of them interpolated. In the lower block the models had been trained on the development data unless stated.}
+\caption{Scores of earlier versions of CABLE from October 2026. Upper block: the data sets of the main comparison, as reported in our preprint \citeown; the Penn State and oddball data were evaluated before we found the errors in our preprocessing. Lower block: nine data sets that take no part in the main comparison. The versions, the preprocessing and the scoring differ from those of this paper, so the values cannot be compared with table~\ref{tab:main}. When trained within the Penn State or the oddball set, CABLE and the MEL models received the channels of that set, whereas NeuroBOLT received 26 channels, some of them interpolated. In the lower block the models had been trained on the development data unless stated otherwise.}
 \label{tab:earlier}
 \fontsize{9}{11}\selectfont
 \setlength{\tabcolsep}{4pt}
@@ -14,7 +14,7 @@ Oddball & oddball task & 17 & 0.20 (MEL network 0.18, MEL ridge 0.19, NeuroBOLT 
 \addlinespace
 NIH multi-echo set (figshare 28225415) \citep{bolt2025dataset} & rest, breathing task, button presses & 17 & 0.39; 0.41 after training on 66 participants \\
 MULTI-CLARID (ds005795) \citep{stadler2025clarid} & rest, eyes closed & 32 & 0.33; 0.37 after training on 66 participants \\
-Sungkyunkwan (ds006040) \citep{cha2026sustained} & rest, eyes closed & 25 & 0.20 with a reconstruction of CABLE; 0.34 when trained on five other sets (24 participants) \\
+Sungkyunkwan (ds006040) \citep{cha2026sustained} & rest, eyes closed & 25 & 0.20 with a version of CABLE rebuilt without its original code; 0.345 (in 24 participants) when trained on five other sets \\
 ds007216 \citep{kucyi2026multisession} & rest, with questions about thoughts & 10 & 0.23 after training on 99 participants of six sets \\
 7~T set (Zenodo 15781280) \citep{sainzmartinez2025optimized} & rest, eyes open & 8 & 0.18 \\
 ds002739 \citep{gherman2018human} & visual decisions & 20 & 0.15 when trained on five other sets \\

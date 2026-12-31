@@ -65,7 +65,7 @@ Heart rate, breathing and the eye	Gain from the EEG on top of heart rate, breath
 Heart rate, breathing and the eye	Later EEG and heartbeats (6.4 s) minus the past alone, UCL, NATVIEW and oddball data	55	0.020 (0.010 to 0.030)	0.030 [0.023, 0.038], 48 up	<0.0001	yes		entries 1 to 123
 Heart rate, breathing and the eye	Gain from heart rate with later heartbeats minus the gain from the past alone, same people	55	0.005 (-0.005 to 0.015)	0.022 [0.015, 0.029], 48 up	<0.0001	yes	outside the expected range	entries 1 to 123
 Limits for the share of the body, Penn State data	Share of r left with heart rate and movement held constant	32	80% or more	75%		no		entries 1 to 123
-Limits for the share of the body, Penn State data	Share of r left on still volumes	32	90% or more	95%		yes		entries 1 to 123
+Limits for the share of the body, Penn State data	Share of r left on still volumes	23	90% or more	95%		yes		entries 1 to 123
 Gaps and a person's own fMRI, first version of the step	Gaps of 42 s, UCL: EEG and fMRI minus fMRI alone	16	0.18 (0.10 to 0.26)	0.106 [0.046, 0.166], 12 up	0.002	yes		entries 1 to 123
 Gaps and a person's own fMRI, first version of the step	Gain from heart rate in gaps of 42 s, UCL; five NeuroBOLT people	16, 5	0.015 (0 to 0.03)	-0.011 [-0.037, 0.014], 6 up; 0.026 [-0.009, 0.062], 5 up		no		entries 1 to 123
 Gaps and a person's own fMRI, first version of the step	First three minutes known minus none, UCL	16	0.05 (0.02 to 0.09)	0.024 [0.008, 0.040], 12 up	0.004	yes		entries 1 to 123
